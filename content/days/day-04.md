@@ -12,11 +12,11 @@ sapo: >-
   tuyến Làng Hải Chữ – Sông Dinh để định hình Tour 01 (5.555.555 VNĐ/khách), xác
   lập kiến trúc 3 đơn vị rẽ nhánh từ Liên hiệp HTX và nguyên lý kỷ luật tài
   chính OPEX đi trước, dẫn đường cho CAPEX.
-du_khao: >
+du_khao: >-
   ### Buổi sáng: Kết nối đầu cầu địa phương và khảo sát Cồn "Cười" trên Sông
 
-  Dinh
 
+  Dinh
 
 
   Ngày làm việc thứ tư tại Phan Rang bắt đầu bằng buổi trao đổi cùng đại diện
@@ -34,7 +34,6 @@ du_khao: >
   người dân địa phương.
 
 
-
   Trong điều kiện khí hậu nắng nhiều, ít mưa đặc trưng của Nam Khánh Hòa, khu
 
   vực cồn nổi này sở hữu tầm nhìn thoáng rộng về hai bờ sông và giữ được vẻ mộc
@@ -50,17 +49,15 @@ du_khao: >
   buổi tối ven sông thay vì bê tông hóa.
 
 
-
   ![Toàn cảnh hiện trạng Cồn "Cười" xanh mướt giữa dòng Sông
 
   Dinh](media/days/day-04/20261212_flycam-con-cuoi_hien-trang.webp)
 
 
-
   ### Trưa – Đầu chiều: Đối thoại hạ tầng lưu trú và góc nhìn quy hoạch trục khu
 
-  K2
 
+  K2
 
 
   Đầu giờ chiều, đoàn làm việc với đại diện đơn vị lưu trú và bất động sản am
@@ -68,7 +65,6 @@ du_khao: >
   hiểu lâu năm tại địa phương để nắm bức tranh phát triển không gian đô thị biển
 
   Phan Rang, trước khi khảo sát thực địa từ mặt đất dọc trục **khu K2**.
-
 
 
   Quan sát trực tiếp cho thấy hạ tầng đô thị biển tại khu vực này đã thành hình
@@ -84,7 +80,6 @@ du_khao: >
   thị.
 
 
-
   Từ góc nhìn đó, đoàn đề xuất định vị trục không gian đô thị biển khu K2 trở
 
   thành **Trung tâm Công nghiệp Văn hóa của tỉnh** — nơi hội tụ các hoạt động
@@ -98,17 +93,15 @@ du_khao: >
   phương.
 
 
-
   ![Hai khối tháp biểu tượng nối cầu trên không tại trục đô thị biển khu K2 nhìn
 
   từ mặt đất](media/days/day-04/img_8127.webp)
 
 
-
   ### Buổi chiều – Tối: Ngược dòng Ngày 3, nhịp sống làng chài và hình hài Tour
 
-  01
 
+  01
 
 
   Nếu Ngày 3 là chuyến xuôi dòng từ thượng nguồn Đập Lâm Cấm ra cửa biển, thì
@@ -126,7 +119,6 @@ du_khao: >
   nét:
 
 
-
   - **Kiến trúc mộc mạc và sắc xanh ngọc của biển:** Ở làng chài ven biển, các
 
   ngôi nhà thường xây thấp, nhỏ và mảnh, nhưng ngôi nhà nào cũng dành vị trí
@@ -141,7 +133,6 @@ du_khao: >
 
   bản địa.
 
-
   - **Chất hào sảng không dàn dựng:** Dọc ven biển, người dân tự nướng cá tươi,
 
   tự mở những bàn nhậu bình dị và hát karaoke tự do ngay bên tiếng sóng — không
@@ -153,11 +144,9 @@ du_khao: >
   sẽ thế nào nếu du khách được trải nghiệm chính những điều chân thực ấy?
 
 
-
   ![Bãi biển làng chài dưới tán cây râm mát với thuyền thúng xanh và xe máy khảo
 
   sát](media/days/day-04/img_8143.webp)
-
 
 
   - **Đời sống thật, con người thật, tri thức thật:** Tuyến hành trình 3 ngày 2
@@ -174,7 +163,6 @@ du_khao: >
 
   sinh thái Cồn "Cười", mọi điểm chạm đều giữ nguyên nhịp sống tự nhiên.
 
-
   - **Trải nghiệm tinh gọn và tái tạo cho cộng đồng:** Đoàn định hình cơ chế
 
   trải nghiệm không tiền mặt tại các điểm chạm ẩm thực – dịch vụ địa phương
@@ -190,7 +178,6 @@ du_khao: >
   hành và hưởng lợi bền vững cho hợp tác xã của cư dân địa phương.
 
 
-
   Buổi tối, đại diện hợp tác xã địa phương tiếp tục dẫn đoàn ghé các quán ăn
 
   quen thuộc của người dân Phan Rang, dùng bữa và giao lưu như những người bản
@@ -204,9 +191,7 @@ du_khao: >
   đóng gói Tour mẫu.
 
 
-
   ### Khép lại Ngày 4: Phác thảo kiến trúc Thể chế – Định chế – Thiết chế
-
 
 
   Cuối ngày, toàn bộ mạch tư duy thực địa được tổng kết lại bằng bản **phác thảo
@@ -236,12 +221,6 @@ du_khao: >
     - src: "media/days/day-04/20261212_thuc-dia_doan-khao-sat-xe-cong-nong.webp"
       title: 'Tạo dáng bên xe công nông tại Cồn "Cười"'
       caption: 'Đoàn khảo sát thực địa khu vực Cồn "Cười" và ghi lại khoảnh khắc tạo dáng bên chiếc xe công nông của người dân địa phương.'
-    - src: "media/days/day-04/20261212_flycam-con-cuoi_hien-trang.webp"
-      title: 'Toàn cảnh hiện trạng Cồn "Cười" (KTS Nguyễn Quý Thiện)'
-      caption: "Dải cồn nổi xanh mướt giữa dòng Sông Dinh — định hướng trở thành điểm chạm sinh thái tài sản nhẹ."
-    - src: "media/days/day-04/img_8127.webp"
-      title: "Khối công trình biểu tượng tại trục khu K2"
-      caption: "Hai khối tháp nối cầu trên không nhìn từ mặt đất lúc hoàng hôn — dư địa kiến tạo Trung tâm Công nghiệp Văn hóa & Trung tâm Tài chính."
     - src: "media/days/day-04/20261212_171207.webp"
       title: "Bờ kè biển rực sắc màu lúc hoàng hôn"
       caption: "Tuyến kè chắn sóng sơn nhiều màu bên con đường ven biển và tàu thuyền neo đậu trên Vịnh Phan Rang."
