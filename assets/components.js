@@ -18,6 +18,7 @@
     if (!src) return "";
     var s = String(src).trim();
     if (/^(https?:|data:|blob:|\.\.?\/)/i.test(s)) return s;
+    s = s.replace(/(media\/days\/day-\d+\/)+/gi, function (_, first) { return first; });
     if (s.startsWith("/media/")) return "." + s;
     if (s.startsWith("media/")) return "./" + s;
     return "./" + s.replace(/^\/+/, "");
@@ -112,9 +113,9 @@
     return [
       '<div class="ba-card" data-ba-initial="' + initial + '">',
       '  <div class="ba-wrapper" role="region" aria-label="So sánh trước và sau">',
-      '    <img src="' + escapeHtml(beforeSrc) + '" alt="' + beforeLabel + '" loading="lazy" />',
+      '    <img src="' + escapeHtml(beforeSrc) + '" alt="' + beforeLabel + '" loading="lazy" decoding="async" />',
       '    <div class="ba-after-layer">',
-      '      <img src="' + escapeHtml(afterSrc) + '" alt="' + afterLabel + '" loading="lazy" />',
+      '      <img src="' + escapeHtml(afterSrc) + '" alt="' + afterLabel + '" loading="lazy" decoding="async" />',
       '    </div>',
       '    <div class="ba-divider"><div class="ba-handle" aria-hidden="true">↔</div></div>',
       '    <span class="ba-badge left">' + afterLabel + '</span>',
@@ -157,7 +158,7 @@
         var fullCap = (it.title ? it.title + " — " : "") + (it.caption || "");
         return [
           '<figure class="gallery-swipe-item" data-zoom-src="' + escapeHtml(src) + '" data-zoom-cap="' + escapeHtml(fullCap) + '">',
-          '  <img src="' + escapeHtml(src) + '" alt="' + escapeHtml(it.title || it.caption || "") + '" loading="lazy" />',
+          '  <img src="' + escapeHtml(src) + '" alt="' + escapeHtml(it.title || it.caption || "") + '" loading="lazy" decoding="async" />',
           '  <figcaption>' + capTitle + capText + '</figcaption>',
           '</figure>'
         ].join("\n");
@@ -182,7 +183,7 @@
       var fullCap = (it.title ? it.title + " — " : "") + (it.caption || "");
       return [
         '<figure class="gallery-card" data-zoom-src="' + escapeHtml(src) + '" data-zoom-cap="' + escapeHtml(fullCap) + '">',
-        '  <img src="' + escapeHtml(src) + '" alt="' + escapeHtml(it.title || it.caption || "") + '" loading="lazy" />',
+        '  <img src="' + escapeHtml(src) + '" alt="' + escapeHtml(it.title || it.caption || "") + '" loading="lazy" decoding="async" />',
         '  <figcaption>' + capTitle + capText + '</figcaption>',
         '</figure>'
       ].join("\n");
