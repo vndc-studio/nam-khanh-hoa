@@ -5,14 +5,14 @@ status: published
 is_latest: false
 kicker: NGÀY 03 · DU KHẢO "A LITTLE NINH THUẬN"
 title: >-
-  Du khảo "A Little Ninh Thuận": Từ ký ức Nha Hố, xuôi dòng Sông Cái đến cầu nối
-  tri thức
+  Du khảo "A Little Ninh Thuận": Từ ký ức Nha Hố, xuôi dòng Sông Dinh đến cầu
+  nối tri thức
 sapo: >-
   Nếu ngày đầu tiên ở Phan Rang là chặng đi tìm một địa chỉ cụ thể để đặt trụ sở
   và ngày thứ hai nối mạch hệ sinh thái kinh tế trên trang giấy, thì ngày thứ ba
   (11/12/2026) là lúc cả đoàn mang toàn bộ câu hỏi ra đối diện trực tiếp với mặt
   đất — để dáng hình của một "A Little Ninh Thuận" dần hiện lên rõ nét.
-du_khao: >
+du_khao: >-
   ![Toàn cảnh Panorama · Du khảo Sông Cái (11/12/2026) — Dòng Sông Cái uốn lượn
   qua dải đồng bằng trù phú Phan Rang – Tháp Chàm hướng ra cửa biển dưới nắng
   chiều](media/days/day-03/00-panorama-song-cai.webp)
@@ -54,7 +54,7 @@ du_khao: >
   mọi chi tiết đều gợi lên sức sống nguyên bản khó trộn lẫn. Song hành với nông
   nghiệp là dòng chảy thủ công bản địa: nguồn tre, lồ ô khai thác hợp pháp từ
   rừng qua bàn tay đan lát khéo léo của đồng bào Raglai; dòng gốm Bàu Trúc không
-  men nặn từ đất sét phù sa Sông Cái, nung lộ thiên rồi phủ dầu điều đen mộc
+  men nặn từ đất sét phù sa Sông Dinh, nung lộ thiên rồi phủ dầu điều đen mộc
   mạc. Để những sản phẩm thủ công ấy bước ra không gian sống đương đại, nhóm
   định hướng kết nối trực tiếp với mạng lưới chuyên gia, giảng viên và các nhóm
   nghiên cứu thiết kế – mỹ thuật nhằm nâng tầm mẫu mã mà không làm mất đi hồn
