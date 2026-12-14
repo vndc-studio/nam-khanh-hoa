@@ -3,7 +3,7 @@ day_number: "06"
 date: 2026-12-14
 status: published
 is_latest: true
-kicker: NGÀY 06 · HỒ SƠ CHUẨN HÓA & KIẾN TRÚC QUỸ
+kicker: NGÀY 06 · HỒ SƠ
 title: >-
   Một ngày không bước chân thực địa: Chạy nước rút hoàn thiện hồ sơ và bài toán
   Quỹ cho tăng trưởng hai con số
