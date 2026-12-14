@@ -1,7 +1,7 @@
 ---
 day_number: "05"
 date: 2026-12-13
-status: draft
+status: published
 is_latest: true
 kicker: NGÀY 05 · PANDURANGA & LỐI ĐI THỨ BA
 title: >-
