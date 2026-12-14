@@ -55,7 +55,8 @@
       ].join("\n");
     };
 
-    return marked.parse(String(mdText), {
+    var cleanMd = String(mdText).replace(/^([ \t]*\|[^\n]*\|)[ \t]*\r?\n(?:[ \t]*\r?\n)+(?=[ \t]*\|)/gm, "$1\n");
+    return marked.parse(cleanMd, {
       gfm: true,
       breaks: false,
       renderer: renderer
