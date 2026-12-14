@@ -1106,3 +1106,24 @@ body {
   font-size: 16px;
   color: var(--ink-muted);
 }
+
+/* Day 00: Unified Executive Overview Page (no 3-part split) */
+.day-article.is-overview .day-editorial-intro {
+  margin-bottom: 24px;
+}
+.day-article.is-overview .sec-label {
+  display: none;
+}
+.day-article.is-overview .content-section {
+  margin-bottom: 24px;
+}
+.day-article.is-overview .sec-goc-nhin {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 20px 0 0;
+  border-top: 1px solid var(--border);
+}
+.day-article.is-overview .sec-tai-lieu {
+  padding-top: 18px;
+}

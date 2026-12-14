@@ -245,6 +245,8 @@
       history.replaceState(null, "", "#day-" + entry.day_number);
     }
 
+    var isOverview = entry.day_number === "00";
+    document.getElementById("day-article").classList.toggle("is-overview", isOverview);
     var secDK = document.getElementById("sec-du-khao");
     var secGN = document.getElementById("sec-goc-nhin");
     var secTL = document.getElementById("sec-tai-lieu");
@@ -343,7 +345,7 @@
       pill.hidden = !show;
       if (show) visibleCount++;
     });
-    document.getElementById("jump-bar").hidden = visibleCount <= 1;
+    document.getElementById("jump-bar").hidden = isOverview || visibleCount <= 1;
 
     // Hydrate interactive components (Before/After, Tree, Lightbox)
     C.hydrateComponents(document.getElementById("day-article"), openLightbox);
