@@ -20,8 +20,9 @@ du_khao: >
   Ngày làm việc thứ tư tại Phan Rang bắt đầu bằng buổi trao đổi cùng đại diện
   **HTX Dịch vụ nông nghiệp Đồng Thuận** để thống nhất bộ khung phối hợp tại
   chỗ, chuẩn hóa các điểm chạm dịch vụ và rà soát quỹ không gian sinh thái ven
-  sông. Ngay sau đó, đoàn di chuyển bằng xe công nông của người dân địa phương
-  xuống thực địa **Cồn "Cười"** — dải cồn nổi tự nhiên nằm dọc triền Sông Dinh.
+  sông. Ngay sau đó, đoàn xuống thực địa khu vực **Cồn "Cười"** — dải cồn nổi tự nhiên
+  nằm dọc triền Sông Dinh — và ghi lại khoảnh khắc tạo dáng bên chiếc xe công nông của
+  người dân địa phương.
 
 
   Trong điều kiện khí hậu nắng nhiều, ít mưa đặc trưng của Nam Khánh Hòa, khu
@@ -131,6 +132,41 @@ du_khao: >
   Thiết chế** gắn với trục **3 đơn vị pháp nhân** triển khai tại Nam Khánh Hòa,
   đặt nền tảng trực quan để nối thông định hướng chính sách của địa phương với
   cơ chế vận hành thị trường tại cơ sở.
+
+  ![Bản phác thảo vẽ tay cuối Ngày 4: vòng liên kết Thể chế – Định chế – Thiết chế và trục 3 đơn vị pháp nhân tại Nam Khánh Hòa](media/days/day-04/20261213_img-261213-01_phac-thao-linh_3-tang-va-12tk-nkh.webp)
+
+  ```gallery
+  layout: swipe
+  title: 'Tư liệu ảnh thực địa Ngày 4 · Cồn "Cười", Khu K2 & Làng chài Hải Chữ (09 ảnh)'
+  items:
+    - src: "media/days/day-04/20261212_thuc-dia_doan-khao-sat-xe-cong-nong.webp"
+      title: 'Tạo dáng bên xe công nông tại Cồn "Cười"'
+      caption: 'Đoàn khảo sát thực địa khu vực Cồn "Cười" và ghi lại khoảnh khắc tạo dáng bên chiếc xe công nông của người dân địa phương.'
+    - src: "media/days/day-04/20261212_flycam-con-cuoi_hien-trang.webp"
+      title: 'Toàn cảnh hiện trạng Cồn "Cười" (KTS Nguyễn Quý Thiện)'
+      caption: "Dải cồn nổi xanh mướt giữa dòng Sông Dinh — định hướng trở thành điểm chạm sinh thái tài sản nhẹ."
+    - src: "media/days/day-04/img_8127.webp"
+      title: "Khối công trình biểu tượng tại trục khu K2"
+      caption: "Hai khối tháp nối cầu trên không nhìn từ mặt đất lúc hoàng hôn — dư địa kiến tạo Trung tâm Công nghiệp Văn hóa & Trung tâm Tài chính."
+    - src: "media/days/day-04/20261212_171207.webp"
+      title: "Bờ kè biển rực sắc màu lúc hoàng hôn"
+      caption: "Tuyến kè chắn sóng sơn nhiều màu bên con đường ven biển và tàu thuyền neo đậu trên Vịnh Phan Rang."
+    - src: "media/days/day-04/img_8143.webp"
+      title: "Bãi biển làng chài dưới tán cây râm mát"
+      caption: "Không gian sinh kế biển mộc mạc với ngư cụ, thuyền thúng xanh và xe máy khảo sát."
+    - src: "media/days/day-04/img_1346.webp"
+      title: "Con đường nhỏ ven bến thuyền Làng Hải Chữ"
+      caption: "Tàu cá treo cờ neo đậu san sát một bên, dãy nhà dân bên đường lúc chạng vạng."
+    - src: "media/days/day-04/img_8149.webp"
+      title: "Vịnh Phan Rang êm sóng lúc hoàng hôn"
+      caption: "Bãi cát cong và mặt vịnh kín gió với thuyền thúng neo gần bờ — điểm khởi đầu chặng ngược dòng Sông Dinh."
+    - src: "media/days/day-04/img_8238.webp"
+      title: "Trận bóng đá chân trần trên cát"
+      caption: "Nhịp sống bản địa tự nhiên, giàu sức sống của thanh thiếu niên làng chài bên sóng biển lúc hoàng hôn."
+    - src: "media/days/day-04/img_8164.webp"
+      title: "Chạng vạng trên Vịnh Phan Rang"
+      caption: "Khoảnh khắc lắng đọng cuối ngày trên mặt vịnh sau hành trình ngược dòng."
+  ```
 tai_lieu_chuyen_sau:
   - title: >-
       Dự thảo Đề án thành lập Liên hiệp HTX Phát triển Kinh tế Địa phương Nam
@@ -164,53 +200,3 @@ Thay vì đổ vốn đầu tư hạ tầng cứng (CAPEX) trước rồi mới 
 - **Lấy phễu 250 khách/tuần làm chuẩn kiểm chứng:** Với gói tour mẫu **5.555.555 VNĐ/khách** (3 ngày 2 đêm, duy trì đều đặn 48–52 tuần/năm), ban điều hành có sản lượng cam kết thực tế để đàm phán trực tiếp với các hãng hàng không và chuỗi cung ứng địa phương, tối ưu giá thành ngay trên hạ tầng hiện hữu.
 - **Chỉ khi OPEX chạy thông thì CAPEX mới có cơ sở giải ngân:** Khi bài toán vận hành OPEX với phễu 250 khách/tuần chứng minh được dòng khách ổn định, dòng tiền thực và năng lực hấp thụ của điểm đến, các hạng mục đầu tư nâng cấp hạ tầng (CAPEX) mới có căn cứ giải ngân an toàn và tạo niềm tin để nhà đầu tư đồng hành.
 - **Tư cách thực thi khi làm việc với địa phương:** Một tổ chức đưa được dòng khách thật về tạo sinh kế cho người dân và tái tạo môi trường tại chỗ sẽ đối thoại với chính quyền bằng năng lực thực thi đã kiểm chứng.
-
-## 3. Tư liệu khảo sát hiện trường Ngày 4
-
-```gallery
-layout: swipe
-title: "Cụm ảnh 1 · Thực địa Cồn "Cười" trên Sông Dinh & Trục đô thị biển khu K2 (03 ảnh)"
-items:
-  - src: "media/days/day-04/20261212_thuc-dia_doan-khao-sat-xe-cong-nong.webp"
-    title: "Tiếp cận triền sông Dinh"
-    caption: "Đoàn khảo sát chụp ảnh kỷ niệm bên Cồn "Cười"."
-  - src: "media/days/day-04/20261212_flycam-con-cuoi_hien-trang.webp"
-    title: "Toàn cảnh hiện trạng Cồn "Cười" (KTS Nguyễn Quý Thiện)"
-    caption: "Dải cồn nổi xanh mướt giữa dòng Sông Dinh — định hướng trở thành điểm chạm sinh thái tài sản nhẹ."
-  - src: "media/days/day-04/img_8127.webp"
-    title: "Khối công trình biểu tượng tại trục khu K2"
-    caption: "Hai khối tháp nối cầu trên không nhìn từ mặt đất lúc hoàng hôn — dư địa kiến tạo Trung tâm Công nghiệp Văn hóa & Trung tâm Tài chính."
-```
-
-```gallery
-layout: swipe
-title: "Cụm ảnh 2 · Nhịp sống Làng chài Hải Chữ & Vịnh Phan Rang lúc hoàng hôn (06 ảnh)"
-items:
-  - src: "media/days/day-04/20261212_171207.webp"
-    title: "Bờ kè biển rực sắc màu lúc hoàng hôn"
-    caption: "Tuyến kè chắn sóng sơn nhiều màu bên con đường ven biển và tàu thuyền neo đậu trên Vịnh Phan Rang."
-  - src: "media/days/day-04/img_8143.webp"
-    title: "Bãi biển làng chài dưới tán cây râm mát"
-    caption: "Không gian sinh kế biển mộc mạc với ngư cụ, thuyền thúng xanh và xe máy khảo sát."
-  - src: "media/days/day-04/img_1346.webp"
-    title: "Con đường nhỏ ven bến thuyền Làng Hải Chữ"
-    caption: "Tàu cá treo cờ neo đậu san sát một bên, dãy nhà dân bên đường lúc chạng vạng."
-  - src: "media/days/day-04/img_8149.webp"
-    title: "Vịnh Phan Rang êm sóng lúc hoàng hôn"
-    caption: "Bãi cát cong và mặt vịnh kín gió với thuyền thúng neo gần bờ — điểm khởi đầu chặng ngược dòng Sông Dinh."
-  - src: "media/days/day-04/img_8238.webp"
-    title: "Trận bóng đá chân trần trên cát"
-    caption: "Nhịp sống bản địa tự nhiên, giàu sức sống của thanh thiếu niên làng chài bên sóng biển lúc hoàng hôn."
-  - src: "media/days/day-04/img_8164.webp"
-    title: "Chạng vạng trên Vịnh Phan Rang"
-    caption: "Khoảnh khắc lắng đọng cuối ngày trên mặt vịnh sau hành trình ngược dòng."
-```
-
-```gallery
-layout: grid
-title: "Cụm ảnh 3 · Phác thảo mô hình Thể chế – Định chế – Thiết chế"
-items:
-  - src: "media/days/day-04/20261213_img-261213-01_phac-thao-linh_3-tang-va-12tk-nkh.webp"
-    title: "Bản phác thảo vẽ tay cuối Ngày 4"
-    caption: "Sơ đồ tổng thể vòng liên kết Thể chế – Định chế – Thiết chế và trục 3 đơn vị pháp nhân triển khai tại Nam Khánh Hòa."
-```

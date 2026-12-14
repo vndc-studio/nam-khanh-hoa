@@ -35,9 +35,17 @@
       return '<div class="table-scroll">' + html + '</div>';
     };
 
+    function decodeEntities(str) {
+      if (!str) return "";
+      var ta = document.createElement("textarea");
+      ta.innerHTML = String(str);
+      return ta.value;
+    }
+
     renderer.image = function (href, title, text) {
       var src = typeof href === "object" && href !== null ? href.href : href;
-      var alt = typeof href === "object" && href !== null ? (href.text || "") : (text || "");
+      var rawAlt = typeof href === "object" && href !== null ? (href.text || "") : (text || "");
+      var alt = decodeEntities(rawAlt);
       var norm = C.normalizeMediaPath(src);
       return [
         '<figure class="md-figure" data-zoom-src="' + C.escapeHtml(norm) + '" data-zoom-cap="' + C.escapeHtml(alt) + '">',

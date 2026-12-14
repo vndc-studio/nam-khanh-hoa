@@ -4,10 +4,10 @@ date: "2026-12-11"
 status: published
 is_latest: false
 kicker: 'NGÀY 03 · DU KHẢO "A LITTLE NINH THUẬN"'
-title: 'Du khảo "A Little Ninh Thuận": Từ ký ức Nha Hố, xuôi dòng Sông Cái đến cầu nối tri thức'
+title: 'Du khảo "A Little Ninh Thuận": Từ ký ức Nha Hố, xuôi dòng Sông Dinh đến cầu nối tri thức'
 sapo: 'Nếu ngày đầu tiên ở Phan Rang là chặng đi tìm một địa chỉ cụ thể để đặt trụ sở và ngày thứ hai nối mạch hệ sinh thái kinh tế trên trang giấy, thì ngày thứ ba (11/12/2026) là lúc cả đoàn mang toàn bộ câu hỏi ra đối diện trực tiếp với mặt đất — để dáng hình của một "A Little Ninh Thuận" dần hiện lên rõ nét.'
 du_khao: |
-  ![Toàn cảnh Panorama · Du khảo Sông Cái (11/12/2026) — Dòng Sông Cái uốn lượn qua dải đồng bằng trù phú Phan Rang – Tháp Chàm hướng ra cửa biển dưới nắng chiều](media/days/day-03/00-panorama-song-cai.webp)
+  
 
   ### Ký ức Nha Hố và lớp trầm tích tri thức bản địa
 
@@ -24,7 +24,7 @@ du_khao: |
       caption: "Chuyên gia lâm nghiệp rà soát từng cung đường rừng – suối trên bản đồ địa bàn cùng nhóm khảo sát trước giờ xuất phát."
   ```
 
-  Nhắc lại mạch lịch sử ấy, câu chuyện buổi sáng chạm ngay vào điều mà du khách hiện đại luôn đi tìm: những trải nghiệm sống có gốc rễ thật. Từ những khoảnh bông có thể khôi phục thành không gian kể chuyện nông nghiệp đến hình ảnh **ép mía bằng Ông Che** — cỗ ép mía mộc mạc mang trọn ký ức lao động của một thời — mọi chi tiết đều gợi lên sức sống nguyên bản khó trộn lẫn. Song hành với nông nghiệp là dòng chảy thủ công bản địa: nguồn tre, lồ ô khai thác hợp pháp từ rừng qua bàn tay đan lát khéo léo của đồng bào Raglai; dòng gốm Bàu Trúc không men nặn từ đất sét phù sa Sông Cái, nung lộ thiên rồi phủ dầu điều đen mộc mạc. Để những sản phẩm thủ công ấy bước ra không gian sống đương đại, nhóm định hướng kết nối trực tiếp với mạng lưới chuyên gia, giảng viên và các nhóm nghiên cứu thiết kế – mỹ thuật nhằm nâng tầm mẫu mã mà không làm mất đi hồn cốt địa phương. Cùng lúc, dự định kiểm kê và đánh số một trăm cây điều cổ hướng tới Lễ hội Điều cũng được đặt lên bàn, đi cùng tư duy kinh tế tuần hoàn tận dụng trọn vẹn phụ phẩm nông sản — từ sữa điều, thức uống lên men từ trái điều tươi cho tới dầu vỏ điều.
+  Nhắc lại mạch lịch sử ấy, câu chuyện buổi sáng chạm ngay vào điều mà du khách hiện đại luôn đi tìm: những trải nghiệm sống có gốc rễ thật. Từ những khoảnh bông có thể khôi phục thành không gian kể chuyện nông nghiệp đến hình ảnh **ép mía bằng Ông Che** — cỗ ép mía mộc mạc mang trọn ký ức lao động của một thời — mọi chi tiết đều gợi lên sức sống nguyên bản khó trộn lẫn. Song hành với nông nghiệp là dòng chảy thủ công bản địa: nguồn tre, lồ ô khai thác hợp pháp từ rừng qua bàn tay đan lát khéo léo của đồng bào Raglai; dòng gốm Bàu Trúc không men nặn từ đất sét phù sa Sông Dinh, nung lộ thiên rồi phủ dầu điều đen mộc mạc. Để những sản phẩm thủ công ấy bước ra không gian sống đương đại, nhóm định hướng kết nối trực tiếp với mạng lưới chuyên gia, giảng viên và các nhóm nghiên cứu thiết kế – mỹ thuật nhằm nâng tầm mẫu mã mà không làm mất đi hồn cốt địa phương. Cùng lúc, dự định kiểm kê và đánh số một trăm cây điều cổ hướng tới Lễ hội Điều cũng được đặt lên bàn, đi cùng tư duy kinh tế tuần hoàn tận dụng trọn vẹn phụ phẩm nông sản — từ sữa điều, thức uống lên men từ trái điều tươi cho tới dầu vỏ điều.
 
   ```gallery
   layout: swipe
@@ -68,29 +68,29 @@ du_khao: |
       caption: "Nếp sinh hoạt gắn kết cộng đồng — hạt nhân giữ hồn cho mô hình du lịch cộng đồng không bê tông hóa."
   ```
 
-  ### Mở tuyến ngoài thực địa: Từ rừng thông 800 m xuôi Sông Cái ra biển
+  ### Mở tuyến ngoài thực địa: Từ rừng thông 800 m xuôi Sông Dinh ra biển
 
   Không để ý tưởng dừng lại ở những lời khen xã giao, nhóm mang thẳng bản đồ tuyến khảo sát cũ quanh vùng rừng non Hồ Tân Giang ra phản biện cùng chuyên gia Chi cục Lâm nghiệp. Chính từ cuộc tranh luận thẳng thắn trên mặt bàn cà phê ấy, một cung đường hoàn toàn mới ở phía Tây Bắc Hồ Tân Giang dần được vẽ lại bằng kinh nghiệm đi rừng thực tế. Tuyến đi ngược dòng suối lên Thôn Giá cũ — vùng căn cứ xưa — rồi chạm vào rừng cây dầu cổ thụ thân rộng trên một mét với những phiến đá bàn phẳng lì và làn nước suối mát lạnh. Men theo đường mòn quen thuộc của đồng bào nối Phước Hà với Ma Nới, con đường vươn dần lên thôn Kiếu, nơi khí hậu và thảm thực vật đổi hẳn sắc thái với rừng thông hai lá ở độ cao 600 m và rừng thông ba lá thuần loài ở độ cao 800 m mát dịu chẳng khác gì Đà Lạt, trước khi băng qua đồi tranh sân bay trực thăng xưa để đổ xuống suối Ca Dai (Ka Vai).
 
   Mạch thảo luận sôi nổi ấy tiếp tục nối dài xuyên qua bữa trưa cơm gà Phan Rang trước khi cả nhóm lên xe đi khảo sát dọc dải biển Bình Sơn – Ninh Chữ vào đầu giờ chiều. Đứng trước đường bờ biển dài nằm trong địa hình lòng chảo chắn mưa đặc trưng, cả đoàn nhìn thấy rõ một nghịch lý mùa du lịch đã tồn tại nhiều năm: khoảng thời gian khí hậu mát mẻ, trời trong và nắng dịu đẹp nhất từ tháng 9, tháng 10 đến tháng 4 năm sau lại rơi vào mùa vắng khách, trong khi mùa hè nắng gắt lại quá tải.
 
-  Hơn ba giờ rưỡi chiều, sau khi soi kỹ từng cung đường trên bản đồ, cả đoàn thuê xe máy, khoác áo chống nắng bắt đầu chặng thực địa giàu hình ảnh nhất trong ngày: chạy từ Đập Lâm Cấm dọc theo Sông Cái đi dần ra phía biển. Từ những con đường nhỏ men triền sông cho đến góc nhìn mở rộng về phía cửa biển, sự chuyển nhịp cảnh quan của vùng đất hiện ra liền mạch đến ngỡ ngàng. Mặt nước đầu nguồn phẳng lặng tại Đập Lâm Cấm mở dần thành dòng sông rộng uốn lượn qua những thửa ruộng, vườn cây, xóm làng trù phú hai bên bờ, rồi hòa vào khoảng trời thoáng đãng nơi cửa biển. Chuyến chạy xe chiều muộn giúp cả nhóm cảm nhận bằng mắt thấy tay chạm mối liên kết tự nhiên giữa núi rừng đầu nguồn, đồng bằng ven sông và biển cả — điều mà không một bản vẽ phẳng nào có thể thay thế.
+  Hơn ba giờ rưỡi chiều, sau khi soi kỹ từng cung đường trên bản đồ, cả đoàn thuê xe máy, khoác áo chống nắng bắt đầu chặng thực địa giàu hình ảnh nhất trong ngày: chạy từ Đập Lâm Cấm dọc theo Sông Dinh đi dần ra phía biển. Từ những con đường nhỏ men triền sông cho đến góc nhìn mở rộng về phía cửa biển, sự chuyển nhịp cảnh quan của vùng đất hiện ra liền mạch đến ngỡ ngàng. Mặt nước đầu nguồn phẳng lặng tại Đập Lâm Cấm mở dần thành dòng sông rộng uốn lượn qua những thửa ruộng, vườn cây, xóm làng trù phú hai bên bờ, rồi hòa vào khoảng trời thoáng đãng nơi cửa biển. Chuyến chạy xe chiều muộn giúp cả nhóm cảm nhận bằng mắt thấy tay chạm mối liên kết tự nhiên giữa núi rừng đầu nguồn, đồng bằng ven sông và biển cả — điều mà không một bản vẽ phẳng nào có thể thay thế.
 
   ```gallery
   layout: swipe
-  title: "Cụm ảnh 3 · Thực địa Sông Cái từ Đập Lâm Cấm ra cửa biển & Phố đêm Phan Rang (08 ảnh)"
+  title: "Cụm ảnh 3 · Thực địa Sông Dinh từ Đập Lâm Cấm ra cửa biển & Phố đêm Phan Rang (08 ảnh)"
   items:
     - src: "media/days/day-03/15-dap-lam-cam-mat-dap.webp"
       title: "Đập Lâm Cấm · Trên thân đập tràn"
-      caption: "Mặt nước đầu nguồn trong xanh tràn nhẹ qua thân đập, mở đầu chặng xe máy xuôi dọc Sông Cái."
+      caption: "Mặt nước đầu nguồn trong xanh tràn nhẹ qua thân đập, mở đầu chặng xe máy xuôi dọc Sông Dinh."
     - src: "media/days/day-03/16-dap-lam-cam-doan-cong-tac.webp"
       title: "Khoảnh khắc đoàn công tác tại Đập Lâm Cấm"
       caption: "Cả nhóm dừng chân bên bậc tràn nước trắng xóa của Đập Lâm Cấm giữa không gian sông nước và hàng tre xanh mát."
     - src: "media/days/day-03/17-con-xanh-song-cai.webp"
-      title: "Cồn xanh giữa dòng Sông Cái"
+      title: "Cồn xanh giữa dòng Sông Dinh"
       caption: "Mặt nước đầu nguồn êm ả mở tầm nhìn rộng ra lớp núi phía tây Nam Khánh Hòa."
     - src: "media/days/day-03/18-cuoc-song-ven-song-cai.webp"
-      title: "Cuộc sống ven triền Sông Cái"
+      title: "Cuộc sống ven triền Sông Dinh"
       caption: "Những cụm dân cư, vườn cây và nhịp sinh hoạt bình yên dọc bờ sông trên đường xuôi về cửa biển."
     - src: "media/days/day-03/19-hoang-hon-cua-bien-phan-rang.webp"
       title: "Chiều muộn bên kè biển Phan Rang (17:42)"

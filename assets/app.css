@@ -350,24 +350,15 @@ body {
 }
 
 .day-editorial-intro {
-  margin-bottom: 12px;
+  margin-bottom: 14px;
 }
 
 .jump-bar {
-  position: sticky;
-  top: var(--mobile-header-h, 0px);
-  z-index: 90;
   display: flex;
-  flex-wrap: nowrap;
-  overflow-x: auto;
-  scrollbar-width: none;
+  flex-wrap: wrap;
   gap: 8px;
   margin: 0 0 24px;
-  padding: 10px 0;
-  background: rgba(250, 248, 244, 0.94);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border-bottom: 1px solid rgba(229, 223, 211, 0.7);
+  padding: 2px 0;
 }
 .jump-bar::-webkit-scrollbar { display: none; }
 .jump-bar[hidden] { display: none; }
@@ -399,7 +390,7 @@ body {
 /* ==================== 3 CONTENT SECTIONS ==================== */
 .content-section {
   margin-bottom: 36px;
-  scroll-margin-top: calc(var(--mobile-header-h, 0px) + 58px);
+  scroll-margin-top: calc(var(--mobile-header-h, 0px) + 16px);
 }
 .content-section[hidden] { display: none; }
 
@@ -422,29 +413,21 @@ body {
 }
 
 .sec-label {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  gap: 9px;
-  margin-bottom: 18px;
+  gap: 6px;
+  margin-bottom: 14px;
 }
 .sec-num {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  background: var(--accent);
-  color: #FFFFFF;
-  font-size: 0.72rem;
-  font-weight: 700;
+  display: none;
 }
 .sec-name {
-  font-size: 0.76rem;
-  font-weight: 700;
+  font-size: 0.72rem;
+  font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.09em;
-  color: var(--bronze);
+  letter-spacing: 0.08em;
+  color: #7c867f;
+  opacity: 0.72;
 }
 
 /* ==================== MARKDOWN PROSE TYPOGRAPHY ==================== */
