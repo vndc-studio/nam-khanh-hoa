@@ -107,6 +107,14 @@ content:
       - name: cover_image
         label: Ảnh bìa chung
         type: image
+      - name: upcoming_placeholder
+        label: Hiện mục "Đang biên tập" ở cuối Timeline
+        type: boolean
+        default: true
+      - name: upcoming_label
+        label: Nhãn chặng đang biên tập
+        type: string
+        default: "Đang biên tập"
       - name: footer_note
         label: Chân trang
         type: string

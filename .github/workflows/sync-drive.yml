@@ -2,6 +2,11 @@ name: Sync Drafts from Google Drive
 
 on:
   workflow_dispatch:
+    inputs:
+      payload:
+        description: Pages CMS context as JSON
+        required: false
+        type: string
   schedule:
     - cron: "0 * * * *"
 

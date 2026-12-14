@@ -156,11 +156,13 @@
 
     dNav.innerHTML = days.map(function (d) {
       var isDay0 = d.day_number === "00";
-      var dayTag = isDay0 ? "Ngày 00" : ("Ngày " + d.day_number + " · " + formatShortDate(d.date));
-      var badge = d.is_latest ? '<span class="badge-new">Mới</span>' : "";
-      var shortLabel = d.kicker ? d.kicker.replace(/^NGÀY\s*\d+\s*·\s*/i, "") : d.title;
+      var isEditing = d.status === "editing";
+      var dayTag = isDay0 ? "Ngày 00" : (d.date ? ("Ngày " + d.day_number + " · " + formatShortDate(d.date)) : ("Ngày " + d.day_number));
+      var badge = (!isEditing && d.is_latest) ? '<span class="badge-new">Mới</span>' : "";
+      var shortLabel = isEditing ? (d.title || "Đang biên tập") : (d.kicker ? d.kicker.replace(/^NGÀY\s*\d+\s*·\s*/i, "") : d.title);
+      var cls = isEditing ? "vtl-btn is-editing" : "vtl-btn";
       return [
-        '<button type="button" class="vtl-btn" data-day="' + C.escapeHtml(d.day_number) + '" role="tab">',
+        '<button type="button" class="' + cls + '" data-day="' + C.escapeHtml(d.day_number) + '" role="tab">',
         '  <span class="vtl-top"><span>' + C.escapeHtml(dayTag) + '</span>' + badge + '</span>',
         '  <span class="vtl-label">' + C.escapeHtml(shortLabel) + '</span>',
         '</button>'
@@ -169,9 +171,13 @@
 
     mNav.innerHTML = days.map(function (d) {
       var isDay0 = d.day_number === "00";
-      var pillText = isDay0 ? "Ngày 00 · Dự án" : ("Ngày " + d.day_number + " · " + formatShortDate(d.date));
-      var badge = d.is_latest ? '<span class="badge-new">Mới</span>' : "";
-      return '<button type="button" class="tl-pill" data-day="' + C.escapeHtml(d.day_number) + '" role="tab">' +
+      var isEditing = d.status === "editing";
+      var pillText = isEditing
+        ? ("Ngày " + d.day_number + " · " + (d.title || "Đang biên tập"))
+        : (isDay0 ? "Ngày 00 · Dự án" : ("Ngày " + d.day_number + " · " + formatShortDate(d.date)));
+      var badge = (!isEditing && d.is_latest) ? '<span class="badge-new">Mới</span>' : "";
+      var cls = isEditing ? "tl-pill is-editing" : "tl-pill";
+      return '<button type="button" class="' + cls + '" data-day="' + C.escapeHtml(d.day_number) + '" role="tab">' +
         '<span>' + C.escapeHtml(pillText) + '</span>' + badge + '</button>';
     }).join("\n");
 
@@ -224,6 +230,34 @@
       history.replaceState(null, "", "#day-" + entry.day_number);
     }
 
+    var secDK = document.getElementById("sec-du-khao");
+    var secGN = document.getElementById("sec-goc-nhin");
+    var secTL = document.getElementById("sec-tai-lieu");
+
+    if (entry.status === "editing") {
+      var editLabel = entry.title || "Đang biên tập";
+      var editKicker = "NGÀY " + entry.day_number + " · " + editLabel.toUpperCase();
+      if (entry.date) editKicker += " · " + formatDateVN(entry.date);
+      document.getElementById("day-kicker").textContent = editKicker;
+      document.getElementById("day-title").textContent = "Chặng hành trình Ngày " + entry.day_number + " đang được hoàn thiện";
+      document.getElementById("day-sapo").textContent = "";
+      document.getElementById("body-du-khao").innerHTML = [
+        '<div class="editing-status-card">',
+        '  <div class="editing-status-badge">' + C.escapeHtml(editLabel) + '</div>',
+        '  <p>Tư liệu thực địa và phân tích chuyên môn cho chặng này đang được nhóm công tác hoàn thiện và sẽ sớm cập nhật.</p>',
+        '</div>'
+      ].join("\n");
+      secDK.hidden = false;
+      document.getElementById("body-goc-nhin").innerHTML = "";
+      secGN.hidden = true;
+      document.getElementById("body-tai-lieu").innerHTML = "";
+      secTL.hidden = true;
+      document.getElementById("jump-bar").hidden = true;
+      renderPager(entry.day_number);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
+
     var res = await fetch("./content/days/" + entry.file);
     if (!res.ok) throw new Error("Không tải được bài viết " + entry.file);
     var raw = await res.text();
@@ -245,9 +279,7 @@
     var gocNhinText = String(body || "").trim();
     var docs = Array.isArray(meta.tai_lieu_chuyen_sau) ? meta.tai_lieu_chuyen_sau.filter(function (x) { return x && x.title && x.url; }) : [];
 
-    var secDK = document.getElementById("sec-du-khao");
-    var secGN = document.getElementById("sec-goc-nhin");
-    var secTL = document.getElementById("sec-tai-lieu");
+
 
     if (duKhaoText) {
       document.getElementById("body-du-khao").innerHTML = renderMarkdown(duKhaoText);

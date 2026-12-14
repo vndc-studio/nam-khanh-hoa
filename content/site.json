@@ -6,5 +6,7 @@
   "cover_image": "media/days/day-03/00-panorama-song-cai.webp",
   "location": "Phan Rang – Tháp Chàm & Nam Khánh Hòa",
   "start_date": "08/12/2026",
-  "footer_note": "Nhật ký Hành trình Nam Khánh Hòa · VNDC & Ban Vận động thành lập LH HTX Phát triển Kinh tế Địa phương Nam Khánh Hòa · Cập nhật liên tục theo từng ngày công tác."
+  "footer_note": "Nhật ký Hành trình Nam Khánh Hòa · VNDC & Ban Vận động thành lập LH HTX Phát triển Kinh tế Địa phương Nam Khánh Hòa · Cập nhật liên tục theo từng ngày công tác.",
+  "upcoming_placeholder": true,
+  "upcoming_label": "Đang biên tập"
 }
