@@ -78,8 +78,8 @@ layout: swipe
 title: "Cụm ảnh 1 · Thực địa Cồn \"Cười\" trên Sông Dinh & Trục đô thị biển khu K2 (03 ảnh)"
 items:
   - src: "media/days/day-04/20261212_thuc-dia_doan-khao-sat-xe-cong-nong.webp"
-    title: "Tiếp cận triền Sông Dinh bằng xe công nông"
-    caption: "Đoàn khảo sát di chuyển thực địa bằng phương tiện xe công nông của người dân địa phương để vào khu vực Cồn \"Cười\"."
+    title: "Tiếp cận triền sông Dinh"
+    caption: "Đoàn khảo sát chụp ảnh kỷ niệm bên Cồn \"Cười\"."
   - src: "media/days/day-04/20261212_flycam-con-cuoi_hien-trang.webp"
     title: "Toàn cảnh hiện trạng Cồn \"Cười\" (KTS Nguyễn Quý Thiện)"
     caption: "Dải cồn nổi xanh mướt giữa dòng Sông Dinh — định hướng trở thành điểm chạm sinh thái tài sản nhẹ."
