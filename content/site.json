@@ -1,12 +1,12 @@
 {
-  "brand_name": "VNDC × NAM KHÁNH HÒA",
-  "project_title": "Nhật ký hành trình",
   "org_name": "VNDC × Ban Vận động thành lập LH HTX Phát triển Kinh tế Địa phương Nam Khánh Hòa",
-  "subtitle": "Ghi chép thực địa, góc nhìn thiết kế hệ sinh thái và hồ sơ đồng hành phát triển kinh tế địa phương tại Nam Khánh Hòa.",
-  "cover_image": "media/days/day-03/00-panorama-song-cai.webp",
   "location": "Phan Rang – Tháp Chàm & Nam Khánh Hòa",
   "start_date": "08/12/2026",
-  "footer_note": "Nhật ký Hành trình Nam Khánh Hòa · VNDC & Ban Vận động thành lập LH HTX Phát triển Kinh tế Địa phương Nam Khánh Hòa · Cập nhật liên tục theo từng ngày công tác.",
+  "brand_name": "VNDC × NAM KHÁNH HÒA",
+  "project_title": "Nhật ký hành trình",
+  "subtitle": "Ghi chép thực địa, góc nhìn thiết kế hệ sinh thái và hồ sơ đồng hành phát triển kinh tế địa phương tại Nam Khánh Hòa.",
+  "cover_image": "media/days/day-03/00-panorama-song-cai.webp",
   "upcoming_placeholder": true,
-  "upcoming_label": "Đang biên tập"
+  "upcoming_label": "Đang biên tập",
+  "footer_note": "Nhật ký Hành trình Nam Khánh Hòa · VNDC & Ban Vận động thành lập LH HTX Phát triển Kinh tế Địa phương Nam Khánh Hòa · Biên tập bởi Đội ngũ VNDC · Cập nhật liên tục theo từng ngày công tác."
 }
