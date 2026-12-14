@@ -35,9 +35,9 @@ du_khao: >
   diện**: **Vị thế địa lý · Vị thế thể chế · Vị thế kinh tế · Vị thế giao dịch ·
   Vị thế biểu tượng**.
 tai_lieu_chuyen_sau:
-  - title: Bộ Tài liệu Tham Mưu Nam Khánh Hoà
+  - title: Hồ sơ Định hướng Phát triển Kinh tế Địa phương Nam Khánh Hòa
     tag: Hồ sơ
-    url: https://drive.google.com/drive/folders/1Qpt20xewroCctByJeWQDi9_m9DWFbd5M
+    url: https://drive.google.com/drive/folders/1886JtnbYf1E8HEsPRaBPMBK6JMNGme5P
 ---
 ### Vị thế VNDC, Liên kết Kim cương và cấu trúc danh mục đầu tư
 

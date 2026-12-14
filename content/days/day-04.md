@@ -139,7 +139,7 @@ tai_lieu_chuyen_sau:
     summary: >-
       Cấu trúc hệ sinh thái, cơ chế vận hành 3 tầng pháp nhân và danh mục sản
       phẩm dẫn dắt Tour 01.
-    url: https://drive.google.com/file/d/1ZH6Dt84bu9ATtc8ERan8jC4dRGaZc9Kd/view?usp=drivesdk
+    url: https://drive.google.com/file/d/1OPItinoLHSDSExMDRbx5Ik3rOzolTIL7/view?usp=drivesdk
   - title: Bản đồ điểm chạm hành trình Phan Rang (Google Maps)
     tag: Thực địa
     summary: >-

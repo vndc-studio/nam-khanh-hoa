@@ -66,18 +66,25 @@
     return { meta: meta, body: raw.slice(m[0].length) };
   }
 
-  function formatDateVN(isoDate) {
-    if (!isoDate) return "";
-    var p = String(isoDate).split("-");
-    if (p.length === 3) return p[2] + "/" + p[1] + "/" + p[0];
-    return isoDate;
+  function formatDateVN(val) {
+    if (!val) return "";
+    if (val instanceof Date && !isNaN(val.getTime())) {
+      return String(val.getDate()).padStart(2, "0") + "/" + String(val.getMonth() + 1).padStart(2, "0") + "/" + val.getFullYear();
+    }
+    var s = String(val).trim();
+    var m = s.match(/^(\d{4})-(\d{2})-(\d{2})/);
+    if (m) return m[3] + "/" + m[2] + "/" + m[1];
+    var dt = new Date(s);
+    if (!isNaN(dt.getTime())) {
+      return String(dt.getDate()).padStart(2, "0") + "/" + String(dt.getMonth() + 1).padStart(2, "0") + "/" + dt.getFullYear();
+    }
+    return s;
   }
 
-  function formatShortDate(isoDate) {
-    if (!isoDate) return "";
-    var p = String(isoDate).split("-");
-    if (p.length === 3) return p[2] + "/" + p[1];
-    return isoDate;
+  function formatShortDate(val) {
+    var full = formatDateVN(val);
+    var p = full.split("/");
+    return p.length >= 2 ? p[0] + "/" + p[1] : full;
   }
 
   /* Lightbox */
@@ -332,9 +339,54 @@
 
     // Hydrate interactive components (Before/After, Tree, Lightbox)
     C.hydrateComponents(document.getElementById("day-article"), openLightbox);
+    setupScrollSpy();
     renderPager(entry.day_number);
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
+
+  var sectionObserver = null;
+  function setActiveJumpPill(secId) {
+    document.querySelectorAll(".jump-pill").forEach(function (pill) {
+      pill.classList.toggle("active", pill.dataset.jumpSec === secId);
+    });
+  }
+
+  function setupScrollSpy() {
+    if (sectionObserver) {
+      sectionObserver.disconnect();
+      sectionObserver = null;
+    }
+    var visibleSecs = Array.prototype.slice.call(document.querySelectorAll(".content-section")).filter(function (s) {
+      return !s.hidden;
+    });
+    if (!visibleSecs.length) return;
+    setActiveJumpPill(visibleSecs[0].id);
+
+    if ("IntersectionObserver" in window) {
+      sectionObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (ent) {
+          if (ent.isIntersecting) {
+            setActiveJumpPill(ent.target.id);
+          }
+        });
+      }, { rootMargin: "-140px 0px -55% 0px", threshold: 0 });
+      visibleSecs.forEach(function (sec) { sectionObserver.observe(sec); });
+    }
+  }
+
+  function updateStickyHeaderOffset() {
+    var mh = document.querySelector(".mobile-header");
+    var h = (mh && window.getComputedStyle(mh).display !== "none") ? mh.offsetHeight : 0;
+    document.documentElement.style.setProperty("--mobile-header-h", h + "px");
+  }
+
+  document.querySelectorAll(".jump-pill").forEach(function (pill) {
+    pill.addEventListener("click", function () {
+      setActiveJumpPill(pill.dataset.jumpSec);
+    });
+  });
+  window.addEventListener("resize", updateStickyHeaderOffset);
+  updateStickyHeaderOffset();
 
   async function init() {
     try {
