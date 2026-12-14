@@ -26,7 +26,7 @@ du_khao: >-
   ngoài và bài toán chốt lập trường, phân vai minh bạch ngay từ bên trong.
 
 
-  Trong một hành trình kiến tạo dự án địa phương, những ngày ngồi yên trong  
+  Trong một hành trình kiến tạo dự án địa phương, những ngày ngồi yên trong
 
   phòng làm việc thường lại là những ngày căng thẳng nhất. Ba mạch việc lớn được
   đẩy song song suốt cả ngày:
