@@ -9,7 +9,7 @@ sapo: >-
   Chuyến công tác Nam Khánh Hòa mở màn bằng một ngày đi thực địa dày đặc giữa
   trung tâm Phan Rang — đo đạc từng góc phố, đối chiếu năm phương án địa điểm và
   phác thảo ngay tại chỗ diện mạo đầu tiên cho trụ sở chung của Liên hiệp HTX.
-du_khao: >
+du_khao: >-
   Ngày đầu tiên đặt chân tới Phan Rang (09/12/2026), đoàn công tác dành trọn
   thời gian đi khảo sát thực tế năm vị trí tiềm năng để tìm một không gian đủ
   trang trọng làm đầu mối giao dịch, đón tiếp đối tác và vận hành bộ máy cho Ban
@@ -27,9 +27,9 @@ du_khao: >
 
   Từ những ghi nhận đầu tiên ngoài thực địa, diện mạo tương lai của điểm trụ sở
   ưu tiên tại ngã tư Bùi Thị Xuân × Đông Sơn nhanh chóng được phác họa trực quan
-  trên nền ảnh hiện trạng để các bên cùng nhìn thấy chung một hình hài. Kéo
-  thanh trượt để đối chiếu trực tiếp giữa hiện trạng flycam và phương án cải tạo
-  của **KTS Nguyễn Quý Thiện**.
+  trên nền ảnh hiện trạng để các bên cùng hình dung. Kéo thanh trượt để đối
+  chiếu trực tiếp giữa hiện trạng flycam và phương án cải tạo của **KTS Nguyễn
+  Quý Thiện**.
 
 
   ```before-after
@@ -99,27 +99,33 @@ du_khao: >
   ### Bảng Đối chiếu 05 Địa điểm Khảo sát tại Phan Rang – Tháp Chàm
 
 
-  | Địa điểm Khảo sát | Chi phí Dự kiến | Quy mô & Đặc điểm | Tình trạng Pháp lý
-  | Phân loại |
+  | Địa điểm Khảo sát | Chi phí Dự kiến | Quy mô &amp; Đặc điểm | Tình trạng
+  Pháp lý | Phân loại |
 
-  | :--- | :--- | :--- | :--- | :--- |
+  |
+  :--------------------------------------------------------------------------------
+  | :------------------------------------------------------ |
+  :-------------------------------------------------------------------------------------------------------------
+  |
+  :------------------------------------------------------------------------------------------------------------------
+  | :------------------- |
 
   | **05. Ngã tư Bùi Thị Xuân × Đông Sơn** (Trụ sở cũ Liên minh HTX tỉnh Ninh
-  Thuận) | ~28 triệu/tháng (84 triệu / 3 tháng) | Tòa nhà 3 tầng, hai mặt tiền
+  Thuận) | \~28 triệu/tháng (84 triệu / 3 tháng) | Tòa nhà 3 tầng, hai mặt tiền
   góc, sân trước rộng, đáp ứng tốt nhu cầu tiếp đón đoàn khách và tổ chức sự
-  kiện. | Đất công > 1.000 m² do cấp phường quản lý; có cơ chế ưu tiên sau đấu
-  giá; đạt đồng thuận cao của đoàn công tác. | **Ưu tiên #1** |
+  kiện. | Đất công &gt; 1.000 m² do cấp phường quản lý; có cơ chế ưu tiên sau
+  đấu giá; đạt đồng thuận cao của đoàn công tác. | **Ưu tiên #1** |
 
-  | **02. Số 360 đường 21/8** (Liền kề Đội Kiểm lâm Cơ động & PCCCR số 2) | 12
-  triệu/tháng | Nhà 2 tầng mặt đường lớn, sân hông rộng đáp ứng tốt nhu cầu đỗ
-  xe. | Tài sản công theo TB 208/TB-TTN (hạn 24/11/2026 đã qua); cần liên hệ A.
-  Hoàn (0977.669.287) xác minh hiện trạng. | **Dự phòng #2** |
+  | **02. Số 360 đường 21/8** (Liền kề Đội Kiểm lâm Cơ động &amp; PCCCR số 2) |
+  12 triệu/tháng | Nhà 2 tầng mặt đường lớn, sân hông rộng đáp ứng tốt nhu cầu
+  đỗ xe. | Tài sản công theo TB 208/TB-TTN (hạn 24/11/2026 đã qua); cần liên hệ
+  A. Hoàn (0977.669.287) xác minh hiện trạng. | **Dự phòng #2** |
 
-  | **04. Nhà hàng Lộc Ký** (Khu ẩm thực & gian hàng doanh nghiệp địa phương) |
-  60–70 tr/tháng (nguyên khu); chi phí thấp nếu tách 1/3 | Tổng diện tích ~3.000
-  m²; phân khu trưng bày (~1/3) có hạ tầng sẵn, không gian thoáng. | Đất thương
-  mại dịch vụ tư nhân sử dụng chưa đúng mục đích; phù hợp vai trò không gian vệ
-  tinh hơn trụ sở đại diện. | **Điểm vệ tinh** |
+  | **04. Nhà hàng Lộc Ký** (Khu ẩm thực &amp; gian hàng doanh nghiệp địa
+  phương) | 60–70 tr/tháng (nguyên khu); chi phí thấp nếu tách 1/3 | Tổng diện
+  tích \~3.000 m²; phân khu trưng bày (\~1/3) có hạ tầng sẵn, không gian thoáng.
+  | Đất thương mại dịch vụ tư nhân sử dụng chưa đúng mục đích; phù hợp vai trò
+  không gian vệ tinh hơn trụ sở đại diện. | **Điểm vệ tinh** |
 
   | **03. Đối diện 33 Phan Đình Phùng** (Tổ hợp 2 tòa nhà 2 tầng liền kề) | 17
   triệu/tháng | Mặt tiền rộng, bố trí nhiều phòng làm việc độc lập. | Đang phát
@@ -168,39 +174,39 @@ du_khao: >
   ### Diễn biến Khảo sát Thực địa theo Ba Giai đoạn
 
 
-  **Chặng 01 (11:30 – 12:30) · Hội quân tại Phan Rang & Khóa bộ tiêu chí chọn
-  trụ sở:** Vừa từ sân bay Cam Ranh về tới trung tâm Phan Rang – Tháp Chàm vào
-  khoảng 11 giờ 30, chưa kịp nghỉ trưa, cả đoàn đã ngồi lại rà nhanh bốn tiêu
-  chí cốt lõi trước khi lên đường: vị thế đủ trang trọng để đón tiếp nhà đầu tư
-  và lãnh đạo địa phương, chi phí thuê nằm gọn trong ngưỡng ≤ 30 triệu/tháng, hồ
-  sơ pháp lý minh bạch và có thể triển khai nhanh theo hướng cải tạo nhẹ, không
-  đập phá kết cấu.
+  **Chặng 01 (11:30 – 12:30) · Hội quân tại Phan Rang &amp; Khóa bộ tiêu chí
+  chọn trụ sở:** Vừa từ sân bay Cam Ranh về tới trung tâm Phan Rang – Tháp Chàm
+  vào khoảng 11 giờ 30, chưa kịp nghỉ trưa, cả đoàn đã ngồi lại rà nhanh bốn
+  tiêu chí cốt lõi trước khi lên đường: vị thế đủ trang trọng để đón tiếp nhà
+  đầu tư và lãnh đạo địa phương, chi phí thuê nằm gọn trong ngưỡng ≤ 30
+  triệu/tháng, hồ sơ pháp lý minh bạch và có thể triển khai nhanh theo hướng cải
+  tạo nhẹ, không đập phá kết cấu.
 
 
-  **Chặng 02 (12:30 – 13:30) · Sàng lọc thực địa 4 điểm đầu & Phân vai phương án
-  dự phòng:** Giữa cái nắng đứng bóng từ 12 giờ 30 đến 13 giờ 30, đoàn lần lượt
-  đi qua bốn mặt bằng để đối chiếu hiện trạng trực tiếp. Điểm nhà cấp 4 khảo sát
-  đầu giờ chưa đủ hồ sơ pháp lý và thông tin giá thuê; tổ hợp hai tòa nhà đối
-  diện 33 Phan Đình Phùng (17 triệu/tháng) có mặt tiền rộng nhưng đang phát sinh
-  tranh chấp ranh giới với cơ sở tín ngưỡng liền kề nên sớm được loại trừ. Hai
-  vị trí còn lại nhanh chóng lộ rõ vai trò bổ trợ: căn nhà hai tầng tại số 360
-  đường 21/8 (12 triệu/tháng, liền kề Đội Kiểm lâm Cơ động số 2 với khoảng sân
-  hông rợp bóng mát) giữ vai trò phương án dự phòng tối ưu dòng tiền sau khi xác
-  minh hiệu lực Thông báo 208/TB-TTN; còn phân khu gian hàng tại Nhà hàng Lộc Ký
-  phù hợp làm không gian vệ tinh trưng bày sản phẩm địa phương.
+  **Chặng 02 (12:30 – 13:30) · Sàng lọc thực địa 4 điểm đầu &amp; Phân vai
+  phương án dự phòng:** Giữa cái nắng đứng bóng từ 12 giờ 30 đến 13 giờ 30, đoàn
+  lần lượt đi qua bốn mặt bằng để đối chiếu hiện trạng trực tiếp. Điểm nhà cấp 4
+  khảo sát đầu giờ chưa đủ hồ sơ pháp lý và thông tin giá thuê; tổ hợp hai tòa
+  nhà đối diện 33 Phan Đình Phùng (17 triệu/tháng) có mặt tiền rộng nhưng đang
+  phát sinh tranh chấp ranh giới với cơ sở tín ngưỡng liền kề nên sớm được loại
+  trừ. Hai vị trí còn lại nhanh chóng lộ rõ vai trò bổ trợ: căn nhà hai tầng tại
+  số 360 đường 21/8 (12 triệu/tháng, liền kề Đội Kiểm lâm Cơ động số 2 với
+  khoảng sân hông rợp bóng mát) giữ vai trò phương án dự phòng tối ưu dòng tiền
+  sau khi xác minh hiệu lực Thông báo 208/TB-TTN; còn phân khu gian hàng tại Nhà
+  hàng Lộc Ký phù hợp làm không gian vệ tinh trưng bày sản phẩm địa phương.
 
 
-  **Chặng 03 (15:56 – 18:55) · Điểm hội tụ tại Bùi Thị Xuân × Đông Sơn & Chốt
-  thiết kế chuẩn:** Phải đến gần bốn giờ chiều, khi dừng chân tại ngã tư Bùi Thị
-  Xuân × Đông Sơn — trụ sở cũ của Liên minh Hợp tác xã tỉnh Ninh Thuận — cả đoàn
-  mới gặp đúng điểm chạm chung. Khu đất công trên 1.000 m² với khối nhà ba tầng
-  hai mặt tiền góc, khoảng sân trước thoáng rộng và mức thuê dự kiến khoảng 28
-  triệu/tháng (có cơ chế ưu tiên sau đấu giá) đáp ứng trọn vẹn cả bốn tiêu chí
-  đề ra từ trưa. Trong lúc flycam ghi lại trọn vẹn hiện trạng từ trên cao, các
-  cuộc gọi kết nối với đầu mối tại địa bàn cũng được nối máy ngay tại chỗ. Ngay
-  chiều tối cùng ngày, phương án phối cảnh quy hoạch tổng thể của **KTS Nguyễn
-  Quý Thiện** kịp hoàn thiện, đặt nền tảng trực tiếp để Team của anh Thiện cùng
-  **Team NEMO** triển khai hồ sơ thiết kế sơ bộ.
+  **Chặng 03 (15:56 – 18:55) · Điểm hội tụ tại Bùi Thị Xuân × Đông Sơn &amp;
+  Chốt thiết kế chuẩn:** Phải đến gần bốn giờ chiều, khi dừng chân tại ngã tư
+  Bùi Thị Xuân × Đông Sơn — trụ sở cũ của Liên minh Hợp tác xã tỉnh Ninh Thuận —
+  cả đoàn mới gặp đúng điểm chạm chung. Khu đất công trên 1.000 m² với khối nhà
+  ba tầng hai mặt tiền góc, khoảng sân trước thoáng rộng và mức thuê dự kiến
+  khoảng 28 triệu/tháng (có cơ chế ưu tiên sau đấu giá) đáp ứng trọn vẹn cả bốn
+  tiêu chí đề ra từ trưa. Trong lúc flycam ghi lại trọn vẹn hiện trạng từ trên
+  cao, các cuộc gọi kết nối với đầu mối tại địa bàn cũng được nối máy ngay tại
+  chỗ. Ngay chiều tối cùng ngày, phương án phối cảnh quy hoạch tổng thể của
+  **KTS Nguyễn Quý Thiện** kịp hoàn thiện, đặt nền tảng trực tiếp để Team của
+  anh Thiện cùng **Team NEMO** triển khai hồ sơ thiết kế sơ bộ.
 
 
   ```gallery
