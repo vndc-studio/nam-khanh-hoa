@@ -3,7 +3,7 @@ day_number: "04"
 date: 2026-12-12
 status: published
 is_latest: false
-kicker: NGÀY 04 · GÓI TRẢI NGHIỆM 5.555.555₫
+kicker: NGÀY 04 · GÓI TRẢI NGHIỆM 5.555.555 VNĐ
 title: >-
   Ngược dòng Sông Dinh, định vị trục văn hóa – tài chính biển và tư duy OPEX dẫn
   đường CAPEX
@@ -19,31 +19,20 @@ du_khao: >-
 
   Ngày làm việc thứ tư tại Phan Rang bắt đầu bằng buổi trao đổi cùng đại diện
 
-  **HTX Dịch vụ nông nghiệp Đồng Thuận** để thống nhất bộ khung phối hợp tại
+  **HTX Dịch vụ nông nghiệp Đồng Thuận** để thống nhất bộ khung phối hợp tại  
 
   chỗ, chuẩn hóa các điểm chạm dịch vụ và rà soát quỹ không gian sinh thái ven
-
   sông. Ngay sau đó, đoàn xuống thực địa khu vực **Cồn "Cười"** — dải cồn nổi tự
-  nhiên
-
-  nằm dọc triền Sông Dinh — và ghi lại khoảnh khắc tạo dáng bên chiếc xe công
-  nông của
-
-  người dân địa phương.
+  nhiên nằm dọc triền Sông Dinh — và ghi lại khoảnh khắc tạo dáng bên chiếc xe
+  công nông của người dân địa phương.
 
 
   Trong điều kiện khí hậu nắng nhiều, ít mưa đặc trưng của Nam Khánh Hòa, khu
-
   vực cồn nổi này sở hữu tầm nhìn thoáng rộng về hai bờ sông và giữ được vẻ mộc
-
   mạc hiếm có. Đoàn thống nhất định hướng biến nơi đây thành điểm chạm sinh thái
-
   trên tuyến du lịch đường sông theo tinh thần **tài sản nhẹ**: ưu tiên bảo vệ
-
   cảnh quan tự nhiên, nghiên cứu giải pháp chống sạt lở bền vững, chỉ bố trí
-
   không gian dừng chân dã ngoại hoặc lưu trú di động gọn nhẹ cho các hoạt động
-
   buổi tối ven sông thay vì bê tông hóa.
 
 
@@ -56,35 +45,30 @@ du_khao: >-
   K2
 
 
-  Đầu giờ chiều, đoàn làm việc với đại diện đơn vị lưu trú và bất động sản am
+  Đầu giờ chiều, đoàn làm việc với đại diện đơn vị lưu trú và bất động sản am  
 
   hiểu lâu năm tại địa phương để nắm bức tranh phát triển không gian đô thị biển
-
   Phan Rang, trước khi khảo sát thực địa từ mặt đất dọc trục **khu K2**.
 
 
-  Quan sát trực tiếp cho thấy hạ tầng đô thị biển tại khu vực này đã thành hình
+  Quan sát trực tiếp cho thấy hạ tầng đô thị biển tại khu vực này đã thành
+  hình  
 
   khang trang với trục đường ven biển thoáng rộng, hệ thống công viên, dãy không
-
   gian thương mại và các khối công trình quy mô lớn. Điều còn thiếu không phải
-
   là vỏ hạ tầng, mà là một **hàm lượng nội dung văn hóa và lịch trình sự kiện
-
   xuyên suốt bốn mùa** để kích hoạt dòng khách và thổi hồn vào không gian đô
-
   thị.
 
 
   Từ góc nhìn đó, đoàn đề xuất định vị trục không gian đô thị biển khu K2 trở
 
-  thành **Trung tâm Công nghiệp Văn hóa của tỉnh** — nơi hội tụ các hoạt động
+  thành **Trung tâm Công nghiệp Văn hóa của tỉnh** — nơi hội tụ các hoạt động  
 
   sáng tạo, nghệ thuật, triển lãm và lễ hội gắn với bản sắc Nam Khánh Hòa — đồng
+  thời định vị khối công trình biểu tượng trên trục biển làm **Trung tâm Tài**  
 
-  thời định vị khối công trình biểu tượng trên trục biển làm **Trung tâm Tài
-
-  chính**, tạo điểm hội tụ cho các tổ chức kinh tế và dòng vốn hướng về địa
+  **chính**, tạo điểm hội tụ cho các tổ chức kinh tế và dòng vốn hướng về địa
 
   phương.
 
@@ -99,42 +83,26 @@ du_khao: >-
 
 
   Nếu Ngày 3 là chuyến xuôi dòng từ thượng nguồn Đập Lâm Cấm ra cửa biển, thì
-
   chiều Ngày 4 đoàn chọn đi **ngược chiều**: xuất phát từ **bến thuyền Làng Hải
-
   Chữ** bên Vịnh Phan Rang rồi men ngược trở lại theo triền Sông Dinh. Vịnh biển
-
   nơi đây có địa thế kín gió, êm sóng, tàu thuyền ngư dân neo đậu san sát. Khi
-
   đi ngược từ làng chài trở vào triền sông, toàn bộ cấu trúc của sản phẩm dẫn
-
   dắt **Tour 01 — Trải nghiệm tuyến Sông Dinh Phan Rang ra biển** hiện lên rõ
-
   nét:
 
 
   - **Kiến trúc mộc mạc và sắc xanh ngọc của biển:** Ở làng chài ven biển, các
-
   ngôi nhà thường xây thấp, nhỏ và mảnh, nhưng ngôi nhà nào cũng dành vị trí
-
   trang trọng nhất cho một bàn thờ rất lớn — phản chiếu đời sống tâm linh sâu
-
   sắc của người đi biển. Hầu hết tường nhà đều sơn màu xanh ngọc của biển, nối
-
   tiếp nhau dọc những con ngõ nhỏ quanh co, rất phù hợp để thiết kế cho du khách
-
   trải nghiệm len lỏi bằng xe mô tô vào sâu bên trong và hòa mình vào nhịp sống
-
   bản địa.
 
   - **Chất hào sảng không dàn dựng:** Dọc ven biển, người dân tự nướng cá tươi,
-
   tự mở những bàn nhậu bình dị và hát karaoke tự do ngay bên tiếng sóng — không
-
   phải để làm dịch vụ chiều lòng khách, mà là phục vụ chính cuộc sống thường
-
   nhật của mình. Và câu hỏi đầy cảm hứng đặt ra cho tuyến hành trình chính là:
-
   sẽ thế nào nếu du khách được trải nghiệm chính những điều chân thực ấy?
 
 
@@ -146,42 +114,28 @@ du_khao: >-
   - **Đời sống thật, con người thật, tri thức thật:** Tuyến hành trình 3 ngày 2
 
   đêm (Thứ Sáu – Chủ Nhật, quy mô **250 khách/chuyến**, kết nối đường bay Nội
-
   Bài – Cam Ranh và xe trung chuyển chất lượng cao) kiên định từ chối việc dàn
-
   dựng "phố cổ giả" hay "làng nghề sân khấu hóa". Từ vịnh biển Làng Hải Chữ, Bãi
-
   San Hô ngược dòng Sông Dinh qua Làng Tân Thành, vùng nông sản nắng gió (nho,
-
   táo, nha đam, điều, gốm Bàu Trúc, lò ép mía truyền thống) đến điểm dừng chân
-
   sinh thái Cồn "Cười", mọi điểm chạm đều giữ nguyên nhịp sống tự nhiên.
 
-  - **Trải nghiệm tinh gọn và tái tạo cho cộng đồng:** Đoàn định hình cơ chế
+  - **Trải nghiệm tinh gọn và tái tạo cho cộng đồng:** Đoàn định hình cơ chế  
 
   trải nghiệm không tiền mặt tại các điểm chạm ẩm thực – dịch vụ địa phương
-
   (theo hình thức thẻ/lệnh bài trải nghiệm đồng bộ) và gắn du lịch với **tái tạo
-
   môi trường làng chài**: dành nguồn lực từ hoạt động du lịch để phối hợp xử lý
-
   rác thải, nước thải, làm sạch bờ biển và kết hợp hoạt động nhặt rác bãi biển
-
   sáng ngày cuối, trồng cây ghi dấu hành trình — từng bước trao lại quyền vận
-
   hành và hưởng lợi bền vững cho hợp tác xã của cư dân địa phương.
 
 
-  Buổi tối, đại diện hợp tác xã địa phương tiếp tục dẫn đoàn ghé các quán ăn
+  Buổi tối, đại diện hợp tác xã địa phương tiếp tục dẫn đoàn ghé các quán ăn  
 
   quen thuộc của người dân Phan Rang, dùng bữa và giao lưu như những người bản
-
   địa. Xuyên suốt hành trình thực địa, đoàn cũng ghim lại toàn bộ tọa độ các
-
   điểm đã đi qua lên [Bản đồ điểm chạm hành trình Phan
-
   Rang](https://maps.app.goo.gl/ntfeZcBgwDY7JYwz9?g_st=i) để làm dữ liệu thực tế
-
   đóng gói Tour mẫu.
 
 
@@ -189,13 +143,12 @@ du_khao: >-
 
 
   Cuối ngày, toàn bộ mạch tư duy thực địa được tổng kết lại bằng bản **phác thảo
-
   vẽ tay** mô tả vòng liên kết tổng thể giữa ba tầng **Thể chế – Định chế –
 
-  Thiết chế** gắn với trục **3 đơn vị pháp nhân** triển khai tại Nam Khánh Hòa,
+  Thiết chế** gắn với trục **3 đơn vị pháp nhân** triển khai tại Nam Khánh
+  Hòa,  
 
   đặt nền tảng trực quan để nối thông định hướng chính sách của địa phương với
-
   cơ chế vận hành thị trường tại cơ sở.
 
 
