@@ -2,7 +2,7 @@
 day_number: "05"
 date: 2026-12-13
 status: published
-is_latest: true
+is_latest: false
 kicker: NGÀY 05 · PANDURANGA & LỐI ĐI THỨ BA
 title: >-
   Chạm mạch nguồn Panduranga, đánh thức vật liệu bản địa và mở "lối đi thứ ba"
