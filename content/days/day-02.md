@@ -1,17 +1,28 @@
 ---
 day_number: "02"
-date: "2026-12-10"
+date: 2026-12-10
 status: published
 is_latest: false
-kicker: "NGÀY 02 · CHUỖI ĐIỀU & HỆ SINH THÁI"
-title: "Từ vùng nguyên liệu nắng gió Phước Hà – Phước Thái đến cấu trúc chuỗi giá trị hạt điều"
-sapo: "Rời trung tâm Phan Rang, ngày thứ hai đưa đoàn công tác đi sâu vào vùng nguyên liệu điều và các phiên làm việc căng sức về kinh tế nông sản — nơi những lợi thế khắc nghiệt của tự nhiên được nhìn lại như nền tảng cho một thương hiệu bản địa có sức bật dài hạn."
-du_khao: |
+kicker: NGÀY 02 · CHUỖI ĐIỀU & HỆ SINH THÁI
+title: >-
+  Từ vùng nguyên liệu nắng gió Phước Hà – Phước Thái đến cấu trúc chuỗi giá trị
+  hạt điều
+sapo: >-
+  Rời trung tâm Phan Rang, ngày thứ hai đưa đoàn công tác đi sâu vào vùng nguyên
+  liệu điều và các phiên làm việc căng sức về kinh tế nông sản — nơi những lợi
+  thế khắc nghiệt của tự nhiên được nhìn lại như nền tảng cho một thương hiệu
+  bản địa có sức bật dài hạn.
+du_khao: >-
   ### Vùng nguyên liệu thực tế và lợi thế từ sự khắc nghiệt
 
-  Đi sâu vào vùng trồng điều tại Phước Hà và Phước Thái, những con số thực tế năm 2025 hiện lên rõ ràng ngay từ sổ sách thu mua của **HTX Dịch vụ Nông nghiệp Đồng Thuận**.
+
+  Đi sâu vào vùng trồng điều tại Phước Hà và Phước Thái, những con số thực tế
+  năm 2025 hiện lên rõ ràng ngay từ sổ sách thu mua của **HTX Dịch vụ Nông
+  nghiệp Đồng Thuận**.
+
 
   ```kpis
+
   - label: "Diện tích Vùng nguyên liệu"
     value: "952,7 ha"
     sub: "Phước Hà & Phước Thái (2025)"
@@ -24,23 +35,58 @@ du_khao: |
     sub: "Dữ liệu thu mua năm 2025"
   ```
 
-  Điều khiến cả đoàn dừng lại suy ngẫm nhiều nhất trong ngày làm việc 10/12 nằm ở nghịch lý thú vị của vùng đất này: chính khí hậu nắng gió khắc nghiệt và thổ nhưỡng khô cằn bậc nhất cả nước lại là yếu tố cô đọng dưỡng chất và hương vị, tạo nên những nông sản ngon hiếm có như điều, nho, nha đam, thịt cừu. Thay vì coi nắng gió là bất lợi, cuộc trao đổi mở ra tư duy **"bán sự khắc nghiệt"** — trân trọng vẻ đẹp nguyên bản của nông sản bản địa. Minh chứng thuyết phục ngay tại chỗ là **nha đam Ninh Thuận**, nay đã vươn lên đứng đầu cả nước và cung ứng cho nhiều thương hiệu lớn. Từ thực tế ấy, một nguyên lý chung được rút ra rõ rệt: **"Du lịch là đầu ra cho tất cả nông sản"** — khi du khách đến tận nơi để nếm, nghe câu chuyện vùng đất và mang sản phẩm về, giá trị nông sản không còn bị bó hẹp ở bán thô.
+
+  Điều khiến cả đoàn dừng lại suy ngẫm nhiều nhất trong ngày làm việc 10/12 nằm
+  ở nghịch lý thú vị của vùng đất này: chính khí hậu nắng gió khắc nghiệt và thổ
+  nhưỡng khô cằn bậc nhất cả nước lại là yếu tố cô đọng dưỡng chất và hương vị,
+  tạo nên những nông sản ngon hiếm có như điều, nho, nha đam, thịt cừu. Thay vì
+  coi nắng gió là bất lợi, cuộc trao đổi mở ra tư duy **"bán sự khắc nghiệt"** —
+  trân trọng vẻ đẹp nguyên bản của nông sản bản địa. Minh chứng thuyết phục ngay
+  tại chỗ là **nha đam Ninh Thuận**, nay đã vươn lên đứng đầu cả nước và cung
+  ứng cho nhiều thương hiệu lớn. Từ thực tế ấy, một nguyên lý chung được rút ra
+  rõ rệt: **"Du lịch là đầu ra cho tất cả nông sản"** — khi du khách đến tận nơi
+  để nếm, nghe câu chuyện vùng đất và mang sản phẩm về, giá trị nông sản không
+  còn bị bó hẹp ở bán thô.
+
 
   ### Bốn tầng giá trị tuần hoàn của cây điều và bài toán thương hiệu Size 320
 
-  Nhìn kỹ hơn vào cây điều Ninh Thuận qua các phiên trao đổi ngày 10/12, cả nhóm nhận ra lâu nay thị trường mới khai thác phần nhỏ nhất của cây điều là hạt nhân rang sấy, trong khi một cây điều hoàn chỉnh chứa tới **4 tầng giá trị tuần hoàn**:
 
-  - **Tầng 1 — Nhân hạt điều:** Nguồn thu cốt lõi nếu chuẩn hóa chất lượng và thương hiệu vùng nguyên liệu.
-  - **Tầng 2 — Dầu vỏ hạt điều (CNSL / "sơn điều"):** Lớp vỏ tưởng như phụ phẩm lại chứa hợp chất giá trị cao trong công nghiệp vật liệu và sơn phủ tự nhiên.
-  - **Tầng 3 — Quả điều tươi:** Phần thịt quả giàu dưỡng chất và tannin, có thể phát triển thành thức uống lên men, sản phẩm chế biến thực phẩm hoặc chế phẩm tẩy rửa sinh học.
-  - **Tầng 4 — Lá, thân và bã vỏ:** Hoàn thiện vòng tuần hoàn sinh khối và nông nghiệp bền vững tại vườn.
+  Nhìn kỹ hơn vào cây điều Ninh Thuận qua các phiên trao đổi ngày 10/12, cả nhóm
+  nhận ra lâu nay thị trường mới khai thác phần nhỏ nhất của cây điều là hạt
+  nhân rang sấy, trong khi một cây điều hoàn chỉnh chứa tới **4 tầng giá trị
+  tuần hoàn**:
 
-  Song song với chế biến sâu là bài toán định vị chất lượng cho **điều nhân cỡ Size 320** — cỡ hạt đặc trưng, chắc vị của vùng đất nắng gió. Thay vì chạy đua sản lượng giá rẻ, hướng đi được thảo luận là xây dựng tiêu chuẩn vùng trồng theo tư duy **"đất nước thứ nhất"** và quản trị hạn ngạch như cách Hà Lan làm hoa hay Nhật Bản làm Matcha: tập trung chăm sóc và tỉa thưa khoa học để nâng năng suất từ **1 tấn lên 3 tấn/ha** trên cùng diện tích, coi công nghệ bảo quản và chế biến sau thu hoạch như "lớp mỹ phẩm" giữ trọn hương vị tự nhiên thay vì che lấp chất lượng gốc.
 
-  ![Bản vẽ tay cấu trúc chiến lược chuỗi giá trị hạt điều và hệ sinh thái Liên hiệp HTX — Ngày 10/12/2026](media/days/day-02/01-ban-ve-tay-chien-luoc-10-12-2026.webp)
+  - **Tầng 1 — Nhân hạt điều:** Nguồn thu cốt lõi nếu chuẩn hóa chất lượng và
+  thương hiệu vùng nguyên liệu.
+
+  - **Tầng 2 — Dầu vỏ hạt điều (CNSL / "sơn điều"):** Lớp vỏ tưởng như phụ phẩm
+  lại chứa hợp chất giá trị cao trong công nghiệp vật liệu và sơn phủ tự nhiên.
+
+  - **Tầng 3 — Quả/trái điều tươi:** Phần thịt quả giàu dưỡng chất và tannin, có
+  thể phát triển thành thức uống lên men, sản phẩm chế biến thực phẩm hoặc chế
+  phẩm tẩy rửa sinh học.
+
+  - **Tầng 4 — Lá, thân và bã vỏ:** Hoàn thiện vòng tuần hoàn sinh khối và nông
+  nghiệp bền vững tại vườn.
+
+
+  Song song với chế biến sâu là bài toán định vị chất lượng cho **điều nhân cỡ
+  Size 320** — cỡ hạt đặc trưng, chắc vị của vùng đất nắng gió. Thay vì chạy đua
+  sản lượng giá rẻ, hướng đi được thảo luận là xây dựng tiêu chuẩn vùng trồng
+  theo tư duy **"đất nước thứ nhất"** và quản trị hạn ngạch như cách Hà Lan làm
+  hoa hay Nhật Bản làm Matcha: tập trung chăm sóc và tỉa thưa khoa học để nâng
+  năng suất từ **1 tấn lên 3 tấn/ha** trên cùng diện tích, coi công nghệ bảo
+  quản và chế biến sau thu hoạch như "lớp mỹ phẩm" giữ trọn hương vị tự nhiên
+  thay vì che lấp chất lượng gốc.
+
+
+  ![Bản vẽ tay cấu trúc chiến lược chuỗi giá trị hạt điều và hệ sinh thái Liên
+  hiệp HTX — Ngày
+  10/12/2026](media/days/day-02/01-ban-ve-tay-chien-luoc-10-12-2026.webp)
 tai_lieu_chuyen_sau: []
 ---
-
 ### Ba khối thành phần kinh tế trong hệ sinh thái Liên hiệp HTX
 
 - **Khối 01 · Đầu vào & Sản xuất — Sản xuất và Chế biến tại chỗ:** Tập hợp vùng trồng, hộ nông dân, hợp tác xã nông nghiệp, cơ sở thu mua và nhà máy chế biến nhằm bảo đảm nguồn cung ổn định, có truy xuất nguồn gốc minh bạch và chất lượng đồng đều.
