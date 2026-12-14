@@ -26,7 +26,7 @@ du_khao: >
 
   ![Toàn cảnh Tháp Pô Klong Garai từ góc nhìn flycam giữa triền đồi xanh và
   không gian đô thị Phan
-  Rang](media/days/day-05/media/days/day-05/dji_fly_20261213_154602_0_1797213385409_photo.webp)
+  Rang](media/days/day-05/dji_fly_20261213_154602_0_1797213385409_photo.webp)
 
 
   Đứng trước cụm tháp gạch đỏ sẫm màu thời gian, câu chuyện về vùng đất
@@ -153,16 +153,16 @@ du_khao: >
     - src: "media/days/day-05/img_8220.webp"
       title: "Lối đá dẫn lên đồi Tháp Pô Klong Garai"
       caption: "Những bậc đá hoa cương đưa du khách tiếp cận cụm tháp Chăm cổ kính trên đỉnh đồi."
-    - src: "media/days/day-05/media/days/day-05/20261213_155455.webp"
+    - src: "media/days/day-05/20261213_155455.webp"
       title: "Cổng tháp hướng về đường chân trời"
       caption: "Khung cửa gạch nung cổ kính của Tháp Pô Klong Garai mở tầm nhìn thoáng rộng ra vùng đồng bằng."
-    - src: "media/days/day-05/media/days/day-05/20261213_160107.webp"
+    - src: "media/days/day-05/20261213_160107.webp"
       title: "Tháp chính Pô Klong Garai và tiền sảnh"
       caption: "Hình khối kiến trúc tháp Chăm đặc trưng với phù điêu đá chạm khắc tinh xảo trên vòm cửa."
-    - src: "media/days/day-05/media/days/day-05/20261213_160113.webp"
+    - src: "media/days/day-05/20261213_160113.webp"
       title: "Chi tiết tầng mái gạch nung nhiều cấp"
       caption: "Các tháp góc hình ngọn lửa và tượng đá giữ nguyên nét sắc sảo dưới nắng gió Phan Rang."
-    - src: "media/days/day-05/media/days/day-05/20261213_160128.webp"
+    - src: "media/days/day-05/20261213_160128.webp"
       title: "Vòm cuốn và phù điêu thần Shiva"
       caption: "Cận cảnh nghệ thuật điêu khắc đá và kỹ thuật tạo hình vòm gạch đặc trưng của nghệ nhân Chăm xưa."
     - src: "media/days/day-05/img_8198.webp"
