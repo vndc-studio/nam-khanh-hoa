@@ -1192,3 +1192,60 @@ a, button, .timeline-pill, .jump-pill, .doc-card, .pager-btn {
   word-break: normal;
   min-width: 112px;
 }
+/* === V35: DOC CARDS FOR NESTED NUMBERED LISTS (DAY 06) === */
+.md-prose ul > li > ol {
+  list-style: none;
+  padding-left: 0;
+  margin: 16px 0 10px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  counter-reset: vndc-doc-card;
+}
+@media (max-width: 760px) {
+  .md-prose ul > li > ol {
+    grid-template-columns: 1fr;
+  }
+}
+.md-prose ul > li > ol > li {
+  counter-increment: vndc-doc-card;
+  position: relative;
+  background: var(--surface, #FFFFFF);
+  border: 1px solid var(--border, #E5DFD3);
+  border-top: 3px solid var(--accent, #163C30);
+  border-radius: var(--radius-md, 12px);
+  padding: 16px 18px 16px 52px;
+  margin: 0;
+  box-shadow: var(--shadow-sm, 0 2px 10px rgba(22, 60, 48, 0.05));
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: var(--ink, #1B2420);
+}
+.md-prose ul > li > ol > li::before {
+  content: "0" counter(vndc-doc-card);
+  position: absolute;
+  left: 14px;
+  top: 16px;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm, 8px);
+  background: var(--accent, #163C30);
+  color: #FAF8F4;
+  font-size: 0.78rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 0.03em;
+}
+.md-prose ul > li > ol > li > strong:first-child,
+.md-prose ul > li > ol > li > p:first-child > strong:first-child {
+  display: block;
+  color: var(--accent, #163C30);
+  font-size: 0.99rem;
+  line-height: 1.42;
+  margin-bottom: 6px;
+}
+.md-prose ul > li > ol > li p {
+  margin: 0;
+}
