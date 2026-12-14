@@ -148,7 +148,7 @@ du_khao: >-
 
   items:
     - src: "media/days/day-05/img_8171.webp"
-      title: "Không gian bên trong Trùng Sơn Cổ Tự"
+      title: "Không gian bên trong Thiền viện Trúc Lâm"
       caption: "Hình ảnh Thiền sư Trúc Lâm"
     - src: "media/days/day-05/img_8220.webp"
       title: "Lối đá dẫn lên đồi Tháp Pô Klong Garai"
