@@ -14,8 +14,6 @@ sapo: >-
   chính OPEX đi trước, dẫn đường cho CAPEX.
 du_khao: >-
   ### Buổi sáng: Kết nối đầu cầu địa phương và khảo sát Cồn "Cười" trên Sông
-
-
   Dinh
 
 
@@ -55,8 +53,6 @@ du_khao: >-
 
 
   ### Trưa – Đầu chiều: Đối thoại hạ tầng lưu trú và góc nhìn quy hoạch trục khu
-
-
   K2
 
 
@@ -99,8 +95,6 @@ du_khao: >-
 
 
   ### Buổi chiều – Tối: Ngược dòng Ngày 3, nhịp sống làng chài và hình hài Tour
-
-
   01
 
 
