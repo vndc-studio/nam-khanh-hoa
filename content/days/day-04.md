@@ -19,7 +19,7 @@ du_khao: >-
 
   Ngày làm việc thứ tư tại Phan Rang bắt đầu bằng buổi trao đổi cùng đại diện
 
-  **HTX Dịch vụ nông nghiệp Đồng Thuận** để thống nhất bộ khung phối hợp tại  
+  **HTX Dịch vụ nông nghiệp Đồng Thuận** để thống nhất bộ khung phối hợp tại
 
   chỗ, chuẩn hóa các điểm chạm dịch vụ và rà soát quỹ không gian sinh thái ven
   sông. Ngay sau đó, đoàn xuống thực địa khu vực **Cồn "Cười"** — dải cồn nổi tự
@@ -45,14 +45,14 @@ du_khao: >-
   K2
 
 
-  Đầu giờ chiều, đoàn làm việc với đại diện đơn vị lưu trú và bất động sản am  
+  Đầu giờ chiều, đoàn làm việc với đại diện đơn vị lưu trú và bất động sản am
 
   hiểu lâu năm tại địa phương để nắm bức tranh phát triển không gian đô thị biển
   Phan Rang, trước khi khảo sát thực địa từ mặt đất dọc trục **khu K2**.
 
 
   Quan sát trực tiếp cho thấy hạ tầng đô thị biển tại khu vực này đã thành
-  hình  
+  hình
 
   khang trang với trục đường ven biển thoáng rộng, hệ thống công viên, dãy không
   gian thương mại và các khối công trình quy mô lớn. Điều còn thiếu không phải
@@ -63,12 +63,10 @@ du_khao: >-
 
   Từ góc nhìn đó, đoàn đề xuất định vị trục không gian đô thị biển khu K2 trở
 
-  thành **Trung tâm Công nghiệp Văn hóa của tỉnh** — nơi hội tụ các hoạt động  
+  thành **Trung tâm Công nghiệp Văn hóa của tỉnh** — nơi hội tụ các hoạt động
 
   sáng tạo, nghệ thuật, triển lãm và lễ hội gắn với bản sắc Nam Khánh Hòa — đồng
-  thời định vị khối công trình biểu tượng trên trục biển làm **Trung tâm Tài**  
-
-  **chính**, tạo điểm hội tụ cho các tổ chức kinh tế và dòng vốn hướng về địa
+  thời định vị khối công trình biểu tượng trên trục biển làm **Trung tâm Tài chính**, tạo điểm hội tụ cho các tổ chức kinh tế và dòng vốn hướng về địa
 
   phương.
 
@@ -120,7 +118,7 @@ du_khao: >-
   táo, nha đam, điều, gốm Bàu Trúc, lò ép mía truyền thống) đến điểm dừng chân
   sinh thái Cồn "Cười", mọi điểm chạm đều giữ nguyên nhịp sống tự nhiên.
 
-  - **Trải nghiệm tinh gọn và tái tạo cho cộng đồng:** Đoàn định hình cơ chế  
+  - **Trải nghiệm tinh gọn và tái tạo cho cộng đồng:** Đoàn định hình cơ chế
 
   trải nghiệm không tiền mặt tại các điểm chạm ẩm thực – dịch vụ địa phương
   (theo hình thức thẻ/lệnh bài trải nghiệm đồng bộ) và gắn du lịch với **tái tạo
@@ -130,7 +128,7 @@ du_khao: >-
   hành và hưởng lợi bền vững cho hợp tác xã của cư dân địa phương.
 
 
-  Buổi tối, đại diện hợp tác xã địa phương tiếp tục dẫn đoàn ghé các quán ăn  
+  Buổi tối, đại diện hợp tác xã địa phương tiếp tục dẫn đoàn ghé các quán ăn
 
   quen thuộc của người dân Phan Rang, dùng bữa và giao lưu như những người bản
   địa. Xuyên suốt hành trình thực địa, đoàn cũng ghim lại toàn bộ tọa độ các
@@ -146,7 +144,7 @@ du_khao: >-
   vẽ tay** mô tả vòng liên kết tổng thể giữa ba tầng **Thể chế – Định chế –
 
   Thiết chế** gắn với trục **3 đơn vị pháp nhân** triển khai tại Nam Khánh
-  Hòa,  
+  Hòa,
 
   đặt nền tảng trực quan để nối thông định hướng chính sách của địa phương với
   cơ chế vận hành thị trường tại cơ sở.
