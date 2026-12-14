@@ -3,7 +3,7 @@ day_number: "05"
 date: 2026-12-13
 status: published
 is_latest: false
-kicker: NGÀY 05 · PANDURANGA & LỐI ĐI THỨ BA
+kicker: NGÀY 05 · LỐI ĐI THỨ BA
 title: >-
   Chạm mạch nguồn Panduranga, đánh thức vật liệu bản địa và mở "lối đi thứ ba"
   từ dòng tiền thật.
@@ -13,7 +13,7 @@ sapo: >-
   nghiệm vật liệu bản địa cho lưu trú cao cấp, đồng thời đặt ra "lối đi thứ ba"
   từ kinh tế trải nghiệm và cách điều phối dự án đa ngành theo hành vi về tiền.
 du_khao: >-
-  ### Mạch 1: Nối liền trục tâm linh &amp; mạch thủy lợi vùng đất Panduranga
+  ### Nối liền trục tâm linh &amp; mạch thủy lợi vùng đất Panduranga
 
 
   Ngày khảo sát thứ năm mở ra một lớp chiều sâu khác cho bản đồ trải nghiệm Nam
@@ -38,7 +38,7 @@ du_khao: >-
   dải rừng núi phía tây suốt nhiều thế hệ.
 
 
-  ### Mạch 2: Cảm hứng từ đống đất đỏ pha cát mịn, dầu điều, tre và gạch Chăm
+  ### Cảm hứng từ đống đất đỏ pha cát mịn, dầu điều và gạch Chăm
 
 
   *Lưu ý: Đây mới là suy nghĩ cảm hứng nảy sinh trực tiếp tại thực địa để mở
@@ -50,9 +50,9 @@ du_khao: >-
   này giàu cảnh quan và di sản nhưng vẫn thiếu những **nơi lưu trú mang đúng hơi
   thở bản địa**. Nhìn nắm đất tại chỗ, đoàn đặt câu hỏi liệu có thể dựng những
   không gian nghỉ dưỡng nhanh gọn, chi phí vật liệu địa phương rất nhẹ — *"kiểu
-  nhà cho người nghèo"* về giá thành đầu vào từ **đất tại chỗ, dầu vỏ điều và
-  tre** — nhưng hoàn thiện đủ tinh tế để đạt chuẩn **"barefoot luxury"** phục vụ
-  **tour premium** hay không?
+  nhà cho người nghèo"* về giá thành đầu vào từ **đất tại chỗ, dầu vỏ điều** —
+  nhưng hoàn thiện đủ tinh tế để đạt chuẩn **"barefoot luxury"** phục vụ **tour
+  premium** hay không?
 
 
   ![Đống đất đỏ pha cát mịn tại thực địa Nam Khánh Hòa gợi mở cảm hứng vật liệu
@@ -76,7 +76,7 @@ du_khao: >-
   hứng mở hướng nghiên cứu tại thực địa, chưa phải phương án thiết kế chốt).*
 
 
-  ### Mạch 3: Giữ gốc đời sống làng chài và câu chuyện "Lối đi thứ ba"
+  ### Giữ gốc đời sống làng chài và câu chuyện "Lối đi thứ ba"
 
 
   Trong các cuộc trao đổi xuyên suốt ngày làm việc, một nguyên tắc được cả đoàn
@@ -196,7 +196,7 @@ Khi một hệ sinh thái chạy cùng lúc nhiều mảng — từ **xây dựn
 2. **Hạ tầng giao dịch:** Toàn bộ dòng tiền và chứng từ được chuẩn hóa theo **Thông tư 99** (quy định chế độ kế toán doanh nghiệp mới thay thế Thông tư 200) cùng hệ thống luật thuế, kế toán, kiểm toán hiện hành.
 3. **Bộ máy quản trị nằm ở giữa:** Thay vì đọc từng báo cáo chuyên môn rời rạc, bộ máy quản trị đứng giữa hai lớp trên để đọc dữ liệu giao dịch thống nhất, theo sát tiến độ của mọi ngành trên cùng một mặt bằng số liệu.
 
-Điểm mấu chốt của cách tiếp cận này nằm ở một nguyên lý quản trị thực tế: kế toán pháp định là bước ghi nhận hệ quả, còn kỷ luật vận hành phải bắt đầu từ việc phân tách rạch ròi từng hành vi về tiền ngay khi giao dịch phát sinh. Hệ quản trị dòng tiền nội bộ này không thay thế sổ sách kế toán theo luật, mà đóng vai trò bộ lọc thời gian thực để đối chiếu minh bạch vào chuẩn mực kế toán – thuế hiện hành (theo **Thông tư 99/2025/TT-BTC**). Toàn bộ dòng chảy tài chính của một dự án đa ngành nhờ đó được kiểm soát trọn vẹn qua 6 nhóm hành vi rõ ràng:
+Điểm mấu chốt của cách tiếp cận này nằm ở một nguyên lý quản trị thực tế: kế toán pháp định là bước ghi nhận hệ quả, còn nguyên tắc vận hành phải bắt đầu từ việc phân tách rạch ròi từng hành vi về tiền ngay khi giao dịch phát sinh. Hệ quản trị dòng tiền nội bộ này không thay thế sổ sách kế toán theo luật, mà đóng vai trò bộ lọc thời gian thực để đối chiếu minh bạch vào chuẩn mực kế toán – thuế hiện hành (theo **Thông tư 99/2025/TT-BTC**). Toàn bộ dòng chảy tài chính của một dự án đa ngành nhờ đó được kiểm soát trọn vẹn qua các nhóm hành vi về giao dịch:
 
 - Tập trung nguồn lực và điều phối theo kế hoạch: Gom dòng vốn về một đầu mối minh bạch, kiểm soát chặt và chỉ giải ngân theo từng hạng mục thực thi đã được phê duyệt.
 - Kinh doanh trực tiếp và vận hành chuỗi cung ứng: Tách rạch ròi giữa doanh thu trao đổi ngang giá ("tiền đâu hàng đấy") với dòng chi trả cho nhà cung cấp, mặt bằng, vật tư và nhân lực vận hành ở đầu vào.
