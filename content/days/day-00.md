@@ -61,7 +61,7 @@ Từ nền tảng đó, VNDC cấu trúc **3 lớp giải pháp danh mục đầ
 
 - **Lớp sản phẩm chiến lược:** Xây dựng nhóm sản phẩm chủ lực tạo sức hút nguồn lực vào địa phương, hình thành cơ chế tạo nguồn thu và đóng góp bền vững cho kinh tế Nam Khánh Hòa.
 - **Lớp trụ sở và không gian kết nối:** Tổ chức trụ sở chung quy tụ văn phòng đại diện và chi nhánh của các bên đồng hành, vận hành trên phương án tính toán minh bạch giữa chi phí thuê – vận hành chung và quyền lợi thương mại dài hạn.
-- **Lớp dự án trọng điểm trên 5 mục tiêu cơ sở dữ liệu:** Chuẩn hóa dữ liệu thực địa làm tài sản đầu tư quanh 5 trụ cột: **Tri thức bản địa · Thiết kế đô thị · Dịch vụ địa phương · Nghệ thuật và đương đại · Phát triển làng nghề**.
+- **Lớp dự án trọng điểm trên 5 mục tiêu cơ sở dữ liệu:** Chuẩn hóa dữ liệu thực địa làm tài sản đầu tư quanh 5 trụ cột: **Tri thức bản địa · Thiết kế đô thị · Dịch vụ địa phương · Phát triển làng nghề · Nghệ thuật đương đại.**
 
 ### Mục tiêu kết quả giai đoạn này
 
