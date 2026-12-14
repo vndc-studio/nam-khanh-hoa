@@ -1127,3 +1127,36 @@ body {
 .day-article.is-overview .sec-tai-lieu {
   padding-top: 18px;
 }
+
+/* ==================== UX/UI OVERFLOW FIX & PERFORMANCE (v3.1) ==================== */
+html, body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+.day-article {
+  width: 100%;
+  min-width: 0;
+}
+.md-prose {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.docs-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+.doc-card {
+  max-width: 100%;
+  overflow: hidden;
+}
+.doc-summary {
+  white-space: normal;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.content-section,
+.gallery-block {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 420px;
+}
