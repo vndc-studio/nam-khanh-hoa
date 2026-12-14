@@ -1,7 +1,7 @@
 ---
 day_number: "04"
 date: 2026-12-12
-status: draft
+status: published
 is_latest: true
 kicker: NGÀY 04 · NAM KHÁNH HÒA
 title: >-
