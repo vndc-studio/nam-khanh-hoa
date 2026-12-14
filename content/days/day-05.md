@@ -12,8 +12,8 @@ sapo: >-
   trình Ngày 5 nối liền mạch văn hóa Phật giáo – Chăm Pa, gợi mở hướng thử
   nghiệm vật liệu bản địa cho lưu trú cao cấp, đồng thời đặt ra "lối đi thứ ba"
   từ kinh tế trải nghiệm và cách điều phối dự án đa ngành theo hành vi về tiền.
-du_khao: >
-  ### Mạch 1: Nối liền trục tâm linh & mạch thủy lợi vùng đất Panduranga
+du_khao: >-
+  ### Mạch 1: Nối liền trục tâm linh &amp; mạch thủy lợi vùng đất Panduranga
 
 
   Ngày khảo sát thứ năm mở ra một lớp chiều sâu khác cho bản đồ trải nghiệm Nam
@@ -96,7 +96,10 @@ du_khao: >
 
   | Hướng tiếp cận | Cách vận hành | Điểm nghẽn hoặc lợi thế thực tế |
 
-  | :--- | :--- | :--- |
+  | :---------------------------------------------------------------------- |
+  :-------------------------------------------------------------------------- |
+  :------------------------------------------------------------------------------------------------------------------------------------------------------
+  |
 
   | **Lối 1: Giải ngân đầu tư công** | Dựa vào ngân sách nhà nước và các dự án
   hạ tầng truyền thống. | Phụ thuộc quy trình phân bổ vốn công và chu kỳ giải
@@ -106,7 +109,7 @@ du_khao: >
   nghỉ dưỡng quy mô lớn. | Phụ thuộc thủ tục quỹ đất và tiến độ thẩm định, phê
   duyệt thường kéo dài. |
 
-  | **Lối 3: Kích hoạt từ kinh tế trải nghiệm & thị trường thực chất** | Lấy
+  | **Lối 3: Kích hoạt từ kinh tế trải nghiệm &amp; thị trường thực chất** | Lấy
   dòng khách thật, tiêu dùng thật và nông sản bản địa làm lực đẩy trước. | Tận
   dụng ngay hạ tầng sẵn có để chứng minh dòng tiền thực trong cửa sổ tăng trưởng
   **GRDP hai con số (12–13%)** gắn với **Nghị quyết 21 (2027–2030)**. |
@@ -145,11 +148,8 @@ du_khao: >
 
   items:
     - src: "media/days/day-05/img_8171.webp"
-      title: "Không gian Thiền viện Trúc Lâm Viên Ngộ"
-      caption: "Góc hành lang gỗ ấm áp với bức họa thiền sư Trúc Lâm và thư pháp tại Thiền viện Trúc Lâm Viên Ngộ."
-    - src: "media/days/day-05/img_8177.webp"
-      title: "Trùng Sơn Cổ Tự trên núi Đá Chồng"
-      caption: "Mái ngói đỏ bên những khối đá hoa cương tự nhiên nhìn xuống toàn cảnh Vịnh Ninh Chữ và Phan Rang."
+      title: "Không gian bên trong Trùng Sơn Cổ Tự"
+      caption: "Hình ảnh Thiền sư Trúc Lâm"
     - src: "media/days/day-05/img_8220.webp"
       title: "Lối đá dẫn lên đồi Tháp Pô Klong Garai"
       caption: "Những bậc đá hoa cương đưa du khách tiếp cận cụm tháp Chăm cổ kính trên đỉnh đồi."
