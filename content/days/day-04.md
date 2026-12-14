@@ -3,7 +3,7 @@ day_number: "04"
 date: 2026-12-12
 status: published
 is_latest: true
-kicker: NGÀY 04 · NAM KHÁNH HÒA
+kicker: NGÀY 04 · GÓI TRẢI NGHIỆM 5.555.555₫
 title: >-
   Ngược dòng Sông Dinh, định vị trục văn hóa – tài chính biển và tư duy OPEX dẫn
   đường CAPEX
