@@ -49,7 +49,7 @@
       var norm = C.normalizeMediaPath(src);
       return [
         '<figure class="md-figure" data-zoom-src="' + C.escapeHtml(norm) + '" data-zoom-cap="' + C.escapeHtml(alt) + '">',
-        '  <img src="' + C.escapeHtml(norm) + '" alt="' + C.escapeHtml(alt) + '" loading="lazy" />',
+        '  <img src="' + C.escapeHtml(norm) + '" alt="' + C.escapeHtml(alt) + '" loading="lazy" decoding="async" />',
         alt ? '  <figcaption>' + C.escapeHtml(alt) + '</figcaption>' : "",
         '</figure>'
       ].join("\n");
@@ -276,9 +276,14 @@
       return;
     }
 
-    var res = await fetch("./content/days/" + entry.file);
-    if (!res.ok) throw new Error("Không tải được bài viết " + entry.file);
-    var raw = await res.text();
+    if (!window.__dayCache) window.__dayCache = Object.create(null);
+    var raw = window.__dayCache[entry.file];
+    if (!raw) {
+      var res = await fetch("./content/days/" + entry.file);
+      if (!res.ok) throw new Error("Không tải được bài viết " + entry.file);
+      raw = await res.text();
+      window.__dayCache[entry.file] = raw;
+    }
     var parsed = parseFrontmatter(raw);
     var meta = parsed.meta || {};
     var body = parsed.body || "";
@@ -352,6 +357,21 @@
     C.hydrateComponents(document.getElementById("day-article"), openLightbox);
     setupScrollSpy();
     renderPager(entry.day_number);
+    var activeMob = document.querySelector("#mobile-timeline .is-active");
+    if (activeMob && activeMob.scrollIntoView) {
+      try { activeMob.scrollIntoView({ inline: "center", block: "nearest", behavior: "smooth" }); } catch (e) {}
+    }
+    setTimeout(function () {
+      if (!window.__dayCache) window.__dayCache = Object.create(null);
+      var idx = manifestDays.findIndex(function (d) { return d.day_number === entry.day_number; });
+      [manifestDays[idx - 1], manifestDays[idx + 1]].forEach(function (nb) {
+        if (nb && nb.file && nb.status !== "draft" && !window.__dayCache[nb.file]) {
+          fetch("./content/days/" + nb.file).then(function (r) { return r.ok ? r.text() : null; }).then(function (t) {
+            if (t) window.__dayCache[nb.file] = t;
+          }).catch(function () {});
+        }
+      });
+    }, 250);
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
