@@ -34,10 +34,7 @@ du_khao: >
   Ban Vận động để xây dựng chiến lược cho Liên hiệp HTX trên **5 tiêu chí nhận
   diện**: **Vị thế địa lý · Vị thế thể chế · Vị thế kinh tế · Vị thế giao dịch ·
   Vị thế biểu tượng**.
-tai_lieu_chuyen_sau:
-  - tag: Hồ sơ
-    title: Hồ sơ Định hướng Phát triển Kinh tế Địa phương Nam Khánh Hòa
-    url: https://drive.google.com/drive/folders/1vZ2e1AnfC3FU4xShk4a3VwkcFIrYT1vu
+tai_lieu_chuyen_sau: []
 ---
 ### Vị thế VNDC, Liên kết Kim cương và cấu trúc danh mục đầu tư
 
