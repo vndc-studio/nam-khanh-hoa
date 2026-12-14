@@ -14,7 +14,7 @@ sapo: >-
   đoạn 2027–2031), hoàn thiện Cổng thông tin Nhật ký Hành trình, và bóc tách vai
   trò "vốn mồi" của Quỹ Đầu tư phát triển địa phương trước mục tiêu tăng trưởng
   hai con số.
-du_khao: >
+du_khao: >-
   ### Một ngày không bước chân ra ngoài thực địa
 
 
@@ -55,32 +55,6 @@ du_khao: >
   và đồng bộ nội dung cho chính trang **Nhật ký Hành trình** này — biến mỗi ngày
   khảo sát thành một bản ghi minh bạch, có thể tra cứu và kiểm chứng công khai
   ngay trong lúc công việc đang diễn ra.
-
-
-  ![Ảnh minh họa cho nhịp làm việc xuyên đêm hoàn thiện bộ 4 văn bản chuẩn Nghị
-  định 30 và Cổng thông tin Nhật ký Hành trình — vì Ngày 6 tập trung thảo luận
-  nội bộ và biên soạn, không đi thực
-  địa](media/days/day-06/media/days/day-06/day06-bien-tap-xuyen-dem.webp)
-
-
-  ```gallery
-
-  layout: swipe
-
-  title: "Bối cảnh không gian & 4 trụ cột tăng trưởng của Khánh Hòa (03 ảnh tư
-  liệu)"
-
-  items:
-    - src: "media/days/day-06/media/days/day-06/day06-khanh-hoa-skyline.webp"
-      title: "Trục đô thị biển Khánh Hòa"
-      caption: "Toàn cảnh trục đô thị biển Khánh Hòa — đại diện cho trụ cột Đô thị – Xây dựng và Du lịch – Dịch vụ trong mục tiêu tăng trưởng hai con số (Ảnh tư liệu)."
-    - src: "media/days/day-06/media/days/day-06/day06-nam-khanh-hoa-vinh-hy.webp"
-      title: "Không gian biển – vịnh Nam Khánh Hòa"
-      caption: "Trục kết nối du lịch sinh thái, kinh tế biển và dịch vụ bền vững tại vùng đất Nam Khánh Hòa (Ảnh tư liệu)."
-    - src: "media/days/day-06/media/days/day-06/day06-nam-khanh-hoa-nang-luong.webp"
-      title: "Hạ tầng năng lượng tái tạo Nam Khánh Hòa"
-      caption: "Lợi thế nắng gió trở thành hạ tầng năng lượng sạch — một trong 4 trụ cột động lực tăng trưởng theo Nghị quyết 01-NQ/TU (Ảnh tư liệu)."
-  ```
 tai_lieu_chuyen_sau:
   - tag: Hồ sơ Pháp lý · NĐ 30
     title: Bộ 4 văn bản chuẩn Nghị định 30 (Cập nhật 14/12/2026)
