@@ -3,19 +3,20 @@ day_number: "06"
 date: 2026-12-14
 status: published
 is_latest: true
-kicker: NGÀY 06 · HỒ SƠ
+kicker: NGÀY 06 · CHẠY HỒ SƠ
 title: >-
   Một ngày không bước chân thực địa: Chạy nước rút hoàn thiện hồ sơ và bài toán
   Quỹ cho tăng trưởng hai con số
 sapo: >-
   Ngày thứ sáu không có chuyến khảo sát ngoài trời và không có ảnh thực địa của
   đoàn. Toàn bộ thời gian từ sáng đến khuya dành cho nhịp chạy nước rút chuẩn
-  hóa trọn bộ 4 văn bản Nghị định 30 (với 32 chương trình, dự án ưu tiên giai
-  đoạn 2027–2031), hoàn thiện Cổng thông tin Nhật ký Hành trình, và bóc tách vai
-  trò "vốn mồi" của Quỹ Đầu tư phát triển địa phương trước mục tiêu tăng trưởng
-  hai con số.
-du_khao: |
+  hóa trọn bộ 4 văn bản (với 32 chương trình, dự án ưu tiên giai đoạn
+  2027–2031), hoàn thiện Cổng thông tin Nhật ký Hành trình, và bóc tách vai trò
+  "vốn mồi" của Quỹ Đầu tư phát triển địa phương trước mục tiêu tăng trưởng hai
+  con số.
+du_khao: >-
   ### Một ngày không bước chân ra ngoài thực địa
+
 
   Khác với năm ngày trước đầy nắng gió sông biển và những chặng di chuyển nối
   tiếp, Ngày thứ sáu (14/12/2026) là một ngày **không có bước chân du hành ngoài
@@ -24,9 +25,12 @@ du_khao: |
   giữa những áp lực chồng chất từ cả hai phía: yêu cầu về độ chặt pháp lý từ bên
   ngoài và bài toán chốt lập trường, phân vai minh bạch ngay từ bên trong.
 
-  Trong một hành trình kiến tạo dự án địa phương, những ngày ngồi yên trong
+
+  Trong một hành trình kiến tạo dự án địa phương, những ngày ngồi yên trong  
+
   phòng làm việc thường lại là những ngày căng thẳng nhất. Ba mạch việc lớn được
   đẩy song song suốt cả ngày:
+
 
   - **Làm việc sâu với đầu mối địa phương và thống nhất nội bộ:** Đoàn duy trì
   nhịp trao đổi liên tục với đại diện **HTX Dịch vụ nông nghiệp Đồng Thuận**
@@ -72,7 +76,7 @@ tai_lieu_chuyen_sau:
 ---
 ### Quỹ: Khớp nối còn thiếu giữa tăng trưởng hai con số và kỷ luật ngân sách
 
-Lãnh đạo địa phương bước vào giai đoạn 2026–2030 trong một phép toán hai chiều rất chặt. Một bên là mệnh lệnh **tăng trưởng kinh tế hai con số** — cụ thể hóa từ **Kết luận 18-KL/TW** (GDP từ 10%/năm) đến **Nghị quyết 01-NQ/TU** của Tỉnh ủy Khánh Hòa trên 4 trụ cột: *Công nghiệp, Năng lượng, Du lịch – Dịch vụ và Đô thị – Xây dựng*. Bên kia là **trần nợ công không quá 60% GDP** cùng kỷ luật hạch toán hiệu quả ngày càng nghiêm ngặt.
+Lãnh đạo địa phương bước vào giai đoạn 2026–2030 trong một thế lưỡng nan. Một bên là mệnh lệnh **tăng trưởng kinh tế hai con số** — cụ thể hóa từ **Kết luận 18-KL/TW** (GDP từ 10%/năm) đến **Nghị quyết 01-NQ/TU** của Tỉnh ủy Khánh Hòa trên 4 trụ cột: *Công nghiệp, Năng lượng, Du lịch – Dịch vụ và Đô thị – Xây dựng*. Bên kia là **trần nợ công không quá 60% GDP** cùng kỷ luật hạch toán hiệu quả ngày càng nghiêm ngặt.
 
 Khi ngân sách không thể gánh hết và mô hình dự án đơn lẻ tiềm ẩn rủi ro pháp lý, địa phương không thể chỉ trông chờ vào giải ngân đầu tư công. Đáp án nằm ở một công cụ đã có sẵn trong khung pháp luật: **Quỹ Đầu tư phát triển địa phương**.
 
