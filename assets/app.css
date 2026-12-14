@@ -1160,3 +1160,23 @@ html, body {
   content-visibility: auto;
   contain-intrinsic-size: auto 420px;
 }
+
+/* ==================== UX POLISH & TOUCH REFINEMENT (v3.3) ==================== */
+a, button, .timeline-pill, .jump-pill, .doc-card, .pager-btn {
+  -webkit-tap-highlight-color: transparent;
+}
+.mobile-timeline-bar {
+  scrollbar-width: none;
+}
+.mobile-timeline-bar::-webkit-scrollbar {
+  display: none;
+}
+.lightbox {
+  overscroll-behavior: contain;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+.lightbox-close {
+  width: 44px;
+  height: 44px;
+}
