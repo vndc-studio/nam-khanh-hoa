@@ -364,7 +364,7 @@
     setTimeout(function () {
       if (!window.__dayCache) window.__dayCache = Object.create(null);
       var idx = manifestDays.findIndex(function (d) { return d.day_number === entry.day_number; });
-      [manifestDays[idx - 1], manifestDays[idx + 1]].forEach(function (nb) {
+      manifestDays.forEach(function (nb) {
         if (nb && nb.file && nb.status !== "draft" && !window.__dayCache[nb.file]) {
           fetch("./content/days/" + nb.file).then(function (r) { return r.ok ? r.text() : null; }).then(function (t) {
             if (t) window.__dayCache[nb.file] = t;
