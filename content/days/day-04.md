@@ -12,7 +12,7 @@ sapo: >-
   tuyến Làng Hải Chữ – Sông Dinh để định hình Tour 01 (5.555.555 VNĐ/khách), xác
   lập kiến trúc 3 đơn vị rẽ nhánh từ Liên hiệp HTX và nguyên lý kỷ luật tài
   chính OPEX đi trước, dẫn đường cho CAPEX.
-du_khao: |
+du_khao: >-
   ### Buổi sáng: Kết nối đầu cầu địa phương và khảo sát Cồn "Cười" trên Sông
   Dinh
 
