@@ -1,0 +1,43 @@
+name: Sync Drafts from Google Drive
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 * * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  sync-drive-to-github:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          pip install --quiet google-api-python-client google-auth pillow pillow-heif pyyaml
+
+      - name: Sync Drive queue to draft content & WebP media
+        env:
+          GDRIVE_SA_JSON: ${{ secrets.GDRIVE_SA_JSON }}
+          GDRIVE_QUEUE_FOLDER_ID: ${{ secrets.GDRIVE_QUEUE_FOLDER_ID }}
+        run: python3 scripts/sync_drive.py
+
+      - name: Commit new drafts and WebP images
+        run: |
+          git config user.name "VNDC Auto-Sync Bot"
+          git config user.email "bot@vndc.local"
+          git add content/days media/days
+          if git diff --cached --quiet; then
+            echo "Khong co tep moi can dong bo."
+          else
+            git commit -m "chore(sync): dong bo ban nhap & anh WebP tu Google Drive"
+            git push
+          fi

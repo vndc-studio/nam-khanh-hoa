@@ -1,0 +1,52 @@
+{
+  "days": [
+    {
+      "file": "day-00.md",
+      "day_number": "00",
+      "date": "2026-12-08",
+      "kicker": "NGÀY 00 · THÔNG TIN DỰ ÁN",
+      "title": "Nam Khánh Hòa: Từ nguồn lực phân tán đến hệ sinh thái kinh tế địa phương",
+      "sapo": "Tài nguyên không tự động thành tài sản, và tài sản không tự động tạo ra thị trường. Trang này khái quát cách VNDC cùng các đối tác tổ chức nguồn lực, thiết kế danh mục đầu tư và định hình cấu trúc vận hành cho vùng đất Nam Khánh Hòa trước khi bước vào từng ngày thực địa.",
+      "is_latest": false,
+      "has_du_khao": true,
+      "has_goc_nhin": true,
+      "has_tai_lieu": true
+    },
+    {
+      "file": "day-01.md",
+      "day_number": "01",
+      "date": "2026-12-09",
+      "kicker": "NGÀY 01 · TRỤ SỞ PHAN RANG",
+      "title": "Từ mặt bằng hiện hữu đến hình hài ngôi nhà chung tại Phan Rang",
+      "sapo": "Chuyến công tác Nam Khánh Hòa mở màn bằng một ngày đi thực địa dày đặc giữa trung tâm Phan Rang — đo đạc từng góc phố, đối chiếu năm phương án địa điểm và phác thảo ngay tại chỗ diện mạo đầu tiên cho trụ sở chung của Liên hiệp HTX.",
+      "is_latest": false,
+      "has_du_khao": true,
+      "has_goc_nhin": false,
+      "has_tai_lieu": false
+    },
+    {
+      "file": "day-02.md",
+      "day_number": "02",
+      "date": "2026-12-10",
+      "kicker": "NGÀY 02 · CHUỖI ĐIỀU & HỆ SINH THÁI",
+      "title": "Từ vùng nguyên liệu nắng gió Phước Hà – Phước Thái đến cấu trúc chuỗi giá trị hạt điều",
+      "sapo": "Rời trung tâm Phan Rang, ngày thứ hai đưa đoàn công tác đi sâu vào vùng nguyên liệu điều và các phiên làm việc căng sức về kinh tế nông sản — nơi những lợi thế khắc nghiệt của tự nhiên được nhìn lại như nền tảng cho một thương hiệu bản địa có sức bật dài hạn.",
+      "is_latest": false,
+      "has_du_khao": true,
+      "has_goc_nhin": true,
+      "has_tai_lieu": false
+    },
+    {
+      "file": "day-03.md",
+      "day_number": "03",
+      "date": "2026-12-11",
+      "kicker": "NGÀY 03 · DU KHẢO \"A LITTLE NINH THUẬN\"",
+      "title": "Du khảo \"A Little Ninh Thuận\": Từ ký ức Nha Hố, xuôi dòng Sông Cái đến cầu nối tri thức",
+      "sapo": "Nếu ngày đầu tiên ở Phan Rang là chặng đi tìm một địa chỉ cụ thể để đặt trụ sở và ngày thứ hai nối mạch hệ sinh thái kinh tế trên trang giấy, thì ngày thứ ba (11/12/2026) là lúc cả đoàn mang toàn bộ câu hỏi ra đối diện trực tiếp với mặt đất — để dáng hình của một \"A Little Ninh Thuận\" dần hiện lên rõ nét.",
+      "is_latest": true,
+      "has_du_khao": true,
+      "has_goc_nhin": true,
+      "has_tai_lieu": false
+    }
+  ]
+}

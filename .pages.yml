@@ -1,0 +1,116 @@
+media:
+  input: media
+  output: media
+
+actions:
+  - name: sync-drive
+    label: Đồng bộ Nháp từ Google Drive
+    workflow: sync-drive.yml
+
+content:
+  - name: days
+    label: Nhật ký Hành trình
+    type: collection
+    path: content/days
+    format: yaml-frontmatter
+    exclude: [manifest.json]
+    filename: "day-{fields.day_number}.md"
+    view:
+      fields: [day_number, title, date, status, is_latest]
+      primary: title
+      default:
+        sort: day_number
+        order: asc
+    fields:
+      - name: day_number
+        label: Số ngày (00 = Thông tin dự án; 01, 02, 03...)
+        type: string
+        required: true
+        pattern: "^[0-9]{2}$"
+      - name: date
+        label: Ngày thực tế
+        type: date
+        required: true
+        options:
+          format: "yyyy-MM-dd"
+      - name: status
+        label: Trạng thái (Gạt Công khai để lên web)
+        type: select
+        default: draft
+        required: true
+        options:
+          values:
+            - { value: draft, label: Bản nháp (ẩn trên web) }
+            - { value: published, label: Công khai (đã lên sóng) }
+      - name: is_latest
+        label: Đánh dấu ngày mới nhất
+        type: boolean
+        default: false
+      - name: kicker
+        label: Nhãn chặng (Kicker)
+        type: string
+        required: true
+      - name: title
+        label: Tiêu đề ngày
+        type: string
+        required: true
+      - name: sapo
+        label: Tóm tắt mở đầu (Sapo)
+        type: text
+        required: true
+      - name: du_khao
+        label: "1. Du khảo (Kể chuyện thực địa)"
+        type: rich-text
+        description: "Kể chuyện hành trình thực địa đồng hành cùng địa phương (để trống sẽ tự ẩn mục Du khảo)."
+      - name: body
+        label: "2. Góc nhìn (Kỹ thuật thiết kế & Component)"
+        type: rich-text
+        description: "Mô tả kỹ thuật thiết kế realtime của VNDC. Hỗ trợ fenced block: diamond-diagram, before-after, gallery, tree và bảng Markdown."
+      - name: tai_lieu_chuyen_sau
+        label: "3. Tài liệu chuyên sâu (Tùy chọn)"
+        type: object
+        description: "Tự động ẩn hoàn toàn mục này và nút Jump nếu để trống."
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title} ({tag})"
+        fields:
+          - name: title
+            label: Tên tài liệu
+            type: string
+            required: true
+          - name: tag
+            label: Nhãn phân loại (VD Pre-FS, Pháp lý, Quy hoạch)
+            type: string
+          - name: summary
+            label: Mô tả ngắn 1–2 dòng
+            type: text
+          - name: url
+            label: Đường dẫn tải / xem tài liệu
+            type: string
+            required: true
+
+  - name: site
+    label: Cấu hình chung Site
+    type: file
+    path: content/site.json
+    fields:
+      - name: brand_name
+        label: Tên đơn vị
+        type: string
+      - name: project_title
+        label: Tên hành trình
+        type: string
+      - name: subtitle
+        label: Mô tả ngắn
+        type: text
+      - name: cover_image
+        label: Ảnh bìa chung
+        type: image
+      - name: footer_note
+        label: Chân trang
+        type: string
+
+settings:
+  content:
+    merge: true
