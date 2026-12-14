@@ -38,20 +38,20 @@ tai_lieu_chuyen_sau: []
 ---
 ### Vị thế VNDC, Liên kết Kim cương và cấu trúc danh mục đầu tư
 
-**VNDC** quy tụ mạng lưới chuyên gia liên ngành, doanh nghiệp và tổ chức chuyên môn nhằm thực hiện hai vai trò xuyên suốt: tổ chức nguồn lực và thiết kế giải pháp phát triển kinh tế địa phương.
+**VNDC** - **Vietnam Design Capital** - quy tụ mạng lưới chuyên gia liên ngành, doanh nghiệp và tổ chức chuyên môn nhằm thực hiện hai vai trò xuyên suốt: tổ chức nguồn lực và thiết kế giải pháp phát triển kinh tế địa phương.
 
 Cơ chế vận hành được khái quát qua biểu tượng **Liên kết Kim cương**, với **VNDC ở tâm** kết nối đồng thời hai trục:
 
-- **Trục đối tác:** Nối trực tiếp **Nhà đầu tư** với **Địa phương** trên nguyên tắc minh bạch quyền lợi và chuẩn mực quản trị.
 - **Trục giá trị:** Nối **Nguồn lực kinh tế** với **Bộ giải pháp thiết kế danh mục đầu tư**, đưa dòng vốn vào đúng những sản phẩm có khả năng vận hành thực tế.
+- **Trục đối tác:** Nối trực tiếp **Nhà đầu tư** với **Địa phương** trên nguyên tắc minh bạch quyền lợi và chuẩn mực quản trị.
 
 ```diamond-diagram
 center: "VNDC"
 left: "Nhà đầu tư"
 right: "Địa phương"
 top: "Nguồn lực kinh tế"
-bottom: "Bộ giải pháp thiết kế danh mục đầu tư"
-caption: "Sơ đồ Liên kết Kim cương VNDC — Kết nối đồng thời Trục đối tác (Nhà đầu tư ↔ Địa phương) và Trục giá trị (Nguồn lực kinh tế ↔ Bộ giải pháp thiết kế danh mục đầu tư)."
+bottom: "Bộ giải pháp"
+caption: "Sơ đồ Liên kết Kim cương VNDC — Kết nối đồng thời Trục đối tác (Nhà đầu tư ↔ Địa phương) và Trục giá trị (Nguồn lực kinh tế ↔ Bộ giải pháp)."
 ```
 
 Từ nền tảng đó, VNDC cấu trúc **3 lớp giải pháp danh mục đầu tư** cho Liên hiệp HTX:
