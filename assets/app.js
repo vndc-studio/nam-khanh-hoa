@@ -301,12 +301,12 @@
       document.getElementById("body-tai-lieu").innerHTML = docs.map(function (doc) {
         return [
           '<a class="doc-card" href="' + C.escapeHtml(doc.url) + '" target="_blank" rel="noopener">',
-          '  <div>',
+          '  <div class="doc-main">',
           doc.tag ? '    <span class="doc-tag">' + C.escapeHtml(doc.tag) + '</span>' : "",
           '    <div class="doc-title">' + C.escapeHtml(doc.title) + '</div>',
           doc.summary ? '    <div class="doc-summary">' + C.escapeHtml(doc.summary) + '</div>' : "",
           '  </div>',
-          '  <span class="doc-cta">Mở tài liệu →</span>',
+          '  <span class="doc-cta">Mở ↗</span>',
           '</a>'
         ].join("\n");
       }).join("\n");

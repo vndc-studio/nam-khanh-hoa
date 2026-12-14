@@ -75,18 +75,18 @@ content:
             collapsed: true
             summary: "{title} ({tag})"
         fields:
+          - name: tag
+            label: Nhãn phân loại
+            type: string
           - name: title
             label: Tên tài liệu
             type: string
             required: true
-          - name: tag
-            label: Nhãn phân loại (VD Pre-FS, Pháp lý, Quy hoạch)
-            type: string
           - name: summary
-            label: Mô tả ngắn 1–2 dòng
-            type: text
+            label: Mô tả ngắn (tùy chọn)
+            type: string
           - name: url
-            label: Đường dẫn tải / xem tài liệu
+            label: Đường dẫn URL
             type: string
             required: true
 
