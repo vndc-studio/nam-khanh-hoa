@@ -12,7 +12,7 @@ sapo: >-
   trình Ngày 5 nối liền mạch văn hóa Phật giáo – Chăm Pa, gợi mở hướng thử
   nghiệm vật liệu bản địa cho lưu trú cao cấp, đồng thời đặt ra "lối đi thứ ba"
   từ kinh tế trải nghiệm và cách điều phối dự án đa ngành theo hành vi về tiền.
-du_khao: >-
+du_khao: |
   ### Mạch 1: Nối liền trục tâm linh &amp; mạch thủy lợi vùng đất Panduranga
 
 
