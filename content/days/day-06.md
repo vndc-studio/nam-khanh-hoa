@@ -57,15 +57,15 @@ du_khao: >-
   khảo sát thành một bản ghi minh bạch, có thể tra cứu và kiểm chứng công khai
   ngay trong lúc công việc đang diễn ra.
 tai_lieu_chuyen_sau:
-  - tag: Hồ sơ Pháp lý · NĐ 30
+  - tag: Hồ sơ Tham Mưu · NĐ 30
     title: Bộ 4 văn bản chuẩn Nghị định 30 (Cập nhật 14/12/2026)
     summary: >-
-      Trọn bộ hồ sơ công khai (Public-Briefs) của Ban Vận động thành lập Liên
-      hiệp HTX Nam Khánh Hòa, gồm: Công văn gửi Trung tâm Phát triển quỹ đất
-      tỉnh Khánh Hòa, Dự thảo Đề án thành lập Liên hiệp HTX, Đề xuất Chương
-      trình Phát triển KTĐP 2027–2031 định hướng 2045 và Phụ lục 32 Chương
-      trình, Nhiệm vụ, Dự án ưu tiên.
-    url: https://drive.google.com/drive/folders/1886JtnbYf1E8HEsPRaBPMBK6JMNGme5P
+      Trọn bộ hồ sơ công khai của Ban Vận động thành lập Liên hiệp HTX Nam Khánh
+      Hòa, gồm: Công văn gửi Trung tâm Phát triển quỹ đất tỉnh Khánh Hòa, Dự
+      thảo Đề án thành lập Liên hiệp HTX, Đề xuất Chương trình Phát triển KTĐP
+      2027–2031 định hướng 2045 và Phụ lục 32 Chương trình, Nhiệm vụ, Dự án ưu
+      tiên.
+    url: https://drive.google.com/drive/folders/1K41ZrZYSxRJzWKFomp19oZiGFE_pncau
   - tag: Chính sách công
     title: Nghị quyết số 01-NQ/TU (14/7/2025) của Tỉnh ủy Khánh Hòa
     summary: >-
