@@ -58,7 +58,7 @@ du_khao: >-
   ngay trong lúc công việc đang diễn ra.
 tai_lieu_chuyen_sau:
   - tag: Hồ sơ Tham Mưu · NĐ 30
-    title: Bộ 4 văn bản chuẩn Nghị định 30 (Cập nhật 14/12/2026)
+    title: Bộ 4 văn bản Tham Mưu (Cập nhật 14/12/2026)
     summary: >-
       Trọn bộ hồ sơ công khai của Ban Vận động thành lập Liên hiệp HTX Nam Khánh
       Hòa, gồm: Công văn gửi Trung tâm Phát triển quỹ đất tỉnh Khánh Hòa, Dự
