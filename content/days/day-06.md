@@ -2,7 +2,7 @@
 day_number: "06"
 date: 2026-12-14
 status: published
-is_latest: true
+is_latest: false
 kicker: NGÀY 06 · CHẠY HỒ SƠ
 title: >-
   Một ngày không bước chân thực địa: Chạy nước rút hoàn thiện hồ sơ và bài toán
