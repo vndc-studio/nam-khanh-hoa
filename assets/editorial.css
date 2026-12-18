@@ -1,673 +1,1252 @@
 /* ==========================================================================
-   editorial.css — Minimalist Luxury Magazine Theme (ELLE / Harper's BAZAAR)
-   Loaded ONLY by preview.html after app.css. Zero impact on index.html.
+   VNDC × NAM KHÁNH HÒA — EDITORIAL MAGAZINE THEME v2 (preview.html ONLY)
+   Inspired by Harper's BAZAAR & ELLE Editorial Design:
+   - Serif Display Title (Cormorant Garamond, lining-nums)
+   - Italic Serif Sapo (Lora Italic)
+   - Crisp Sans-Serif Subheadings h2/h3 & UI/KPI/Tables/Tree (Be Vietnam Pro)
+   - Comfortable Serif Long-Read Body (Lora, 1.06rem / 1.85)
+   - Zero legacy rounded boxes, zero truncated doc descriptions, balanced grids
    ========================================================================== */
 
-body.theme-editorial {
-  --bg: #FFFFFF;
-  --surface: #FFFFFF;
-  --surface-soft: #F9F8F6;
-  --goc-nhin-bg: #F9F8F6;
-  --goc-nhin-border: #E6E4DF;
-  --ink: #141414;
-  --ink-body: #242424;
-  --ink-muted: #6E6E6E;
-  --accent: #163C30;
-  --accent-light: #225444;
-  --accent-soft: #F2F6F4;
-  --bronze: #8E6E43;
-  --bronze-soft: #F8F4ED;
-  --border: #E6E4DF;
-  --radius-lg: 0px;
-  --radius-md: 0px;
-  --radius-sm: 0px;
-  --shadow-sm: none;
-  --shadow-md: none;
-  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
-  --font-body: 'Lora', Georgia, 'Times New Roman', serif;
-  --font-ui: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
-
-  background: #FFFFFF;
-  color: var(--ink);
-  font-family: var(--font-body);
-  line-height: 1.82;
+:root {
+  --ed-bg: #FFFFFF;
+  --ed-paper: #FAF9F6;
+  --ed-surface: #FFFFFF;
+  --ed-ink: #141414;
+  --ed-ink-body: #222222;
+  --ed-ink-muted: #5A5A5A;
+  --ed-ink-faint: #888888;
+  --ed-accent: #163C30;
+  --ed-bronze: #8E6E43;
+  --ed-rule: #E5E2DC;
+  --ed-rule-strong: #141414;
+  --ed-serif-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --ed-serif-body: "Lora", Georgia, "Times New Roman", serif;
+  --ed-sans: "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
-/* Preview Ribbon */
-.ed-preview-ribbon {
-  background: #141414;
-  color: #F3F1EC;
-  font-family: var(--font-ui);
-  font-size: 0.72rem;
-  letter-spacing: 0.03em;
-  padding: 7px 16px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
+body.editorial-theme {
+  background: var(--ed-bg) !important;
+  color: var(--ed-ink-body) !important;
+  font-family: var(--ed-sans) !important;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
-.ed-preview-ribbon strong { color: #E2C598; font-weight: 600; }
-.ed-preview-actions {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  flex-shrink: 0;
-}
-.ed-preview-actions a {
-  color: #FFFFFF;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  font-weight: 500;
-}
-.ed-preview-actions button {
-  appearance: none;
-  border: 0;
-  background: transparent;
-  color: rgba(255, 255, 255, 0.75);
-  font-size: 1.05rem;
-  line-height: 1;
-  cursor: pointer;
-  padding: 0 2px;
-}
-@media print { .ed-preview-ribbon { display: none !important; } }
 
-/* ===== MOBILE / IPAD HEADER (ELLE Minimal Masthead) ===== */
-body.theme-editorial .mobile-header {
-  background: rgba(255, 255, 255, 0.96);
-  border-bottom: 1px solid var(--border);
+/* ==================== GLOBAL LINING NUMERALS FOR SERIF ==================== */
+body.editorial-theme h1,
+body.editorial-theme h2,
+body.editorial-theme .day-editorial-title,
+body.editorial-theme .sb-title,
+body.editorial-theme .sec-num,
+body.editorial-theme .doc-title {
+  font-variant-numeric: lining-nums tabular-nums !important;
+  font-feature-settings: "lnum" 1, "tnum" 1 !important;
 }
-body.theme-editorial .mobile-slim-bar {
-  padding: 13px 18px 11px;
+
+/* ==================== SHELL & SIDEBAR ==================== */
+body.editorial-theme .app-shell {
+  background: var(--ed-bg) !important;
 }
-body.theme-editorial .brand-dot {
-  width: 6px;
-  height: 6px;
-  background: var(--bronze);
+
+body.editorial-theme .desktop-sidebar {
+  background: var(--ed-paper) !important;
+  border-right: 1px solid var(--ed-rule) !important;
+  box-shadow: none !important;
+  padding: 36px 26px 32px !important;
 }
-body.theme-editorial .mobile-brand-title {
-  font-family: var(--font-display);
-  font-size: 1.18rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--ink);
-}
-body.theme-editorial .mobile-brand-title span {
-  font-family: var(--font-ui);
-  font-size: 0.68rem;
-  letter-spacing: 0.12em;
-  font-weight: 500;
-  color: var(--ink-muted);
-}
-body.theme-editorial .info-toggle-btn {
-  border: 1px solid var(--border);
-  border-radius: 0;
-  background: #FFFFFF;
-  color: var(--ink);
-  font-family: var(--font-ui);
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  padding: 6px 12px;
-}
-body.theme-editorial .mobile-timeline-bar {
-  padding: 0 18px;
-  gap: 18px;
-  border-top: 1px solid #F0EEEA;
-}
-body.theme-editorial .tl-pill {
-  border: 0 !important;
-  border-bottom: 2px solid transparent !important;
-  border-radius: 0 !important;
-  background: transparent !important;
-  color: var(--ink-muted) !important;
-  font-family: var(--font-ui);
-  font-size: 0.72rem;
-  font-weight: 500;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  padding: 11px 2px !important;
+
+body.editorial-theme .brand-dot {
+  width: 6px !important;
+  height: 6px !important;
+  background: var(--ed-bronze) !important;
   box-shadow: none !important;
 }
-body.theme-editorial .tl-pill.active {
-  color: var(--ink) !important;
-  font-weight: 700;
-  border-bottom-color: var(--accent) !important;
-}
-body.theme-editorial .tl-pill .pill-new,
-body.theme-editorial .tl-pill .badge-new {
-  background: var(--bronze) !important;
-  color: #FFFFFF !important;
-  border-radius: 0 !important;
-  font-size: 0.6rem;
-  letter-spacing: 0.08em;
-  padding: 1px 5px;
+
+body.editorial-theme .sb-brand {
+  font-family: var(--ed-sans) !important;
+  font-size: 0.68rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.16em !important;
+  text-transform: uppercase !important;
+  color: var(--ed-bronze) !important;
 }
 
-/* ===== DESKTOP SIDEBAR (Crisp Editorial Index) ===== */
-body.theme-editorial .desktop-sidebar {
-  background: #FCFBFA;
-  border-right: 1px solid var(--border);
-  font-family: var(--font-ui);
+body.editorial-theme .sb-title {
+  font-family: var(--ed-serif-display) !important;
+  font-size: 1.78rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.01em !important;
+  line-height: 1.14 !important;
+  color: var(--ed-ink) !important;
+  margin-top: 10px !important;
 }
-body.theme-editorial .sb-brand {
-  font-family: var(--font-ui);
-  font-size: 0.7rem;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--bronze);
+
+body.editorial-theme .sb-org {
+  font-family: var(--ed-sans) !important;
+  font-size: 0.72rem !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  color: var(--ed-ink-muted) !important;
+  border-bottom: 1px solid var(--ed-rule) !important;
+  padding-bottom: 14px !important;
+  margin-bottom: 14px !important;
 }
-body.theme-editorial .sb-title {
-  font-family: var(--font-display);
-  font-size: 1.85rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  line-height: 1.15;
-  color: var(--ink);
+
+body.editorial-theme .sb-desc {
+  font-family: var(--ed-serif-body) !important;
+  font-size: 0.86rem !important;
+  line-height: 1.65 !important;
+  color: var(--ed-ink-muted) !important;
 }
-body.theme-editorial .sb-org,
-body.theme-editorial .sb-desc {
-  font-family: var(--font-body);
-  font-size: 0.86rem;
-  line-height: 1.62;
-  color: var(--ink-muted);
-}
-body.theme-editorial .sb-timeline-heading {
-  font-family: var(--font-ui);
-  font-size: 0.68rem;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--ink);
-  border-bottom: 1px solid var(--border);
-  padding-bottom: 8px;
-}
-body.theme-editorial .dt-item {
+
+body.editorial-theme .sb-meta {
   border-radius: 0 !important;
-  border: 0 !important;
+  border: none !important;
+  border-top: 1px solid var(--ed-rule) !important;
+  border-bottom: 1px solid var(--ed-rule) !important;
+  background: transparent !important;
+  padding: 12px 0 !important;
+  font-size: 0.76rem !important;
+  color: var(--ed-ink-muted) !important;
+}
+
+body.editorial-theme .sb-timeline-heading {
+  font-family: var(--ed-sans) !important;
+  font-size: 0.66rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.16em !important;
+  text-transform: uppercase !important;
+  color: var(--ed-ink-faint) !important;
+  margin-top: 24px !important;
+  margin-bottom: 10px !important;
+}
+
+/* Desktop Sidebar Timeline */
+body.editorial-theme .tl-item {
+  border-radius: 0 !important;
+  border: none !important;
   border-left: 2px solid transparent !important;
   background: transparent !important;
+  padding: 9px 10px 9px 14px !important;
+  margin-bottom: 2px !important;
   box-shadow: none !important;
-  padding: 9px 10px !important;
-}
-body.theme-editorial .dt-item:hover {
-  background: #F4F3EF !important;
-}
-body.theme-editorial .dt-item.active {
-  background: #F4F7F5 !important;
-  border-left-color: var(--accent) !important;
+  transition: border-color 0.2s ease, background 0.2s ease !important;
 }
 
-/* ===== MAIN READING COLUMN & ARTICLE HEADER ===== */
-body.theme-editorial .main-reading {
-  background: #FFFFFF;
+body.editorial-theme .tl-item:hover {
+  background: rgba(20, 20, 20, 0.03) !important;
+  border-left-color: var(--ed-rule) !important;
 }
-body.theme-editorial .day-article {
-  max-width: 720px;
-  margin: 0 auto;
-  padding-top: 34px;
+
+body.editorial-theme .tl-item.active {
+  background: #FFFFFF !important;
+  border-left: 2px solid var(--ed-ink) !important;
+  color: var(--ed-ink) !important;
 }
-body.theme-editorial .day-editorial-intro {
-  background: transparent !important;
-  border: 0 !important;
-  border-bottom: 1px solid var(--border) !important;
+
+body.editorial-theme .tl-item.active .tl-day,
+body.editorial-theme .tl-item.active .tl-title {
+  color: var(--ed-ink) !important;
+}
+
+body.editorial-theme .tl-day {
+  font-family: var(--ed-sans) !important;
+  font-size: 0.68rem !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  color: var(--ed-bronze) !important;
+}
+
+body.editorial-theme .tl-title {
+  font-family: var(--ed-sans) !important;
+  font-size: 0.82rem !important;
+  font-weight: 500 !important;
+  color: var(--ed-ink-body) !important;
+}
+
+body.editorial-theme .tl-badge,
+body.editorial-theme .mobile-tl-badge {
   border-radius: 0 !important;
-  padding: 0 0 24px !important;
-  margin-bottom: 24px !important;
+  background: var(--ed-bronze) !important;
+  color: #FFFFFF !important;
+  font-size: 0.58rem !important;
+  letter-spacing: 0.08em !important;
+  padding: 2px 5px !important;
+}
+
+/* ==================== MOBILE & IPAD TOP HEADER ==================== */
+body.editorial-theme .mobile-header {
+  background: rgba(255, 255, 255, 0.97) !important;
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--ed-rule) !important;
   box-shadow: none !important;
 }
-/* Kicker: controlled tracking so long kickers (Days 07-09) wrap cleanly */
-body.theme-editorial .day-editorial-kicker {
-  font-family: var(--font-ui);
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.11em;
-  line-height: 1.55;
-  text-transform: uppercase;
-  color: var(--accent);
-  margin-bottom: 12px;
-  text-wrap: balance;
+
+body.editorial-theme .mobile-slim-bar {
+  padding: 12px 18px !important;
+  border-bottom: 1px solid var(--ed-rule) !important;
 }
-/* Title: natural Sentence/Title case (NO forced uppercase) so 95-108 char titles stay crisp */
-body.theme-editorial .day-editorial-title {
-  font-family: var(--font-display) !important;
-  font-size: clamp(1.75rem, 3.6vw, 2.65rem) !important;
+
+body.editorial-theme .mobile-brand-title {
+  font-family: var(--ed-serif-display) !important;
+  font-size: 1.28rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  color: var(--ed-ink) !important;
+}
+
+body.editorial-theme .info-toggle-btn {
+  border-radius: 0 !important;
+  border: 1px solid var(--ed-rule) !important;
+  background: transparent !important;
+  color: var(--ed-ink) !important;
+  font-family: var(--ed-sans) !important;
+  font-size: 0.68rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.12em !important;
+  text-transform: uppercase !important;
+  padding: 6px 12px !important;
+}
+
+body.editorial-theme .mobile-timeline-bar {
+  background: var(--ed-bg) !important;
+  padding: 0 14px !important;
+  gap: 20px !important;
+}
+
+body.editorial-theme .mobile-tl-pill {
+  border-radius: 0 !important;
+  border: none !important;
+  border-bottom: 2px solid transparent !important;
+  background: transparent !important;
+  color: var(--ed-ink-muted) !important;
+  font-family: var(--ed-sans) !important;
+  font-size: 0.72rem !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.07em !important;
+  text-transform: uppercase !important;
+  padding: 12px 2px !important;
+  box-shadow: none !important;
+}
+
+body.editorial-theme .mobile-tl-pill.active {
+  background: transparent !important;
+  color: var(--ed-ink) !important;
   font-weight: 700 !important;
-  line-height: 1.16 !important;
-  letter-spacing: -0.01em;
-  color: var(--ink) !important;
-  margin-bottom: 16px !important;
-  text-wrap: balance;
-}
-/* Sapo: refined italic Lora sized comfortably for 230-508 char leads */
-body.theme-editorial .day-editorial-sapo {
-  font-family: var(--font-body);
-  font-style: italic;
-  font-size: 1.02rem;
-  line-height: 1.74;
-  color: #4A4A4A;
-  margin: 0;
+  border-bottom: 2px solid var(--ed-ink) !important;
 }
 
-/* ===== JUMP BAR (Minimal Hairline Tabs) ===== */
-body.theme-editorial .jump-bar {
-  background: rgba(255, 255, 255, 0.96);
-  border-top: 0;
-  border-bottom: 1px solid var(--border);
-  border-radius: 0;
-  padding: 0 0 2px;
-  gap: 20px;
-  margin-bottom: 30px;
-  box-shadow: none;
+/* ==================== MAIN READING COLUMN ==================== */
+body.editorial-theme .main-reading {
+  background: var(--ed-bg) !important;
+  padding: 48px 36px 88px !important;
 }
-body.theme-editorial .jump-pill {
-  border: 0 !important;
-  border-bottom: 1.5px solid transparent !important;
-  border-radius: 0 !important;
+
+body.editorial-theme .day-article {
+  max-width: 780px !important;
+  margin: 0 auto !important;
   background: transparent !important;
-  color: var(--ink-muted) !important;
-  font-family: var(--font-ui);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.11em;
-  text-transform: uppercase;
-  padding: 10px 0 !important;
-  white-space: nowrap;
-}
-body.theme-editorial .jump-pill:hover,
-body.theme-editorial .jump-pill.active {
-  color: var(--ink) !important;
-  border-bottom-color: var(--ink) !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
 }
 
-/* ===== SECTION HEADERS & LONG-READ SERIF PROSE ===== */
-body.theme-editorial .content-section {
-  background: transparent;
-  border: 0;
-  border-radius: 0;
-  padding: 0;
-  margin-bottom: 42px;
-  box-shadow: none;
+/* ==================== ARTICLE HEADER (BAZAAR / ELLE STYLE) ==================== */
+body.editorial-theme .day-editorial-intro {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 0 0 26px 0 !important;
+  margin-bottom: 0 !important;
+  text-align: left !important;
 }
-body.theme-editorial .sec-label {
+
+body.editorial-theme .day-editorial-kicker {
+  font-family: var(--ed-sans) !important;
+  font-size: 0.72rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.14em !important;
+  text-transform: uppercase !important;
+  color: var(--ed-bronze) !important;
+  margin-bottom: 12px !important;
+  display: inline-block !important;
+  background: transparent !important;
+  padding: 0 !important;
+  border: none !important;
+}
+
+body.editorial-theme .day-editorial-title {
+  font-family: var(--ed-serif-display) !important;
+  font-size: clamp(2.05rem, 4.1vw, 3.05rem) !important;
+  font-weight: 600 !important;
+  line-height: 1.14 !important;
+  letter-spacing: 0.005em !important;
+  color: var(--ed-ink) !important;
+  margin: 0 0 18px 0 !important;
+}
+
+body.editorial-theme .day-editorial-sapo {
+  font-family: var(--ed-serif-body) !important;
+  font-style: italic !important;
+  font-size: 1.04rem !important;
+  font-weight: 400 !important;
+  line-height: 1.72 !important;
+  color: var(--ed-ink-muted) !important;
+  margin: 0 !important;
+  max-width: 68ch !important;
+}
+
+/* ==================== CURATED FULL-WIDTH HERO EDITORIAL PHOTO ==================== */
+body.editorial-theme .ed-hero-figure {
+  margin: 6px 0 30px 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+}
+
+body.editorial-theme .ed-hero-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--ed-paper);
+  cursor: zoom-in;
+  border: 1px solid var(--ed-rule);
+}
+
+body.editorial-theme .ed-hero-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body.editorial-theme .ed-hero-frame:hover img {
+  transform: scale(1.02);
+}
+
+body.editorial-theme .ed-hero-cap {
   display: flex;
-  align-items: baseline;
-  gap: 10px;
-  border-bottom: 1.5px solid var(--ink);
-  padding-bottom: 8px;
-  margin-bottom: 24px;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 0 14px 0;
+  border-bottom: 1px solid var(--ed-rule);
 }
-body.theme-editorial .sec-num {
-  font-family: var(--font-display);
-  font-style: italic;
-  font-size: 1.25rem;
+
+body.editorial-theme .ed-hero-tag {
+  font-family: var(--ed-sans);
+  font-size: 0.64rem;
   font-weight: 600;
-  color: var(--bronze);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ed-bronze);
+}
+
+body.editorial-theme .ed-hero-text {
+  font-family: var(--ed-serif-body);
+  font-style: italic;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--ed-ink-muted);
+}
+
+/* ==================== SLEEK SINGLE-RULE JUMP BAR ==================== */
+body.editorial-theme .jump-bar {
+  position: static !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px 24px !important;
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 1px solid var(--ed-rule) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 0 0 14px 0 !important;
+  margin: 0 0 36px 0 !important;
+}
+
+body.editorial-theme .jump-pill {
+  border-radius: 0 !important;
+  border: none !important;
+  background: transparent !important;
+  color: var(--ed-ink-muted) !important;
+  font-family: var(--ed-sans) !important;
+  font-size: 0.72rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.11em !important;
+  text-transform: uppercase !important;
+  padding: 2px 0 !important;
+  text-decoration: none !important;
+  border-bottom: 1px solid transparent !important;
+  transition: color 0.18s ease, border-color 0.18s ease !important;
+}
+
+body.editorial-theme .jump-pill:hover,
+body.editorial-theme .jump-pill.active {
+  background: transparent !important;
+  color: var(--ed-ink) !important;
+  border-bottom-color: var(--ed-ink) !important;
+}
+
+/* ==================== CONTENT SECTIONS & LABELS ==================== */
+body.editorial-theme .content-section {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 0 56px 0 !important;
+}
+
+body.editorial-theme .sec-goc-nhin {
+  background: transparent !important;
+  border-top: 1px solid var(--ed-rule) !important;
+  padding-top: 40px !important;
+}
+
+body.editorial-theme .sec-tai-lieu {
+  border-top: 1px solid var(--ed-rule-strong) !important;
+  padding-top: 32px !important;
+}
+
+body.editorial-theme .sec-label {
+  display: flex !important;
+  align-items: baseline !important;
+  gap: 10px !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 0 22px 0 !important;
+}
+
+body.editorial-theme .sec-num {
+  font-family: var(--ed-sans) !important;
+  font-size: 0.72rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.12em !important;
+  color: var(--ed-bronze) !important;
   background: transparent !important;
   padding: 0 !important;
   border-radius: 0 !important;
 }
-body.theme-editorial .sec-name {
-  font-family: var(--font-ui);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--ink);
+
+body.editorial-theme .sec-name {
+  font-family: var(--ed-sans) !important;
+  font-size: 0.72rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.14em !important;
+  text-transform: uppercase !important;
+  color: var(--ed-ink) !important;
 }
 
-/* Section 2: Góc nhìn — refined editorial callout surface */
-body.theme-editorial .sec-goc-nhin {
-  background: var(--goc-nhin-bg);
-  border-top: 2px solid var(--accent);
-  border-bottom: 1px solid var(--border);
-  padding: 28px 30px;
-}
-body.theme-editorial .sec-goc-nhin .sec-label {
-  border-bottom-color: var(--border);
+/* ==================== SERIF + SANS-SERIF LONG-READ PROSE ==================== */
+/* Subheadings h2/h3 in crisp Sans-Serif (like Harper's BAZAAR); Body in Lora Serif */
+body.editorial-theme .md-prose {
+  font-family: var(--ed-serif-body) !important;
+  font-size: 1.05rem !important;
+  line-height: 1.85 !important;
+  color: var(--ed-ink-body) !important;
 }
 
-/* Long-read Typography (Lora Serif) */
-body.theme-editorial .md-prose {
-  font-family: var(--font-body);
-  font-size: 1.06rem;
-  line-height: 1.84;
-  color: var(--ink-body);
-}
-body.theme-editorial .md-prose h2,
-body.theme-editorial .md-prose h3 {
-  font-family: var(--font-display);
-  font-weight: 700;
-  color: var(--ink);
-  line-height: 1.24;
-  letter-spacing: -0.005em;
-  margin-top: 2rem;
-  margin-bottom: 0.85rem;
-}
-body.theme-editorial .md-prose h2 { font-size: 1.85rem; }
-body.theme-editorial .md-prose h3 { font-size: 1.58rem; }
-body.theme-editorial .md-prose p {
-  margin-bottom: 1.15rem;
-}
-body.theme-editorial .md-prose strong {
-  color: var(--ink);
-  font-weight: 600;
-}
-body.theme-editorial .md-prose blockquote {
-  border-left: 2px solid var(--accent);
-  background: var(--surface-soft);
-  border-radius: 0;
-  font-style: italic;
-  color: #333333;
-  padding: 14px 20px;
+body.editorial-theme .md-prose p {
+  font-family: var(--ed-serif-body) !important;
+  font-size: 1.05rem !important;
+  line-height: 1.85 !important;
+  color: var(--ed-ink-body) !important;
+  margin-bottom: 1.25em !important;
 }
 
-/* Sharp Magazine Photography (0px radius across all galleries & figures) */
-body.theme-editorial .md-prose img,
-body.theme-editorial .gallery-card,
-body.theme-editorial .gallery-card img,
-body.theme-editorial .gallery-swipe-item,
-body.theme-editorial .gallery-swipe-item img,
-body.theme-editorial .ba-card,
-body.theme-editorial .diamond-card,
-body.theme-editorial .tree-shell {
+body.editorial-theme .md-prose h2 {
+  font-family: var(--ed-sans) !important;
+  font-size: 1.32rem !important;
+  font-weight: 600 !important;
+  line-height: 1.38 !important;
+  letter-spacing: -0.01em !important;
+  color: var(--ed-ink) !important;
+  margin: 2.1em 0 0.75em 0 !important;
+  padding-bottom: 0 !important;
+  border: none !important;
+}
+
+body.editorial-theme .md-prose h3 {
+  font-family: var(--ed-sans) !important;
+  font-size: 1.08rem !important;
+  font-weight: 600 !important;
+  line-height: 1.45 !important;
+  letter-spacing: 0 !important;
+  color: var(--ed-ink) !important;
+  margin: 1.75em 0 0.6em 0 !important;
+  overflow-wrap: break-word !important;
+}
+
+body.editorial-theme .md-prose h4 {
+  font-family: var(--ed-sans) !important;
+  font-size: 0.88rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  color: var(--ed-bronze) !important;
+  margin: 1.5em 0 0.5em 0 !important;
+}
+
+body.editorial-theme .md-prose strong {
+  color: var(--ed-ink) !important;
+  font-weight: 600 !important;
+}
+
+body.editorial-theme .md-prose ul,
+body.editorial-theme .md-prose ol {
+  margin: 0 0 1.4em 1.25em !important;
+  padding-left: 0.35em !important;
+}
+
+body.editorial-theme .md-prose li {
+  font-family: var(--ed-serif-body) !important;
+  font-size: 1.03rem !important;
+  line-height: 1.8 !important;
+  margin-bottom: 0.65em !important;
+  color: var(--ed-ink-body) !important;
+}
+
+body.editorial-theme .md-prose blockquote {
+  background: transparent !important;
+  border: none !important;
+  border-left: 2px solid var(--ed-bronze) !important;
+  border-radius: 0 !important;
+  padding: 4px 0 4px 22px !important;
+  margin: 28px 0 !important;
+  font-family: var(--ed-serif-body) !important;
+  font-style: italic !important;
+  font-size: 1.08rem !important;
+  line-height: 1.75 !important;
+  color: var(--ed-ink) !important;
+}
+
+/* ==================== DAY 06 NESTED NUMBERED LIST (01–04) OVERHAUL ==================== */
+/* Converts cramped 2-col dark-green-badge cards into clean single-column magazine index */
+body.editorial-theme .md-prose ul > li > ol {
+  display: block !important;
+  grid-template-columns: none !important;
+  gap: 0 !important;
+  margin: 20px 0 12px 0 !important;
+  padding: 0 !important;
+  border-top: 1px solid var(--ed-rule) !important;
+  counter-reset: vndc-doc-card !important;
+}
+
+body.editorial-theme .md-prose ul > li > ol > li {
+  position: relative !important;
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 1px solid var(--ed-rule) !important;
   border-radius: 0 !important;
   box-shadow: none !important;
-}
-body.theme-editorial .gallery-swipe-wrap {
-  background: transparent;
-  border: 0;
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-  border-radius: 0;
-  padding: 16px 0;
-}
-body.theme-editorial .gallery-swipe-title {
-  font-family: var(--font-ui);
-  font-size: 0.72rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--ink);
-}
-body.theme-editorial .gallery-swipe-item figcaption,
-body.theme-editorial .gallery-card figcaption {
-  font-family: var(--font-body);
-  font-style: italic;
-  font-size: 0.84rem;
-  line-height: 1.55;
-  color: var(--ink-muted);
-  background: transparent;
-  padding: 10px 2px 4px;
-}
-body.theme-editorial .gallery-swipe-item figcaption strong,
-body.theme-editorial .gallery-card figcaption strong {
-  font-style: normal;
-  font-family: var(--font-ui);
-  font-size: 0.78rem;
-  color: var(--ink);
-  display: block;
-  margin-bottom: 3px;
+  padding: 18px 0 18px 54px !important;
+  margin: 0 !important;
+  font-family: var(--ed-serif-body) !important;
+  font-size: 0.98rem !important;
+  line-height: 1.75 !important;
+  color: var(--ed-ink-body) !important;
 }
 
-/* KPI Strip (Days 01-02) */
-body.theme-editorial .kpi-card {
-  border-radius: 0;
-  box-shadow: none;
-  border: 1px solid var(--border);
-  background: #FFFFFF;
-}
-body.theme-editorial .kpi-card.featured {
-  background: var(--surface-soft);
-  border-top: 2px solid var(--accent);
-}
-body.theme-editorial .kpi-value {
-  font-family: var(--font-display);
-  font-size: 2rem;
-  font-weight: 700;
-  color: var(--ink);
-}
-body.theme-editorial .kpi-label {
-  font-family: var(--font-ui);
-  font-size: 0.7rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+body.editorial-theme .md-prose ul > li > ol > li::before {
+  content: "0" counter(vndc-doc-card) !important;
+  position: absolute !important;
+  left: 0 !important;
+  top: 16px !important;
+  width: 38px !important;
+  height: auto !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--ed-bronze) !important;
+  font-family: var(--ed-serif-display) !important;
+  font-style: italic !important;
+  font-size: 1.55rem !important;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+  justify-content: flex-start !important;
+  font-variant-numeric: lining-nums tabular-nums !important;
 }
 
-/* Tables (Days 01, 02, 04, 05) — Clean horizontal rules */
-body.theme-editorial .md-prose table {
-  border-collapse: collapse;
-  font-family: var(--font-ui);
-  font-size: 0.86rem;
+body.editorial-theme .md-prose ul > li > ol > li > strong:first-child,
+body.editorial-theme .md-prose ul > li > ol > li > p:first-child > strong:first-child {
+  display: block !important;
+  font-family: var(--ed-sans) !important;
+  font-size: 0.96rem !important;
+  font-weight: 600 !important;
+  color: var(--ed-ink) !important;
+  line-height: 1.45 !important;
+  margin-bottom: 6px !important;
 }
-body.theme-editorial .md-prose th {
-  background: var(--surface-soft);
-  color: var(--ink);
+
+/* ==================== KPI CARDS (FIX CONTRAST + BALANCED 2x2 GRID) ==================== */
+body.editorial-theme .kpi-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 0 !important;
+  border-top: 1px solid var(--ed-rule-strong) !important;
+  border-bottom: 1px solid var(--ed-rule) !important;
+  margin: 28px 0 32px 0 !important;
+  background: var(--ed-bg) !important;
+}
+
+/* Auto-balance 4 KPI cards into clean 2x2 grid (fixes orphan card on Day 01) */
+body.editorial-theme .kpi-grid:has(> .kpi-card:nth-child(4):last-child) {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+
+body.editorial-theme .kpi-card {
+  background: transparent !important;
+  border: none !important;
+  border-right: 1px solid var(--ed-rule) !important;
+  border-bottom: 1px solid var(--ed-rule) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 20px 22px !important;
+  color: var(--ed-ink) !important;
+}
+
+body.editorial-theme .kpi-card:last-child {
+  border-right: none !important;
+}
+
+body.editorial-theme .kpi-grid:has(> .kpi-card:nth-child(4):last-child) .kpi-card:nth-child(2n) {
+  border-right: none !important;
+}
+
+body.editorial-theme .kpi-grid:has(> .kpi-card:nth-child(4):last-child) .kpi-card:nth-last-child(-n+2),
+body.editorial-theme .kpi-grid:not(:has(> .kpi-card:nth-child(4):last-child)) .kpi-card {
+  border-bottom: none !important;
+}
+
+body.editorial-theme .kpi-card.featured {
+  background: var(--ed-paper) !important;
+  color: var(--ed-ink) !important;
+  border-top: none !important;
+}
+
+body.editorial-theme .kpi-label,
+body.editorial-theme .kpi-card.featured .kpi-label {
+  font-family: var(--ed-sans) !important;
+  font-size: 0.66rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.12em !important;
+  text-transform: uppercase !important;
+  color: var(--ed-bronze) !important;
+  margin-bottom: 8px !important;
+}
+
+body.editorial-theme .kpi-value,
+body.editorial-theme .kpi-card.featured .kpi-value {
+  font-family: var(--ed-sans) !important;
+  font-size: 1.24rem !important;
+  font-weight: 600 !important;
+  line-height: 1.3 !important;
+  color: var(--ed-ink) !important;
+  font-variant-numeric: lining-nums tabular-nums !important;
+  margin-bottom: 6px !important;
+}
+
+body.editorial-theme .kpi-sub,
+body.editorial-theme .kpi-card.featured .kpi-sub {
+  font-family: var(--ed-sans) !important;
+  font-size: 0.78rem !important;
+  line-height: 1.48 !important;
+  color: var(--ed-ink-muted) !important;
+}
+
+/* ==================== ARCHITECTURAL DIAMOND DIAGRAM ==================== */
+body.editorial-theme .diamond-card {
+  background: var(--ed-bg) !important;
+  border: 1px solid var(--ed-rule) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 24px 22px 20px !important;
+  margin: 28px 0 32px 0 !important;
+}
+
+body.editorial-theme .ed-diamond-kicker {
+  font-family: var(--ed-sans);
+  font-size: 0.66rem;
   font-weight: 600;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
-  font-size: 0.72rem;
-  border-top: 1.5px solid var(--ink);
-  border-bottom: 1px solid var(--border);
-  border-left: 0;
-  border-right: 0;
-}
-body.theme-editorial .md-prose td {
-  border-left: 0;
-  border-right: 0;
-  border-bottom: 1px solid #EFECE6;
+  color: var(--ed-bronze);
+  text-align: center;
+  margin-bottom: 12px;
 }
 
-/* Day 06 Special Numbered Doc Cards */
-body.theme-editorial .md-prose ul > li > ol > li {
-  border-radius: 0;
-  box-shadow: none;
-  background: var(--surface-soft);
-  border: 1px solid var(--border);
-  border-left: 2px solid var(--accent);
-}
-body.theme-editorial .md-prose ul > li > ol > li::before {
-  border-radius: 0;
-  font-family: var(--font-ui);
+body.editorial-theme .diamond-caption {
+  font-family: var(--ed-serif-body) !important;
+  font-style: italic !important;
+  font-size: 0.86rem !important;
+  line-height: 1.55 !important;
+  color: var(--ed-ink-muted) !important;
+  border-top: 1px solid var(--ed-rule) !important;
+  padding-top: 12px !important;
+  margin-top: 12px !important;
+  text-align: center !important;
 }
 
-/* Day 09 Timeline (.vtl-*) — Hairline Magazine Style */
-body.theme-editorial .vtl-card {
-  border: 0;
-  border-top: 1.5px solid var(--ink);
-  border-bottom: 1px solid var(--border);
-  border-radius: 0;
-  box-shadow: none;
+/* ==================== FOLDER TREE (DAY 02 — SHARP HAIRLINE UI) ==================== */
+body.editorial-theme .tree-shell {
+  background: var(--ed-bg) !important;
+  border: 1px solid var(--ed-rule) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  margin: 24px 0 32px 0 !important;
+  font-family: var(--ed-sans) !important;
 }
-body.theme-editorial .vtl-head {
-  background: transparent;
-  padding: 12px 0;
-  border-bottom: 1px solid var(--border);
+
+body.editorial-theme .tree-toolbar {
+  background: var(--ed-paper) !important;
+  border-bottom: 1px solid var(--ed-rule) !important;
+  padding: 12px 14px !important;
+  gap: 8px !important;
 }
-body.theme-editorial .vtl-title {
-  font-family: var(--font-ui);
-  font-size: 0.7rem;
-  letter-spacing: 0.15em;
-  color: var(--ink);
+
+body.editorial-theme .tree-search {
+  border-radius: 0 !important;
+  border: 1px solid var(--ed-rule) !important;
+  background: #FFFFFF !important;
+  font-family: var(--ed-sans) !important;
+  font-size: 0.82rem !important;
+  color: var(--ed-ink) !important;
+  padding: 8px 12px !important;
 }
-body.theme-editorial .vtl-badge {
-  border: 0;
-  background: transparent;
-  padding: 0;
-  font-family: var(--font-ui);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+
+body.editorial-theme .tree-search:focus {
+  outline: none !important;
+  border-color: var(--ed-ink) !important;
 }
-body.theme-editorial .md-prose ol.vtl-list,
-body.theme-editorial ol.vtl-list {
+
+body.editorial-theme .tree-btn {
+  border-radius: 0 !important;
+  border: 1px solid var(--ed-rule) !important;
+  background: #FFFFFF !important;
+  color: var(--ed-ink) !important;
+  font-family: var(--ed-sans) !important;
+  font-size: 0.72rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  padding: 8px 12px !important;
+}
+
+body.editorial-theme .tree-btn:hover {
+  border-color: var(--ed-ink) !important;
+  background: var(--ed-ink) !important;
+  color: #FFFFFF !important;
+}
+
+body.editorial-theme .tree-summary {
+  font-family: var(--ed-sans) !important;
+  font-size: 0.86rem !important;
+  font-weight: 600 !important;
+  color: var(--ed-ink) !important;
+  border-radius: 0 !important;
+}
+
+body.editorial-theme .tree-count {
+  border-radius: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  color: var(--ed-bronze) !important;
+  font-size: 0.72rem !important;
+  font-weight: 500 !important;
+}
+
+body.editorial-theme .tree-file {
+  font-family: var(--ed-sans) !important;
+  font-size: 0.83rem !important;
+  color: var(--ed-ink-body) !important;
+}
+
+/* ==================== COMPACT TIMELINE (.vtl-*) ==================== */
+body.editorial-theme .vtl-card {
+  background: var(--ed-bg) !important;
+  border: none !important;
+  border-top: 1px solid var(--ed-rule-strong) !important;
+  border-bottom: 1px solid var(--ed-rule) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  margin: 28px 0 34px 0 !important;
+}
+
+body.editorial-theme .vtl-head {
+  background: transparent !important;
+  border-bottom: 1px solid var(--ed-rule) !important;
+  padding: 14px 0 !important;
+}
+
+body.editorial-theme .vtl-title {
+  font-family: var(--ed-sans) !important;
+  font-size: 0.72rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.14em !important;
+  color: var(--ed-ink) !important;
+}
+
+body.editorial-theme .vtl-badge {
+  border-radius: 0 !important;
+  border: none !important;
+  background: transparent !important;
+  color: var(--ed-bronze) !important;
+  font-family: var(--ed-sans) !important;
+  font-size: 0.7rem !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  padding: 0 !important;
+}
+
+body.editorial-theme ol.vtl-list {
+  padding: 6px 0 10px 0 !important;
+}
+
+body.editorial-theme ol.vtl-list > li.vtl-item {
+  border-bottom: 1px solid var(--ed-rule) !important;
+  padding: 12px 0 !important;
+}
+
+body.editorial-theme .vtl-item::before {
+  display: none !important;
+}
+
+body.editorial-theme .vtl-node {
+  border-radius: 0 !important;
+  border: none !important;
+  background: transparent !important;
+  color: var(--ed-bronze) !important;
+  font-family: var(--ed-serif-display) !important;
+  font-style: italic !important;
+  font-size: 1.05rem !important;
+  font-weight: 600 !important;
+  width: 26px !important;
+  height: auto !important;
+  justify-content: flex-start !important;
+}
+
+body.editorial-theme .vtl-item.is-highlight {
+  background: var(--ed-paper) !important;
+  border-left: 2px solid var(--ed-accent) !important;
+  padding: 14px 14px !important;
+  margin-top: 6px !important;
+}
+
+body.editorial-theme .vtl-item.is-highlight .vtl-node {
+  background: transparent !important;
+  color: var(--ed-accent) !important;
+}
+
+body.editorial-theme .vtl-date {
+  font-family: var(--ed-sans) !important;
+  font-size: 0.76rem !important;
+  font-weight: 600 !important;
+  color: var(--ed-ink) !important;
+}
+
+body.editorial-theme .vtl-text {
+  font-family: var(--ed-serif-body) !important;
+  font-size: 0.94rem !important;
+  line-height: 1.65 !important;
+  color: var(--ed-ink-body) !important;
+}
+
+/* ==================== MOSAIC GALLERY (.vms-*) — BALANCED 6 / 4 / 3 GRID ==================== */
+body.editorial-theme .vms-card {
+  background: var(--ed-bg) !important;
+  border: none !important;
+  border-top: 1px solid var(--ed-rule-strong) !important;
+  border-bottom: 1px solid var(--ed-rule) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  margin: 30px 0 38px 0 !important;
+}
+
+body.editorial-theme .vms-head {
+  background: transparent !important;
+  border-bottom: 1px solid var(--ed-rule) !important;
+  padding: 14px 0 !important;
+}
+
+body.editorial-theme .vms-title {
+  font-family: var(--ed-sans) !important;
+  font-size: 0.72rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.14em !important;
+  color: var(--ed-ink) !important;
+}
+
+body.editorial-theme .vms-count {
+  border-radius: 0 !important;
+  border: none !important;
+  background: transparent !important;
+  color: var(--ed-bronze) !important;
+  font-family: var(--ed-sans) !important;
+  font-size: 0.72rem !important;
+  letter-spacing: 0.08em !important;
+  padding: 0 !important;
+}
+
+body.editorial-theme .vms-filters {
+  background: transparent !important;
+  border-bottom: none !important;
+  padding: 14px 0 12px 0 !important;
+  gap: 20px !important;
+}
+
+body.editorial-theme .vms-pill {
+  border-radius: 0 !important;
+  border: none !important;
+  border-bottom: 1.5px solid transparent !important;
+  background: transparent !important;
+  color: var(--ed-ink-muted) !important;
+  font-family: var(--ed-sans) !important;
+  font-size: 0.74rem !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
   padding: 4px 0 !important;
 }
-body.theme-editorial .vtl-item::before { display: none; }
-body.theme-editorial .md-prose ol.vtl-list > li.vtl-item,
-body.theme-editorial ol.vtl-list > li.vtl-item {
-  border-bottom: 1px solid #F0EEEA;
-  padding: 11px 0 !important;
+
+body.editorial-theme .vms-pill.active {
+  background: transparent !important;
+  color: var(--ed-ink) !important;
+  font-weight: 700 !important;
+  border-bottom-color: var(--ed-ink) !important;
 }
-body.theme-editorial .vtl-node {
-  background: transparent;
-  border: 0;
-  font-family: var(--font-display);
-  font-style: italic;
-  font-size: 1.1rem;
-  color: var(--ink-muted);
-  width: 24px;
-  height: auto;
+
+body.editorial-theme .vms-grid-wrap {
+  padding: 6px 0 16px 0 !important;
 }
-body.theme-editorial .vtl-item.is-highlight {
-  background: var(--surface-soft);
+
+/* Balanced columns for 12-tile preview: Desktop 6x2, iPad 4x3, Mobile 3x4 -> ZERO ragged blanks */
+body.editorial-theme .vms-grid {
+  grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  gap: 8px !important;
+}
+
+body.editorial-theme .vms-tile {
+  border-radius: 0 !important;
+  background: var(--ed-paper) !important;
+}
+
+body.editorial-theme .vms-date-tag {
+  border-radius: 0 !important;
+  left: 0 !important;
+  bottom: 0 !important;
+  background: rgba(20, 20, 20, 0.76) !important;
+  font-family: var(--ed-sans) !important;
+  font-size: 0.62rem !important;
+  letter-spacing: 0.05em !important;
+  padding: 2px 6px !important;
+}
+
+body.editorial-theme .vms-more-wrap {
+  padding: 8px 0 22px 0 !important;
+}
+
+body.editorial-theme .vms-more-btn {
+  border-radius: 0 !important;
+  border: 1px solid var(--ed-ink) !important;
+  background: #FFFFFF !important;
+  color: var(--ed-ink) !important;
+  font-family: var(--ed-sans) !important;
+  font-size: 0.72rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.12em !important;
+  text-transform: uppercase !important;
+  padding: 10px 22px !important;
+  transition: background 0.18s ease, color 0.18s ease !important;
+}
+
+body.editorial-theme .vms-more-btn:hover {
+  background: var(--ed-ink) !important;
+  color: #FFFFFF !important;
+}
+
+/* ==================== STANDARD IMAGES, GALLERIES & BEFORE/AFTER ==================== */
+body.editorial-theme .md-figure,
+body.editorial-theme .gallery-card,
+body.editorial-theme .gallery-swipe-item,
+body.editorial-theme .ba-card {
+  border-radius: 0 !important;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body.editorial-theme .md-figure img,
+body.editorial-theme .gallery-card img,
+body.editorial-theme .gallery-swipe-item img {
+  border-radius: 0 !important;
+  border: 1px solid var(--ed-rule) !important;
+}
+
+body.editorial-theme .md-figure figcaption,
+body.editorial-theme .gallery-card figcaption,
+body.editorial-theme .gallery-swipe-item figcaption,
+body.editorial-theme .ba-caption {
+  font-family: var(--ed-serif-body) !important;
+  font-style: italic !important;
+  font-size: 0.86rem !important;
+  line-height: 1.55 !important;
+  color: var(--ed-ink-muted) !important;
+  padding: 10px 0 4px 0 !important;
+  background: transparent !important;
+}
+
+body.editorial-theme .ba-badge,
+body.editorial-theme .preset-btn {
+  border-radius: 0 !important;
+  font-family: var(--ed-sans) !important;
+  font-size: 0.7rem !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+}
+
+body.editorial-theme .preset-btn.active {
+  background: var(--ed-ink) !important;
+  border-color: var(--ed-ink) !important;
+  color: #FFFFFF !important;
+}
+
+/* ==================== TABLES (SANS-SERIF CLEAN MAGAZINE DATA) ==================== */
+body.editorial-theme .table-scroll {
+  border-radius: 0 !important;
+  border: none !important;
+  border-top: 1px solid var(--ed-rule-strong) !important;
+  border-bottom: 1px solid var(--ed-rule) !important;
+  box-shadow: none !important;
+  margin: 24px 0 30px 0 !important;
+}
+
+body.editorial-theme .table-scroll table {
+  font-family: var(--ed-sans) !important;
+  font-size: 0.85rem !important;
+}
+
+body.editorial-theme .table-scroll th {
+  background: var(--ed-paper) !important;
+  color: var(--ed-ink) !important;
+  font-weight: 600 !important;
+  font-size: 0.72rem !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  border-bottom: 1px solid var(--ed-rule-strong) !important;
   padding: 12px 14px !important;
-  border-left: 2.5px solid var(--accent);
-}
-body.theme-editorial .vtl-item.is-highlight .vtl-node {
-  background: transparent;
-  color: var(--accent);
-  font-weight: 700;
-}
-body.theme-editorial .vtl-date {
-  font-family: var(--font-ui);
-  font-size: 0.74rem;
-}
-body.theme-editorial .vtl-text {
-  font-family: var(--font-body);
-  font-size: 0.95rem;
-  line-height: 1.62;
 }
 
-/* Day 09 Filterable Mosaic Wall (.vms-*) — Sharp Magazine Contact Sheet */
-body.theme-editorial .vms-card {
-  border: 0;
-  border-radius: 0;
-  box-shadow: none;
-  background: transparent;
-}
-body.theme-editorial .vms-head {
-  background: transparent;
-  padding: 0 0 10px;
-  border-bottom: 1px solid var(--border);
-}
-body.theme-editorial .vms-title {
-  font-family: var(--font-ui);
-  font-size: 0.7rem;
-  letter-spacing: 0.14em;
-  color: var(--ink);
-}
-body.theme-editorial .vms-count {
-  border: 0;
-  background: transparent;
-  padding: 0;
-  font-family: var(--font-ui);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-body.theme-editorial .vms-filters {
-  padding: 10px 0 0;
-  gap: 18px;
-  border-bottom: 0;
-}
-body.theme-editorial .vms-pill {
-  border: 0;
-  border-bottom: 1.5px solid transparent;
-  border-radius: 0;
-  background: transparent;
-  padding: 4px 0 7px;
-  font-family: var(--font-ui);
-  font-size: 0.72rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--ink-muted);
-}
-body.theme-editorial .vms-pill.active {
-  background: transparent;
-  color: var(--ink);
-  border-bottom-color: var(--ink);
-}
-body.theme-editorial .vms-grid-wrap { padding: 14px 0 0; }
-body.theme-editorial .vms-tile { border-radius: 0; }
-body.theme-editorial .vms-date-tag {
-  border-radius: 0;
-  background: rgba(20, 20, 20, 0.72);
-  font-family: var(--font-ui);
-  font-size: 0.62rem;
-  letter-spacing: 0.05em;
-}
-body.theme-editorial .vms-more-wrap { padding: 16px 0 4px; }
-body.theme-editorial .vms-more-btn {
-  border-radius: 0;
-  border: 1px solid var(--ink);
-  background: #FFFFFF;
-  color: var(--ink);
-  font-family: var(--font-ui);
-  font-size: 0.68rem;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  padding: 9px 22px;
-}
-body.theme-editorial .vms-more-btn:hover {
-  background: var(--ink);
-  color: #FFFFFF;
+body.editorial-theme .table-scroll td {
+  color: var(--ed-ink-body) !important;
+  border-bottom: 1px solid var(--ed-rule) !important;
+  padding: 12px 14px !important;
+  line-height: 1.55 !important;
 }
 
-/* Section 3: Tài liệu chuyên sâu (Minimalist Editorial Rows) */
-body.theme-editorial .doc-card {
+/* ==================== SECTION 3: DEEP DOCUMENTS (FULL TEXT + REFINED CTA) ==================== */
+body.editorial-theme .docs-grid {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 0 !important;
+  border-top: 1px solid var(--ed-rule) !important;
+}
+
+body.editorial-theme .doc-card {
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: space-between !important;
+  gap: 24px !important;
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 1px solid var(--ed-rule) !important;
   border-radius: 0 !important;
   box-shadow: none !important;
-  border: 1px solid var(--border) !important;
-  background: #FFFFFF !important;
-  transition: border-color 0.2s ease;
-}
-body.theme-editorial .doc-card:hover {
-  border-color: var(--ink) !important;
-}
-body.theme-editorial .doc-tag {
-  border-radius: 0 !important;
-  background: var(--surface-soft) !important;
-  color: var(--bronze) !important;
-  font-family: var(--font-ui);
-  font-size: 0.66rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-body.theme-editorial .doc-title {
-  font-family: var(--font-display);
-  font-size: 1.28rem;
-  font-weight: 700;
-  line-height: 1.28;
-  color: var(--ink);
-}
-body.theme-editorial .doc-summary {
-  font-family: var(--font-body);
-  font-size: 0.9rem;
-  line-height: 1.62;
+  padding: 22px 0 !important;
+  overflow: visible !important;
+  transition: background 0.18s ease !important;
 }
 
-/* Prev / Next Day Pager */
-body.theme-editorial .day-pager a,
-body.theme-editorial .pager-btn {
+body.editorial-theme .doc-card:hover {
+  background: transparent !important;
+  transform: none !important;
+}
+
+body.editorial-theme .doc-main {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+}
+
+body.editorial-theme .doc-tag {
+  display: inline-block !important;
+  background: transparent !important;
+  border: none !important;
   border-radius: 0 !important;
+  padding: 0 !important;
+  margin-bottom: 6px !important;
+  font-family: var(--ed-sans) !important;
+  font-size: 0.66rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.13em !important;
+  text-transform: uppercase !important;
+  color: var(--ed-bronze) !important;
+}
+
+body.editorial-theme .doc-title {
+  font-family: var(--ed-serif-display) !important;
+  font-size: 1.42rem !important;
+  font-weight: 600 !important;
+  line-height: 1.28 !important;
+  color: var(--ed-ink) !important;
+  margin-bottom: 8px !important;
+}
+
+/* UNLOCK FULL DESCRIPTION — ZERO TRUNCATION (...) */
+body.editorial-theme .doc-summary {
+  display: block !important;
+  -webkit-line-clamp: unset !important;
+  -webkit-box-orient: initial !important;
+  white-space: normal !important;
+  overflow: visible !important;
+  text-overflow: unset !important;
+  font-family: var(--ed-serif-body) !important;
+  font-size: 0.94rem !important;
+  line-height: 1.68 !important;
+  color: var(--ed-ink-muted) !important;
+  max-width: 62ch !important;
+}
+
+/* MINIMALIST EDITORIAL HAIRLINE CTA BUTTON */
+body.editorial-theme .doc-cta {
+  flex-shrink: 0 !important;
+  align-self: center !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  border-radius: 0 !important;
+  border: 1px solid var(--ed-ink) !important;
+  background: transparent !important;
+  color: var(--ed-ink) !important;
+  font-family: var(--ed-sans) !important;
+  font-size: 0.69rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.11em !important;
+  text-transform: uppercase !important;
+  padding: 10px 16px !important;
+  white-space: nowrap !important;
+  transition: background 0.18s ease, color 0.18s ease !important;
+}
+
+body.editorial-theme .doc-cta .ed-cta-arrow {
+  transition: transform 0.18s ease;
+}
+
+body.editorial-theme .doc-card:hover .doc-cta {
+  background: var(--ed-ink) !important;
+  color: #FFFFFF !important;
+}
+
+body.editorial-theme .doc-card:hover .doc-cta .ed-cta-arrow {
+  transform: translateX(3px);
+}
+
+/* ==================== PAGER & FOOTER ==================== */
+body.editorial-theme .day-pager {
+  border-top: 1px solid var(--ed-rule) !important;
+  padding-top: 28px !important;
+  margin-top: 44px !important;
+}
+
+body.editorial-theme .pager-btn {
+  border-radius: 0 !important;
+  border: 1px solid var(--ed-rule) !important;
+  background: transparent !important;
+  color: var(--ed-ink) !important;
+  font-family: var(--ed-sans) !important;
+  font-size: 0.74rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  padding: 11px 18px !important;
   box-shadow: none !important;
-  border: 1px solid var(--border) !important;
-  background: #FFFFFF !important;
+}
+
+body.editorial-theme .pager-btn:hover {
+  border-color: var(--ed-ink) !important;
+  background: var(--ed-ink) !important;
+  color: #FFFFFF !important;
+}
+
+body.editorial-theme .mobile-footer,
+body.editorial-theme .sb-footer {
+  font-family: var(--ed-sans) !important;
+  font-size: 0.74rem !important;
+  color: var(--ed-ink-faint) !important;
+  border-top: 1px solid var(--ed-rule) !important;
+}
+
+/* ==================== RESPONSIVE BREAKPOINTS ==================== */
+@media (max-width: 960px) {
+  body.editorial-theme .main-reading {
+    padding: 28px 24px 72px !important;
+  }
+  /* iPad / Tablet Mosaic: 4 cols x 3 rows = 12 balanced tiles */
+  body.editorial-theme .vms-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+  body.editorial-theme .kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+  body.editorial-theme .kpi-card {
+    border-bottom: 1px solid var(--ed-rule) !important;
+  }
+  body.editorial-theme .kpi-card:nth-child(2n) {
+    border-right: none !important;
+  }
 }
 
 @media (max-width: 640px) {
-  body.theme-editorial .day-article { padding-top: 22px; }
-  body.theme-editorial .day-editorial-kicker {
-    font-size: 0.65rem;
-    letter-spacing: 0.08em;
+  body.editorial-theme .main-reading {
+    padding: 22px 18px 64px !important;
   }
-  body.theme-editorial .day-editorial-sapo {
-    font-size: 0.96rem;
-    line-height: 1.68;
+  body.editorial-theme .day-editorial-title {
+    font-size: 1.92rem !important;
   }
-  body.theme-editorial .md-prose {
-    font-size: 1rem;
-    line-height: 1.78;
+  body.editorial-theme .ed-hero-frame {
+    aspect-ratio: 4 / 3;
   }
-  body.theme-editorial .sec-goc-nhin {
-    padding: 20px 18px;
+  body.editorial-theme .md-prose,
+  body.editorial-theme .md-prose p,
+  body.editorial-theme .md-prose li {
+    font-size: 1.01rem !important;
+    line-height: 1.78 !important;
+  }
+  body.editorial-theme .md-prose ul > li > ol > li {
+    padding: 16px 0 16px 40px !important;
+  }
+  body.editorial-theme .kpi-grid,
+  body.editorial-theme .kpi-grid:has(> .kpi-card:nth-child(4):last-child) {
+    grid-template-columns: 1fr !important;
+  }
+  body.editorial-theme .kpi-card {
+    border-right: none !important;
+    border-bottom: 1px solid var(--ed-rule) !important;
+    padding: 16px 0 !important;
+  }
+  body.editorial-theme .doc-card {
+    flex-direction: column !important;
+    gap: 14px !important;
+    padding: 20px 0 !important;
+  }
+  body.editorial-theme .doc-cta {
+    align-self: flex-start !important;
+  }
+  /* Mobile Mosaic: 3 cols x 4 rows = 12 balanced tiles */
+  body.editorial-theme .vms-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 6px !important;
   }
 }
