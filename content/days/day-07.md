@@ -2,7 +2,7 @@
 day_number: "07"
 date: 2026-12-15
 status: published
-is_latest: true
+is_latest: false
 kicker: NGÀY 07 · XOAY TRỤC CHIẾN LƯỢC, CHỐT 3 HTX SÁNG LẬP & DẤU ĐỎ CHIỀU TỐI
 title: >-
   Từ cú xoay trục sáng 15/12 đến dấu đỏ thứ ba lúc chiều tối: Một ngày khép kín
