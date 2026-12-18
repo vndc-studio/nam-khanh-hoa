@@ -27,6 +27,7 @@
       if (lang === "gallery") return C.renderGallery(rawCode);
       if (lang === "tree") return C.renderTree(rawCode);
       if (lang === "kpis") return C.renderKpis(rawCode);
+      if (lang === "timeline") return C.renderTimeline(rawCode);
       return defaultCode(code, infostring, escaped);
     };
 
