@@ -141,7 +141,7 @@ du_khao: >
       caption: "Trên chuyến bay tối trở về, đoàn đọc tham khảo tài liệu và nghĩ về những cuốn sách, ấn phẩm mà nhóm sẽ tham mưu tỉnh thực hiện trong tương lai."
   ```
 tai_lieu_chuyen_sau:
-  - tag: Hồ sơ Pháp lý · NĐ 30
+  - tag: Hồ sơ Pháp lý · bản thảo
     title: >-
       Công văn số 01/CV-BVĐ — Công văn gửi kèm Đề án Trục cảnh quan Sông Dinh –
       Phan Rang
@@ -150,7 +150,7 @@ tai_lieu_chuyen_sau:
       – Phan Rang, làm rõ định hướng kết nối hệ thống các trung tâm, động lực
       phát triển kinh tế và cơ chế phối hợp triển khai.
     url: https://drive.google.com/file/d/19-WuUjAuYNZpPxNBudkRXt_P-dDc2bjX/view?usp=drivesdk
-  - tag: Hồ sơ Pháp lý · NĐ 30
+  - tag: Hồ sơ Pháp lý · bản thảo
     title: Đề án số 01/ĐA-BVĐ — Đề án Trục cảnh quan Sông Dinh – Phan Rang
     summary: >-
       Đề án tổ chức không gian cảnh quan, văn hóa bản địa và hệ thống các cực
