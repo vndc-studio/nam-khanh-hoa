@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nhật ký hành trình — VNDC × Nam Khánh Hòa (Bản duyệt Tạp chí)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="preload" as="fetch" href="./content/site.json" crossorigin />
+  <link rel="preload" as="fetch" href="./content/days/manifest.json" crossorigin />
+  <link rel="stylesheet" href="./assets/app.css?v=36" />
+  <link rel="stylesheet" href="./assets/editorial.css?v=1" />
+</head>
+<body class="theme-editorial">
+
+  <!-- Thanh nhận diện bản duyệt (tự ẩn khi in, có nút quay lại bản chính) -->
+  <div class="ed-preview-ribbon" id="edPreviewRibbon">
+    <span>Bản duyệt giao diện <strong>Tạp chí Tối giản</strong> · Dùng chung 100% dữ liệu thật</span>
+    <div class="ed-preview-actions">
+      <a href="./index.html">Xem bản cũ</a>
+      <button type="button" onclick="document.getElementById('edPreviewRibbon').remove()" aria-label="Ẩn thanh xem trước">×</button>
+    </div>
+  </div>
+
+  <!-- Mobile & iPad Portrait Slim Header + Underline Day Bar (< 1024px) -->
+  <header class="mobile-header">
+    <div class="mobile-slim-bar">
+      <div class="mobile-brand-wrap">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <div class="mobile-brand-title" id="mobile-brand-title">NAM KHÁNH HÒA</div>
+      </div>
+      <button type="button" class="info-toggle-btn" id="infoToggleBtn" aria-expanded="false" aria-controls="mobileInfoDrawer">
+        <span>Thông tin</span>
+      </button>
+    </div>
+
+    <div class="mobile-info-drawer" id="mobileInfoDrawer">
+      <div class="sb-brand" id="drawer-brand"></div>
+      <div class="sb-title" id="drawer-title"></div>
+      <div class="sb-org" id="drawer-org"></div>
+      <p class="sb-desc" id="drawer-desc"></p>
+      <div class="sb-meta" id="drawer-meta"></div>
+    </div>
+
+    <nav class="mobile-timeline-bar" id="mobile-timeline" role="tablist" aria-label="Timeline các ngày công tác"></nav>
+  </header>
+
+  <!-- Desktop 2-Column Editorial Shell (>= 1024px) -->
+  <div class="app-shell">
+    <aside class="desktop-sidebar" aria-label="Thông tin dự án và Timeline các ngày">
+      <div class="sb-brand-row">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="sb-brand" id="sb-brand"></span>
+      </div>
+      <h1 class="sb-title" id="sb-title"></h1>
+      <div class="sb-org" id="sb-org"></div>
+      <p class="sb-desc" id="sb-desc"></p>
+      <div class="sb-meta" id="sb-meta"></div>
+
+      <div class="sb-timeline-heading">Lộ trình theo ngày</div>
+      <nav class="desktop-timeline" id="desktop-timeline" role="tablist" aria-label="Timeline các ngày công tác"></nav>
+
+      <div class="sb-footer" id="sb-footer"></div>
+    </aside>
+
+    <!-- Main Reading Area -->
+    <main class="main-reading" id="day-content" tabindex="-1">
+      <article class="day-article" id="day-article">
+        <header class="day-editorial-intro" id="day-header">
+          <div class="day-editorial-kicker" id="day-kicker"></div>
+          <h2 class="day-editorial-title" id="day-title"></h2>
+          <p class="day-editorial-sapo" id="day-sapo"></p>
+        </header>
+
+        <!-- Minimal Underline Jump Bar -->
+        <nav class="jump-bar" id="jump-bar" aria-label="Điều hướng nhanh 3 phần trong ngày">
+          <a href="#sec-du-khao" class="jump-pill" data-jump-sec="sec-du-khao">01 · Du khảo</a>
+          <a href="#sec-goc-nhin" class="jump-pill" data-jump-sec="sec-goc-nhin">02 · Góc nhìn</a>
+          <a href="#sec-tai-lieu" class="jump-pill" data-jump-sec="sec-tai-lieu">03 · Tài liệu chuyên sâu</a>
+        </nav>
+
+        <!-- Section 1: Du khảo -->
+        <section id="sec-du-khao" class="content-section sec-du-khao" hidden>
+          <div class="sec-label">
+            <span class="sec-num">01</span>
+            <span class="sec-name">Du khảo · Thực địa</span>
+          </div>
+          <div class="md-prose" id="body-du-khao"></div>
+        </section>
+
+        <!-- Section 2: Góc nhìn -->
+        <section id="sec-goc-nhin" class="content-section sec-goc-nhin" hidden>
+          <div class="sec-label">
+            <span class="sec-num">02</span>
+            <span class="sec-name">Góc nhìn · Thiết kế &amp; Hệ thống VNDC</span>
+          </div>
+          <div class="md-prose" id="body-goc-nhin"></div>
+        </section>
+
+        <!-- Section 3: Tài liệu chuyên sâu -->
+        <section id="sec-tai-lieu" class="content-section sec-tai-lieu" hidden>
+          <div class="sec-label">
+            <span class="sec-num">03</span>
+            <span class="sec-name">Tài liệu chuyên sâu</span>
+          </div>
+          <div class="docs-grid" id="body-tai-lieu"></div>
+        </section>
+
+        <!-- Prev / Next Day Pager -->
+        <nav class="day-pager" id="day-pager" aria-label="Chuyển ngày"></nav>
+      </article>
+
+      <footer class="mobile-footer" id="mobile-footer"></footer>
+    </main>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng lớn">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Đóng">×</button>
+    <img id="lightboxImg" src="" alt="" />
+    <div class="lightbox-cap" id="lightboxCap"></div>
+  </div>
+
+  <script src="./assets/vendor/js-yaml.min.js" defer></script>
+  <script src="./assets/vendor/marked.min.js" defer></script>
+  <script src="./assets/components.js" defer></script>
+  <script src="./assets/app.js" defer></script>
+</body>
+</html>
