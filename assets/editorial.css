@@ -1250,3 +1250,59 @@ body.editorial-theme .sb-footer {
     gap: 6px !important;
   }
 }
+/* ==================== V2.1 FIXES: DEDUP + DAY 00 UNIFIED + COMPACT DOCS ==================== */
+body.editorial-theme .ed-dedup-hidden {
+  display: none !important;
+}
+
+/* Riêng Ngày 00: không chia phần (ẩn jump-bar & nhãn 01/02) */
+body.editorial-theme .day-article.is-overview .jump-bar,
+body.editorial-theme .day-article.is-overview .sec-label {
+  display: none !important;
+}
+body.editorial-theme .day-article.is-overview .sec-goc-nhin {
+  border-top: none !important;
+  padding-top: 0 !important;
+}
+body.editorial-theme .day-article.is-overview .content-section {
+  margin-bottom: 24px !important;
+}
+
+/* Gọn diện tích khối Tài liệu chuyên sâu (vẫn giữ 100% mô tả không cắt chữ) */
+body.editorial-theme .sec-tai-lieu {
+  padding-top: 22px !important;
+  margin-bottom: 32px !important;
+}
+body.editorial-theme .sec-tai-lieu .sec-label {
+  margin-bottom: 12px !important;
+}
+body.editorial-theme .doc-card {
+  padding: 13px 0 !important;
+  gap: 16px !important;
+}
+body.editorial-theme .doc-tag {
+  font-size: 0.62rem !important;
+  margin-bottom: 3px !important;
+}
+body.editorial-theme .doc-title {
+  font-size: 1.14rem !important;
+  line-height: 1.3 !important;
+  margin-bottom: 4px !important;
+}
+body.editorial-theme .doc-summary {
+  font-size: 0.86rem !important;
+  line-height: 1.52 !important;
+  max-width: 68ch !important;
+}
+body.editorial-theme .doc-cta {
+  padding: 7px 13px !important;
+  font-size: 0.65rem !important;
+  letter-spacing: 0.1em !important;
+}
+@media (max-width: 640px) {
+  body.editorial-theme .doc-card {
+    padding: 12px 0 !important;
+    gap: 10px !important;
+  }
+}
+
