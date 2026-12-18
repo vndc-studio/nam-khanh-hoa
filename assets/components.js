@@ -261,6 +261,57 @@
     return '<div class="kpi-grid">' + cards + '</div>';
   }
 
+  /* 5. Compact Vertical Timeline (isolated .vtl-* classes) */
+  function renderTimeline(code) {
+    var parsed = parseYamlSafe(code);
+    var title = "";
+    var badge = "";
+    var items = [];
+
+    if (Array.isArray(parsed)) {
+      items = parsed;
+    } else if (parsed && typeof parsed === "object") {
+      title = parsed.title || "";
+      badge = parsed.badge || "";
+      items = Array.isArray(parsed.items) ? parsed.items : [];
+    }
+    if (!items.length) return "";
+
+    function formatInline(str) {
+      return escapeHtml(str || "").replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+    }
+
+    var rows = items.map(function (it, idx) {
+      var num = it.step ? String(it.step) : String(idx + 1).padStart(2, "0");
+      var cls = it.highlight ? "vtl-item is-highlight" : "vtl-item";
+      return [
+        '<li class="' + cls + '">',
+        '  <span class="vtl-node" aria-hidden="true">' + escapeHtml(num) + '</span>',
+        '  <div class="vtl-content">',
+        it.date ? '    <span class="vtl-date">' + escapeHtml(it.date) + '</span>' : "",
+        '    <div class="vtl-text">' + formatInline(it.text || "") + '</div>',
+        '  </div>',
+        '</li>'
+      ].filter(Boolean).join("\n");
+    }).join("\n");
+
+    var headHtml = (title || badge)
+      ? [
+          '<div class="vtl-head">',
+          '  <span class="vtl-title">' + escapeHtml(title || "Lộ trình mốc sự kiện") + '</span>',
+          badge ? '  <span class="vtl-badge">' + escapeHtml(badge) + '</span>' : "",
+          '</div>'
+        ].filter(Boolean).join("\n")
+      : "";
+
+    return [
+      '<div class="vtl-card">',
+      headHtml,
+      '  <ol class="vtl-list">' + rows + '</ol>',
+      '</div>'
+    ].filter(Boolean).join("\n");
+  }
+
   /* Wire interactive behaviors after DOM injection */
   function hydrateComponents(container, openLightbox) {
     // Before / After sliders
@@ -354,6 +405,7 @@
     renderGallery: renderGallery,
     renderTree: renderTree,
     renderKpis: renderKpis,
+    renderTimeline: renderTimeline,
     hydrateComponents: hydrateComponents,
     escapeHtml: escapeHtml
   };
