@@ -1639,3 +1639,44 @@ ol.vtl-list > li.vtl-item:last-child {
   .vms-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; }
   .vms-date-tag { font-size: 0.6rem; padding: 1px 5px; }
 }
+/* === V36: FIX MOSAIC LIGHTBOX IMAGE SIZING ON IPAD/WEBKIT === */
+.vms-lb {
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  box-sizing: border-box;
+}
+.vms-lb-stage {
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 10px 56px;
+  box-sizing: border-box;
+}
+.vms-lb-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: calc(100vw - 128px);
+  max-height: calc(100vh - 150px);
+  max-height: calc(100dvh - 150px);
+  object-fit: contain;
+  border-radius: 10px;
+}
+.vms-lb-nav {
+  z-index: 2;
+}
+@media (max-width: 640px) {
+  .vms-lb-stage {
+    padding: 8px 6px;
+  }
+  .vms-lb-img {
+    max-width: calc(100vw - 24px);
+    max-height: calc(100vh - 160px);
+    max-height: calc(100dvh - 160px);
+  }
+}
