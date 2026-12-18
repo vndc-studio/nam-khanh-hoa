@@ -45,7 +45,7 @@ du_khao: >-
   layout: swipe
 
   title: "Gallery 1 · Tuyến thực địa ven biển: Bãi Rêu, tam giác liên vùng &
-  Làng chài – Cảng Cà Ná (17 ảnh)"
+  Làng chài – Cảng Cà Ná (16 ảnh)"
 
   items:
     - src: "media/days/day-08/day08-01-cung-duong-ven-bien-ca-na.webp"
@@ -96,8 +96,10 @@ du_khao: >-
     - src: "media/days/day-08/day08-16-lang-chai-ngo-nho-1.webp"
       title: "Con ngõ nhỏ trong làng chài"
       caption: "Những con ngõ nhỏ quanh co trong làng chài giữ nguyên cấu trúc cư trú ven biển lâu đời."
-    -Chiều ven sông cùng anh Tính & Đối diện hai bài toán thực tế
   ```
+
+
+  ### Chiều ven sông cùng anh Tính &amp; Đối diện hai bài toán thực tế
 
 
   Buổi chiều quay về khảo sát dọc ven sông Lu, Sông Dinh và khu Phú Thọ cùng
