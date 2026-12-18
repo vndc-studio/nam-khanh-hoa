@@ -1,8 +1,10 @@
 /* ==========================================================================
-   VNDC × NAM KHÁNH HÒA — EDITORIAL ENHANCEMENT LAYER (v2, preview.html ONLY)
-   - Full-width curated Hero Editorial Photograph per day (00–09)
-   - Architectural Minimalist Diamond Diagram SVG (overrides legacy pill SVG)
-   - Refined Magazine CTA on Deep Documents (replaces "Mở ↗" emoji)
+   VNDC × NAM KHÁNH HÒA — EDITORIAL ENHANCEMENT LAYER (v4 Official)
+   - Full-width curated Hero Editorial Photograph per day (01–05, 07–09)
+   - Early Hero Preload (fetchpriority="high") + Adjacent-Day Idle Prefetch
+   - Extension-agnostic Hero/Body Deduplication
+   - Architectural Minimalist Diamond Diagram SVG
+   - Refined Magazine CTA on Deep Documents
    ========================================================================== */
 (function () {
   "use strict";
@@ -43,6 +45,51 @@
     }
   };
 
+  var DAY_ORDER = ["00", "01", "02", "03", "04", "05", "06", "07", "08", "09"];
+  var PREFETCHED = {};
+
+  function preloadHeroImage(dayNum, highPriority) {
+    var cfg = dayNum ? DAY_HERO_MAP[dayNum] : null;
+    if (!cfg || PREFETCHED[cfg.src]) return;
+    PREFETCHED[cfg.src] = true;
+    try {
+      if (highPriority && document.head) {
+        var link = document.createElement("link");
+        link.rel = "preload";
+        link.as = "image";
+        link.href = cfg.src;
+        link.setAttribute("fetchpriority", "high");
+        document.head.appendChild(link);
+      } else {
+        var img = new Image();
+        img.decoding = "async";
+        img.src = cfg.src;
+      }
+    } catch (e) {}
+  }
+
+  /* Early preload right when script runs if URL already has #day-XX */
+  (function earlyHashPreload() {
+    var m = (window.location.hash || "").match(/#day-(\d{1,2})/i);
+    if (m) {
+      preloadHeroImage(m[1].padStart(2, "0"), true);
+    }
+  })();
+
+  function prefetchAdjacentDays(dayNum) {
+    var idx = DAY_ORDER.indexOf(dayNum);
+    if (idx < 0) return;
+    var run = function () {
+      if (idx + 1 < DAY_ORDER.length) preloadHeroImage(DAY_ORDER[idx + 1], false);
+      if (idx - 1 >= 0) preloadHeroImage(DAY_ORDER[idx - 1], false);
+    };
+    if (window.requestIdleCallback) {
+      window.requestIdleCallback(run, { timeout: 1500 });
+    } else {
+      setTimeout(run, 1000);
+    }
+  }
+
   /* 2. Upgrade Diamond Diagram to Architectural Magazine SVG */
   if (window.VNDCComponents) {
     var C = window.VNDCComponents;
@@ -76,33 +123,25 @@
         '  <div class="ed-diamond-kicker">CẤU TRÚC LIÊN KẾT · SƠ ĐỒ HỆ THỐNG</div>',
         '  <div class="diamond-svg-wrap">',
         '    <svg viewBox="0 0 700 440" role="img" aria-label="Sơ đồ Liên kết Kim cương ' + center + '">',
-        '      <!-- Architectural Outer Diamond -->',
         '      <polygon points="350,74 580,220 350,366 120,220" fill="#FAF9F6" stroke="#D8D4CC" stroke-width="1.2" />',
         '      <polygon points="350,90 554,220 350,350 146,220" fill="none" stroke="#8E6E43" stroke-width="0.9" stroke-dasharray="3 4" />',
-        '      <!-- Axes -->',
         '      <line x1="158" y1="220" x2="542" y2="220" stroke="#141414" stroke-width="1.15" />',
         '      <line x1="350" y1="92" x2="350" y2="348" stroke="#8E6E43" stroke-width="1.15" />',
-        '      <!-- Axis Micro Labels -->',
         '      <rect x="196" y="196" width="96" height="18" rx="0" fill="#FFFFFF" stroke="#E5E2DC" stroke-width="0.9" />',
         '      <text x="244" y="208" text-anchor="middle" font-size="9.5" font-weight="600" letter-spacing="1.1" fill="#141414" font-family="Be Vietnam Pro, sans-serif">TRỤC ĐỐI TÁC</text>',
         '      <rect x="362" y="132" width="90" height="18" rx="0" fill="#FFFFFF" stroke="#E5E2DC" stroke-width="0.9" />',
         '      <text x="407" y="144" text-anchor="middle" font-size="9.5" font-weight="600" letter-spacing="1.1" fill="#8E6E43" font-family="Be Vietnam Pro, sans-serif">TRỤC GIÁ TRỊ</text>',
-        '      <!-- Top Vertex -->',
         '      <rect x="225" y="20" width="250" height="46" rx="0" fill="#FFFFFF" stroke="#8E6E43" stroke-width="1.2" />',
         '      <text x="350" y="48" text-anchor="middle" font-size="13.5" font-weight="600" letter-spacing="0.4" fill="#141414" font-family="Be Vietnam Pro, sans-serif">' + top + '</text>',
-        '      <!-- Left Vertex -->',
         '      <rect x="14" y="195" width="160" height="50" rx="0" fill="#FFFFFF" stroke="#141414" stroke-width="1.2" />',
         '      <text x="94" y="225" text-anchor="middle" font-size="13.5" font-weight="600" letter-spacing="0.4" fill="#141414" font-family="Be Vietnam Pro, sans-serif">' + left + '</text>',
-        '      <!-- Right Vertex -->',
         '      <rect x="526" y="195" width="160" height="50" rx="0" fill="#FFFFFF" stroke="#141414" stroke-width="1.2" />',
         '      <text x="606" y="225" text-anchor="middle" font-size="13.5" font-weight="600" letter-spacing="0.4" fill="#141414" font-family="Be Vietnam Pro, sans-serif">' + right + '</text>',
-        '      <!-- Bottom Vertex -->',
         '      <rect x="172" y="362" width="356" height="58" rx="0" fill="#FFFFFF" stroke="#8E6E43" stroke-width="1.2" />',
         bottomLine2
           ? '      <text x="350" y="387" text-anchor="middle" font-size="13" font-weight="600" fill="#141414" font-family="Be Vietnam Pro, sans-serif">' + bottomLine1 + '</text>' +
             '      <text x="350" y="406" text-anchor="middle" font-size="13" font-weight="600" fill="#141414" font-family="Be Vietnam Pro, sans-serif">' + bottomLine2 + '</text>'
           : '      <text x="350" y="396" text-anchor="middle" font-size="13.5" font-weight="600" fill="#141414" font-family="Be Vietnam Pro, sans-serif">' + bottomLine1 + '</text>',
-        '      <!-- Center VNDC Core -->',
         '      <polygon points="350,164 418,220 350,276 282,220" fill="#163C30" stroke="#8E6E43" stroke-width="1.5" />',
         '      <polygon points="350,172 409,220 350,268 291,220" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="0.9" />',
         '      <text x="350" y="226" text-anchor="middle" font-size="20" font-weight="600" letter-spacing="2.4" fill="#FFFFFF" font-family="Cormorant Garamond, Georgia, serif">' + center + '</text>',
@@ -116,7 +155,7 @@
 
   /* 3. Determine Active Day Number (00–10) */
   function detectDayNumber() {
-    var activeBtn = document.querySelector(".is-active[data-day], .tl-item.active[data-day], .mobile-tl-pill.active[data-day]");
+    var activeBtn = document.querySelector(".vtl-btn.is-active[data-day], .tl-pill.is-active[data-day], .is-active[data-day]");
     if (activeBtn && activeBtn.getAttribute("data-day")) {
       return activeBtn.getAttribute("data-day").padStart(2, "0");
     }
@@ -152,6 +191,8 @@
     var dayNum = detectDayNumber();
     var cfg = dayNum ? DAY_HERO_MAP[dayNum] : null;
 
+    if (dayNum) prefetchAdjacentDays(dayNum);
+
     if (isEditing || !cfg) {
       if (existing) existing.remove();
       return;
@@ -171,7 +212,7 @@
     existing.setAttribute("data-hero-day", dayNum);
     existing.innerHTML = [
       '<div class="ed-hero-frame" role="button" tabindex="0" aria-label="Phóng to ảnh đại diện">',
-      '  <img src="' + cfg.src + '" alt="' + cfg.caption.replace(/"/g, "&quot;") + '" loading="eager" decoding="async" />',
+      '  <img src="' + cfg.src + '" alt="' + cfg.caption.replace(/"/g, "&quot;") + '" loading="eager" fetchpriority="high" decoding="async" />',
       '</div>',
       '<figcaption class="ed-hero-cap">',
       '  <span class="ed-hero-text">' + cfg.caption + '</span>',
@@ -179,7 +220,15 @@
     ].join("\n");
 
     var frame = existing.querySelector(".ed-hero-frame");
-    if (frame) {
+    var img = frame ? frame.querySelector("img") : null;
+    if (frame && img) {
+      var markLoaded = function () { frame.classList.add("is-loaded"); };
+      if (img.complete && img.naturalWidth > 0) {
+        markLoaded();
+      } else {
+        img.addEventListener("load", markLoaded, { once: true });
+        img.addEventListener("error", markLoaded, { once: true });
+      }
       frame.onclick = function () { openHeroLightbox(cfg.src, cfg.caption); };
       frame.onkeydown = function (e) {
         if (e.key === "Enter" || e.key === " ") {
@@ -190,7 +239,37 @@
     }
   }
 
-  /* 6. Upgrade Deep Document CTAs ("Mở ↗" -> "Đọc tài liệu →") */
+  /* 6. Extension-agnostic Stem Helper & Hero/Body Deduplication */
+  function fileStem(src) {
+    var base = String(src || "").split("/").pop().split("?")[0].toLowerCase();
+    return base.replace(/\.[^.]+$/, "");
+  }
+
+  function dedupBodyHeroImage() {
+    var prev = document.querySelectorAll(".ed-dedup-hidden");
+    for (var p = 0; p < prev.length; p++) prev[p].classList.remove("ed-dedup-hidden");
+    var hero = document.getElementById("ed-hero-figure");
+    if (!hero) return;
+    var heroImg = hero.querySelector("img");
+    if (!heroImg) return;
+    var heroStem = fileStem(heroImg.getAttribute("src"));
+    if (!heroStem) return;
+    var figs = document.querySelectorAll(
+      "#body-du-khao figure.md-figure, #body-goc-nhin figure.md-figure, " +
+      "#body-du-khao figure.gallery-card, #body-goc-nhin figure.gallery-card, " +
+      "#body-du-khao figure.gallery-swipe-item, #body-goc-nhin figure.gallery-swipe-item"
+    );
+    for (var i = 0; i < figs.length; i++) {
+      var img = figs[i].querySelector("img");
+      if (!img) continue;
+      var stem = fileStem(img.getAttribute("src"));
+      if (stem && stem === heroStem) {
+        figs[i].classList.add("ed-dedup-hidden");
+      }
+    }
+  }
+
+  /* 7. Upgrade Deep Document CTAs ("Mở ↗" -> "Đọc tài liệu →") */
   function upgradeDocCtas() {
     var ctas = document.querySelectorAll("#body-tai-lieu .doc-cta");
     for (var i = 0; i < ctas.length; i++) {
@@ -202,29 +281,9 @@
     }
   }
 
-  /* 7. Observe Day Switches & Content Updates */
+  /* 8. Observe Day Switches & Content Updates */
   function initEditorialObserver() {
     var scheduled = false;
-    function dedupBodyHeroImage() {
-      var prev = document.querySelectorAll(".ed-dedup-hidden");
-      for (var p = 0; p < prev.length; p++) prev[p].classList.remove("ed-dedup-hidden");
-      var hero = document.getElementById("ed-hero-figure");
-      if (!hero) return;
-      var heroImg = hero.querySelector("img");
-      if (!heroImg) return;
-      var heroFile = (heroImg.getAttribute("src") || "").split("/").pop().split("?")[0].toLowerCase();
-      if (!heroFile) return;
-      var figs = document.querySelectorAll("#body-du-khao figure.md-figure, #body-goc-nhin figure.md-figure, #body-du-khao figure.gallery-card, #body-goc-nhin figure.gallery-card, #body-du-khao figure.gallery-swipe-item, #body-goc-nhin figure.gallery-swipe-item");
-      for (var i = 0; i < figs.length; i++) {
-        var img = figs[i].querySelector("img");
-        if (!img) continue;
-        var f = (img.getAttribute("src") || "").split("/").pop().split("?")[0].toLowerCase();
-        if (f && f === heroFile) {
-          figs[i].classList.add("ed-dedup-hidden");
-        }
-      }
-    }
-
     function runAll() {
       scheduled = false;
       syncHeroPhoto();
@@ -244,7 +303,7 @@
     }
     window.addEventListener("hashchange", schedule);
     document.addEventListener("click", function (e) {
-      if (e.target && e.target.closest && e.target.closest(".tl-item, .mobile-tl-pill, .pager-btn")) {
+      if (e.target && e.target.closest && e.target.closest(".vtl-btn, .tl-pill, .tl-item, .mobile-tl-pill, .pager-btn")) {
         setTimeout(schedule, 60);
       }
     });
