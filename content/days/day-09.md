@@ -1,46 +1,137 @@
 ---
 day_number: "09"
-date: "2026-12-17"
+date: 2026-12-17
 status: published
 is_latest: true
-kicker: "NGÀY 09 · KHÉP LẠI CHUYẾN CÔNG TÁC NAM KHÁNH HÒA, CHUẨN HÓA HỒ SƠ GỐC & ĐỀ ÁN TRỤC CẢNH QUAN SÔNG DINH – PHAN RANG"
-title: "Ngày cuối ở Phan Rang trước mốc 20/12: Nối pháp lý với dòng vốn và mở ra Trục cảnh quan Sông Dinh"
-sapo: "Ngày thứ chín khép lại đợt công tác thực địa tại Phan Rang trong nhịp làm việc gấp rút tới tận phòng chờ sân bay Cam Ranh và trên chuyến bay tối về Hà Nội. Trước hạn chót hành chính 20/12, đoàn hoàn tất gửi công văn hỏa tốc, chuẩn hóa bộ hồ sơ gốc hợp tác xã theo hai trục quản trị – vùng trồng, xâu chuỗi trọn vẹn 10 mốc pháp lý từ tháng 3 đến tháng 12, đồng thời mở ra Đề án Trục cảnh quan Sông Dinh – Phan Rang với một tâm thế mới: Nam Khánh Hòa — một vùng đất, một hệ sinh thái và một tương lai bền vững."
-du_khao: |
-  ### Công văn hỏa tốc trước mốc 20/12 & Đường dẫn pháp lý – quản trị tới dòng vốn
+kicker: >-
+  NGÀY 09 · KHÉP LẠI CHUYẾN CÔNG TÁC NAM KHÁNH HÒA, CHUẨN HÓA HỒ SƠ GỐC & ĐỀ ÁN
+  TRỤC CẢNH QUAN SÔNG DINH – PHAN RANG
+title: >-
+  Ngày cuối ở Phan Rang trước mốc 20/12: Nối pháp lý với dòng vốn và mở ra Trục
+  cảnh quan Sông Dinh
+sapo: >-
+  Ngày thứ chín khép lại đợt công tác thực địa tại Phan Rang trong nhịp làm việc
+  gấp rút tới tận phòng chờ sân bay Cam Ranh và trên chuyến bay tối về Hà Nội.
+  Trước hạn chót hành chính 20/12, đoàn hoàn tất gửi công văn hỏa tốc, chuẩn hóa
+  bộ hồ sơ gốc hợp tác xã theo hai trục quản trị – vùng trồng, xâu chuỗi trọn
+  vẹn 10 mốc pháp lý từ tháng 3 đến tháng 12, đồng thời mở ra Đề án Trục cảnh
+  quan Sông Dinh – Phan Rang với một tâm thế mới: Nam Khánh Hòa — một vùng đất,
+  một hệ sinh thái và một tương lai bền vững.
+du_khao: >
+  ### Công văn hỏa tốc trước mốc 20/12 & Đường dẫn pháp lý – quản trị tới dòng
+  vốn
 
-  Ngày 17/12/2026 mở đầu bằng nhịp chạy đua trước hạn chót 20/12 — thời điểm các cơ quan nhà nước khóa sổ tiếp nhận đề xuất cho kế hoạch tháng, quý và năm tiếp theo. Ngay trong ngày, đoàn hoàn tất gửi công văn hỏa tốc tới Ban Chỉ đạo kinh tế tập thể (UBND tỉnh), đồng thời thống nhất nguyên tắc phối hợp xuyên suốt: mọi văn bản của Liên hiệp đều đồng hành cùng Liên minh HTX tỉnh và báo cáo song song theo nguyên tắc "có dưới, có trên" từ cấp phường sở tại tới cấp tỉnh.
 
-  Song song với đường công văn, một đầu việc thầm lặng nhưng có ý nghĩa mở đường trong ngày là chuẩn hóa bộ "Hồ sơ gốc" của HTX Đồng Thuận (đăng ký lần đầu 06/03/2020, thay đổi lần 1 năm 2021 và lần 3 năm 2026). Nhiều hợp tác xã có đất, có cây, có người làm thật nhưng mãi khó chạm tới dòng vốn lớn chỉ vì mọi giá trị còn nằm rải rác trên từng tập giấy rời. Để gỡ nút thắt ấy, đoàn sắp xếp lại toàn bộ hồ sơ thành cây thư mục 3 lớp theo hai trục mạch lạc: chiều ngang nối liền bản đồ vùng trồng và địa bàn liên kết; chiều dọc làm sáng tỏ từng lớp quản trị từ điều lệ, nghị quyết, hợp đồng kinh tế đến chứng nhận góp vốn, sổ cổ đông và danh sách chủ sở hữu hưởng lợi. Toàn bộ hệ thống được vận hành song song giữa bản cứng (lưu dự phòng 3 bản dấu đỏ), bản mềm và sao lưu kép, tách bạch rạch ròi giữa từng HTX thành viên với Liên hiệp HTX. Nhìn từ góc độ của ngân hàng và tổ chức tài chính, đây không phải là chuyện giấy tờ hành chính khô khan, mà chính là dựng lên một "đường dẫn tài chính" minh bạch — nơi pháp lý sạch và quản trị rõ ràng gặp gỡ tài sản thật ngoài vùng trồng, giúp hợp tác xã đủ tự tin bước vào bàn thẩm định giá và mở khóa dòng vốn dài hạn cho chính cộng đồng mình.
+  Ngày 17/12/2026 mở đầu bằng nhịp chạy đua trước hạn chót 20/12 — thời điểm các
+  cơ quan nhà nước khóa sổ tiếp nhận đề xuất cho kế hoạch tháng, quý và năm tiếp
+  theo. Ngay trong ngày, đoàn hoàn tất gửi công văn hỏa tốc tới Ban Chỉ đạo kinh
+  tế tập thể (UBND tỉnh), đồng thời thống nhất nguyên tắc phối hợp xuyên suốt:
+  mọi văn bản của Liên hiệp đều đồng hành cùng Liên minh HTX tỉnh và báo cáo
+  song song theo nguyên tắc "có dưới, có trên" từ cấp phường sở tại tới cấp
+  tỉnh.
+
+
+  Song song với đường công văn, một đầu việc thầm lặng nhưng có ý nghĩa mở đường
+  trong ngày là chuẩn hóa bộ "Hồ sơ gốc" của HTX Đồng Thuận (đăng ký lần đầu
+  06/03/2020, thay đổi lần 1 năm 2021 và lần 3 năm 2026). Nhiều hợp tác xã có
+  đất, có cây, có người làm thật nhưng mãi khó chạm tới dòng vốn lớn chỉ vì mọi
+  giá trị còn nằm rải rác trên từng tập giấy rời. Để gỡ nút thắt ấy, đoàn sắp
+  xếp lại toàn bộ hồ sơ thành cây thư mục 3 lớp theo hai trục mạch lạc: chiều
+  ngang nối liền bản đồ vùng trồng và địa bàn liên kết; chiều dọc làm sáng tỏ
+  từng lớp quản trị từ điều lệ, nghị quyết, hợp đồng kinh tế đến chứng nhận góp
+  vốn, sổ cổ đông và danh sách chủ sở hữu hưởng lợi. Toàn bộ hệ thống được vận
+  hành song song giữa bản cứng (lưu dự phòng 3 bản dấu đỏ), bản mềm và sao lưu
+  kép, tách bạch rạch ròi giữa từng HTX thành viên với Liên hiệp HTX. Nhìn từ
+  góc độ của ngân hàng và tổ chức tài chính, đây không phải là chuyện giấy tờ
+  hành chính khô khan, mà chính là dựng lên một "đường dẫn tài chính" minh bạch
+  — nơi pháp lý sạch và quản trị rõ ràng gặp gỡ tài sản thật ngoài vùng trồng,
+  giúp hợp tác xã đủ tự tin bước vào bàn thẩm định giá và mở khóa dòng vốn dài
+  hạn cho chính cộng đồng mình.
+
 
   ### 10 mốc hành trình pháp lý – thực địa (30/3 – 18/12/2026)
 
-  Không đi tắt hay dựng hồ sơ trên giấy trước khi chạm đất, toàn bộ hành trình gần chín tháng được xây từng bước theo một luồng chặt chẽ: bắt đầu từ chủ trương và nghị quyết nội bộ, đi thực địa kiểm chứng cùng chính quyền cơ sở rồi mới hội tụ thành Liên hiệp HTX và hệ thống báo cáo, đề án trình tỉnh — để mỗi văn bản gửi đi đều đứng trên nền chứng cứ thật và sự đồng thuận từ dưới lên.
+
+  Không đi tắt hay dựng hồ sơ trên giấy trước khi chạm đất, toàn bộ hành trình
+  gần chín tháng được xây từng bước theo một luồng chặt chẽ: bắt đầu từ chủ
+  trương và nghị quyết nội bộ, đi thực địa kiểm chứng cùng chính quyền cơ sở rồi
+  mới hội tụ thành Liên hiệp HTX và hệ thống báo cáo, đề án trình tỉnh — để mỗi
+  văn bản gửi đi đều đứng trên nền chứng cứ thật và sự đồng thuận từ dưới lên.
+
 
   1. 30–31/3/2026: **Hội nghị Liên minh HTX Nam Khánh Hòa**.
-  2. 11/4/2026: HTX Đồng Thuận ban hành **Nghị quyết 01** về việc tiếp thu ý kiến Lãnh đạo tỉnh và triển khai liên kết các HTX, thúc đẩy du lịch dựa trên nền tảng văn hóa bản địa.
-  3. 12/4/2026: HTX Đồng Thuận ra **Quyết định tổ chức đoàn chuyên gia điền dã, khảo sát**.
-  4. 13–14/4/2026: HTX Đồng Thuận gửi **văn bản tới các xã** đề nghị phối hợp, hỗ trợ đoàn chuyên gia điền dã.
-  5. 17–24/4/2026: **Đợt điền dã, khảo sát thực địa** của đoàn chuyên gia dưới sự bảo trợ của HTX Đồng Thuận.
+
+  2. 11/4/2026: HTX Đồng Thuận ban hành **Nghị quyết 01** về việc tiếp thu ý
+  kiến Lãnh đạo tỉnh và triển khai liên kết các HTX, thúc đẩy du lịch dựa trên
+  nền tảng văn hóa bản địa.
+
+  3. 12/4/2026: HTX Đồng Thuận ra **Quyết định tổ chức đoàn chuyên gia điền dã,
+  khảo sát**.
+
+  4. 13–14/4/2026: HTX Đồng Thuận gửi **văn bản tới các xã** đề nghị phối hợp,
+  hỗ trợ đoàn chuyên gia điền dã.
+
+  5. 17–24/4/2026: **Đợt điền dã, khảo sát thực địa** của đoàn chuyên gia dưới
+  sự bảo trợ của HTX Đồng Thuận.
+
   6. 26/4/2026: Trình bày **Báo cáo Điền dã** tại Nhà tưởng niệm Liệt sĩ.
-  7. 02–03/6/2026: Trình bày phương án cùng **Xã Phước Hà và Ban Quản lý Rừng Phòng hộ Tân Giang – Thuận Nam**.
-  8. 01/12/2026: HTX Đồng Thuận ban hành **Nghị quyết 02 về việc thành lập Ban Vận động** thành lập Liên hiệp HTX.
-  9. 15/12/2026: Ban Vận động Liên hiệp HTX gửi **Tờ trình Lãnh đạo tỉnh** về việc thành lập Liên hiệp và hỗ trợ trụ sở phù hợp.
-  10. 18/12/2026: Hoàn thiện **Báo cáo Tham mưu (01/BC-BVĐ) và Báo cáo Đề xuất Đề án (02/BC-BVĐ)** — nối tiếp trực tiếp bằng **Công văn gửi kèm Đề án (01/CV-BVĐ) và Đề án Trục cảnh quan Sông Dinh – Phan Rang (01/ĐA-BVĐ)**.
 
-  ### Chiều sâu tri thức dọc Sông Dinh: Từ "Little Ninh Thuận" đến Đề án Trục cảnh quan Sông Dinh – Phan Rang
+  7. 02–03/6/2026: Trình bày phương án cùng **Xã Phước Hà và Ban Quản lý Rừng
+  Phòng hộ Tân Giang – Thuận Nam**.
 
-  Khi những tập hồ sơ pháp lý đã vào khuôn, ngày cuối chuyến đi mở sang một lớp chiều sâu khác nhờ những tham mưu giàu tri thức bản địa và không gian của **anh Sơn** — nguyên Chi cục trưởng Chi cục Kiểm lâm, chuyên gia lâm nghiệp nhiều năm gắn bó với công tác kiểm kê rừng toàn tỉnh, từng phối hợp triển khai nhiều chương trình phát triển cộng đồng quốc tế (Oxfam, JICA, GIZ) và đồng hành phản biện chuyên môn cùng dự án từ những ngày khảo sát đầu tiên. Dọc theo dòng Sông Dinh, hình hài một "Little Ninh Thuận" hiện lên mộc mạc mà có hồn: những bãi chăn cừu, tiếng cối ép mía truyền thống, nếp đan mây tre và làng gốm Bàu Trúc gắn với câu chuyện "đất mọc" — khoảnh đất sét rộng chừng 1 ha cứ sau hai đến ba năm lại tự bồi đắp, tái sinh như nhịp thở bền bỉ của chính vùng đất này.
+  8. 01/12/2026: HTX Đồng Thuận ban hành **Nghị quyết 02 về việc thành lập Ban
+  Vận động** thành lập Liên hiệp HTX.
 
-  Từ mạch cảm hứng và chiều sâu tham mưu ấy, Đề án Trục cảnh quan Sông Dinh – Phan Rang dần định hình như một dải nối liền ký ức với tương lai: bắt đầu từ Ga Tháp Chàm và Tháp Pô Klong Garai, xuôi theo con nước Sông Dinh rồi mở thẳng ra biển lớn. Trong không gian ấy, Phan Rang không chỉ là điểm đi qua mà bước vào đúng vị thế thủ phủ kết nối của toàn vùng — nơi tụ hội thông tin, dữ liệu, lưu trú và các dòng xúc tiến đầu tư, du lịch.
+  9. 15/12/2026: Ban Vận động Liên hiệp HTX gửi **Tờ trình Lãnh đạo tỉnh** về
+  việc thành lập Liên hiệp và hỗ trợ trụ sở phù hợp.
+
+  10. 18/12/2026: Hoàn thiện **Báo cáo Tham mưu (01/BC-BVĐ) và Báo cáo Đề xuất
+  Đề án (02/BC-BVĐ)** — nối tiếp trực tiếp bằng **Công văn gửi kèm Đề án
+  (01/CV-BVĐ) và Đề án Trục cảnh quan Sông Dinh – Phan Rang (01/ĐA-BVĐ)**.
+
+
+  ### Chiều sâu tri thức dọc Sông Dinh: Từ "Little Ninh Thuận" đến Đề án Trục
+  cảnh quan Sông Dinh – Phan Rang
+
+
+  Khi những tập hồ sơ pháp lý đã vào khuôn, ngày cuối chuyến đi mở sang một lớp
+  chiều sâu khác nhờ những tham mưu giàu tri thức bản địa và không gian của
+  **anh Sơn** — nguyên Chi cục trưởng Chi cục Kiểm lâm, chuyên gia lâm nghiệp
+  nhiều năm gắn bó với công tác kiểm kê rừng toàn tỉnh, từng phối hợp triển khai
+  nhiều chương trình phát triển cộng đồng quốc tế (Oxfam, JICA, GIZ) và đồng
+  hành phản biện chuyên môn cùng dự án từ những ngày khảo sát đầu tiên. Dọc theo
+  dòng Sông Dinh, hình hài một "Little Ninh Thuận" hiện lên mộc mạc mà có hồn:
+  những bãi chăn cừu, tiếng cối ép mía truyền thống, nếp đan mây tre và làng gốm
+  Bàu Trúc gắn với câu chuyện "đất mọc" — khoảnh đất sét rộng chừng 1 ha cứ sau
+  hai đến ba năm lại tự bồi đắp, tái sinh như nhịp thở bền bỉ của chính vùng đất
+  này.
+
+
+  Từ mạch cảm hứng và chiều sâu tham mưu ấy, Đề án Trục cảnh quan Sông Dinh –
+  Phan Rang dần định hình như một dải nối liền ký ức với tương lai: bắt đầu từ
+  Ga Tháp Chàm và Tháp Pô Klong Garai, xuôi theo con nước Sông Dinh rồi mở thẳng
+  ra biển lớn. Trong không gian ấy, Phan Rang không chỉ là điểm đi qua mà bước
+  vào đúng vị thế thủ phủ kết nối của toàn vùng — nơi tụ hội thông tin, dữ liệu,
+  lưu trú và các dòng xúc tiến đầu tư, du lịch.
+
 
   ### Nhịp làm việc tới sát giờ bay về Hà Nội
 
-  Chiều 17/12, đoàn có bữa trưa chia tay ấm cúng cùng các cộng sự địa phương trước khi di chuyển ra Sân bay Cam Ranh cho chuyến bay tối về Hà Nội. Nhưng nhịp làm việc không dừng lại khi rời Phan Rang: ngay tại phòng chờ sân bay lúc 17:28 và suốt trên khoang máy bay, các thành viên team VNDC vẫn tiếp tục trao đổi, ghi âm tổng hợp và đọc tham khảo ấn phẩm điểm đến để nghĩ về những cuốn sách, ấn phẩm sẽ tham mưu cho tỉnh thực hiện trong tương lai.
+
+  Chiều 17/12, đoàn có bữa trưa chia tay ấm cúng cùng các cộng sự địa phương
+  trước khi di chuyển ra Sân bay Cam Ranh cho chuyến bay tối về Hà Nội. Nhưng
+  nhịp làm việc không dừng lại khi rời Phan Rang: ngay tại phòng chờ sân bay lúc
+  17:28 và suốt trên khoang máy bay, các thành viên team VNDC vẫn tiếp tục trao
+  đổi, ghi âm tổng hợp và đọc tham khảo ấn phẩm điểm đến để nghĩ về những cuốn
+  sách, ấn phẩm sẽ tham mưu cho tỉnh thực hiện trong tương lai.
+
 
   ```gallery
+
   layout: swipe
+
   title: "Gallery · Nhịp làm việc cuối ngày trước giờ bay (02 ảnh)"
+
   items:
     - src: "media/days/day-09/01-phong-cho-cam-ranh.webp"
       title: "Phòng chờ Sân bay Cam Ranh lúc 17:28"
@@ -50,20 +141,27 @@ du_khao: |
       caption: "Trên chuyến bay tối trở về, đoàn đọc tham khảo tài liệu và nghĩ về những cuốn sách, ấn phẩm mà nhóm sẽ tham mưu tỉnh thực hiện trong tương lai."
   ```
 tai_lieu_chuyen_sau:
-  - title: "Công văn số 01/CV-BVĐ — Công văn gửi kèm Đề án Trục cảnh quan Sông Dinh – Phan Rang"
-    tag: "Hồ sơ Pháp lý · NĐ 30"
-    summary: "Văn bản chính thức của Ban Vận động gửi kèm Đề án Trục cảnh quan Sông Dinh – Phan Rang, làm rõ định hướng kết nối hệ thống các trung tâm, động lực phát triển kinh tế và cơ chế phối hợp triển khai."
-    url: "https://drive.google.com/file/d/19-WuUjAuYNZpPxNBudkRXt_P-dDc2bjX/view?usp=drivesdk"
-  - title: "Đề án số 01/ĐA-BVĐ — Đề án Trục cảnh quan Sông Dinh – Phan Rang"
-    tag: "Hồ sơ Pháp lý · NĐ 30"
-    summary: "Đề án tổ chức không gian cảnh quan, văn hóa bản địa và hệ thống các cực tăng trưởng kinh tế dọc Trục Sông Dinh – Phan Rang từ Ga Tháp Chàm, Tháp Pô Klong Garai ra biển."
-    url: "https://drive.google.com/file/d/19fqeKJ2yvg3ej4gRH3BjP9P3arynxOhU/view?usp=drivesdk"
+  - tag: Hồ sơ Pháp lý · NĐ 30
+    title: >-
+      Công văn số 01/CV-BVĐ — Công văn gửi kèm Đề án Trục cảnh quan Sông Dinh –
+      Phan Rang
+    summary: >-
+      Văn bản chính thức của Ban Vận động gửi kèm Đề án Trục cảnh quan Sông Dinh
+      – Phan Rang, làm rõ định hướng kết nối hệ thống các trung tâm, động lực
+      phát triển kinh tế và cơ chế phối hợp triển khai.
+    url: https://drive.google.com/file/d/19-WuUjAuYNZpPxNBudkRXt_P-dDc2bjX/view?usp=drivesdk
+  - tag: Hồ sơ Pháp lý · NĐ 30
+    title: Đề án số 01/ĐA-BVĐ — Đề án Trục cảnh quan Sông Dinh – Phan Rang
+    summary: >-
+      Đề án tổ chức không gian cảnh quan, văn hóa bản địa và hệ thống các cực
+      tăng trưởng kinh tế dọc Trục Sông Dinh – Phan Rang từ Ga Tháp Chàm, Tháp
+      Pô Klong Garai ra biển.
+    url: https://drive.google.com/file/d/19fqeKJ2yvg3ej4gRH3BjP9P3arynxOhU/view?usp=drivesdk
 ---
-
 Khép lại chín ngày thực địa, ba trụ cột tư duy của team VNDC hiện lên rõ nét và nhất quán:
 
-Thứ nhất, về Liên hiệp HTX và bài toán trụ sở: phát triển kinh tế tập thể đã có sẵn chủ trương và hành lang cơ chế rõ ràng từ Nhà nước. Trên nền tảng đó, Liên hiệp Nam Khánh Hòa chủ động đề xuất nhận vai trò thí điểm với sự chuẩn bị bài bản về năng lực tổ chức bộ máy liên kết và điều hành các thành phần kinh tế, đồng thời kiến nghị được bố trí trụ sở công phù hợp để phục vụ công việc chung. Cách tiếp cận này giúp tổ chức không dàn trải nguồn lực vào việc mua sắm trụ sở mà dồn trọn vào tài sản hóa vùng trồng và vận hành thực chất.
+**Thứ nhất**, về Liên hiệp HTX và bài toán trụ sở: phát triển kinh tế tập thể đã có sẵn chủ trương và hành lang cơ chế rõ ràng từ Nhà nước. Trên nền tảng đó, Liên hiệp HTX Nam Khánh Hòa chủ động **đề xuất nhận vai trò thí điểm** với sự chuẩn bị bài bản về năng lực tổ chức bộ máy liên kết và điều hành các thành phần kinh tế, đồng thời **kiến nghị được bố trí trụ sở công phù hợp** để phục vụ công việc chung. Cách tiếp cận này giúp tổ chức không dàn trải nguồn lực vào việc mua sắm trụ sở mà dồn trọn vào tài sản hóa vùng trồng và vận hành thực chất.
 
-Thứ hai, phân vai rạch ròi giữa nhà đầu tư chiến lược và nhà đầu tư thông thường: Ban Vận động sử dụng nguồn lực sẵn có để tạo vết mở ra các cơ hội đầu tư sản phẩm chiến lược, trụ sở, doanh nghiệp và dự án để nhà đầu tư chiến lược nhìn thấy và đồng hành; khi đó mới đủ cơ sở hình thành các pháp nhân, dự án cụ thể để nhà đầu tư thông thường vào cuộc.
+**Thứ hai**, **phân vai rạch ròi giữa nhà đầu tư chiến lược và nhà đầu tư thông thường**: Ban Vận động sử dụng nguồn lực sẵn có để tạo vết mở ra các cơ hội đầu tư sản phẩm chiến lược, trụ sở, doanh nghiệp và dự án để nhà đầu tư chiến lược nhìn thấy và đồng hành; khi đó mới đủ cơ sở hình thành các pháp nhân, dự án cụ thể để nhà đầu tư thông thường vào cuộc.
 
-Thứ ba, cấu trúc 3+1 HTX nòng cốt và sự chuyển dịch tâm thế "Nam Khánh Hòa": trên nền tảng 3 HTX sáng lập (HTX Đồng Thuận, HTX Phước Đại, HTX Phước Vinh 59) cùng định hướng mở rộng thêm HTX thứ 4 của cộng đồng bản địa, chặng đường chín ngày đánh dấu bước chuyển trọn vẹn về tầm nhìn — rời khỏi tâm thế địa bàn cũ để bước vào không gian liên kết mới mang tên Nam Khánh Hòa với tinh thần xuyên suốt: "Một vùng đất, một hệ sinh thái và một tương lai bền vững."
+**Thứ ba**, cấu trúc 3+1 HTX nòng cốt và sự chuyển dịch tâm thế "Nam Khánh Hòa": trên nền tảng 3 HTX sáng lập (HTX Đồng Thuận, HTX Phước Đại, HTX Phước Vinh 59) cùng định hướng mở rộng thêm HTX thứ 4 của cộng đồng bản địa, chặng đường chín ngày đánh dấu bước chuyển trọn vẹn về tầm nhìn — rời khỏi tâm thế địa bàn cũ để bước vào **không gian liên kết mới mang tên Nam Khánh Hòa** với tinh thần xuyên suốt: "**Một vùng đất, một hệ sinh thái và một tương lai bền vững**."
