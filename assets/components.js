@@ -312,6 +312,60 @@
     ].filter(Boolean).join("\n");
   }
 
+  /* 6. Filterable Editorial Mosaic Wall + Isolated Lightbox (.vms-* isolated) */
+  function renderMosaic(code) {
+    var parsed = parseYamlSafe(code);
+    if (!parsed || typeof parsed !== "object") return "";
+    var title = parsed.title || "Tư liệu ảnh hành trình";
+    var previewCount = Number(parsed.preview_count || 12);
+    var groups = Array.isArray(parsed.groups) ? parsed.groups : [];
+    var items = Array.isArray(parsed.items) ? parsed.items : [];
+    if (!items.length) return "";
+
+    var counts = { all: items.length };
+    items.forEach(function (it) {
+      var g = String(it.group || "");
+      if (g) counts[g] = (counts[g] || 0) + 1;
+    });
+
+    var filterBtns = [
+      '<button type="button" class="vms-pill active" data-vms-filter="all">Tất cả <span>' + items.length + '</span></button>'
+    ].concat(groups.map(function (g) {
+      var gid = String(g.id || "");
+      var cnt = counts[gid] || 0;
+      return '<button type="button" class="vms-pill" data-vms-filter="' + escapeHtml(gid) + '">' + escapeHtml(g.label || gid) + ' <span>' + cnt + '</span></button>';
+    })).join("\n");
+
+    var tiles = items.map(function (it, idx) {
+      var src = normalizeMediaPath(it.src);
+      var grp = String(it.group || "");
+      var dt = String(it.date || "");
+      var cap = String(it.caption || "");
+      return [
+        '<button type="button" class="vms-tile" data-vms-idx="' + idx + '" data-vms-group="' + escapeHtml(grp) + '" data-vms-src="' + escapeHtml(src) + '" data-vms-date="' + escapeHtml(dt) + '" data-vms-cap="' + escapeHtml(cap) + '" aria-label="' + escapeHtml((dt ? dt + ": " : "") + cap) + '">',
+        '  <img src="' + escapeHtml(src) + '" alt="' + escapeHtml(cap || dt) + '" loading="lazy" decoding="async" />',
+        dt ? '  <span class="vms-date-tag">' + escapeHtml(dt) + '</span>' : "",
+        '</button>'
+      ].filter(Boolean).join("\n");
+    }).join("\n");
+
+    return [
+      '<div class="vms-card" data-vms-preview="' + previewCount + '">',
+      '  <div class="vms-head">',
+      '    <span class="vms-title">' + escapeHtml(title) + '</span>',
+      '    <span class="vms-count" data-vms-count>' + items.length + ' ảnh</span>',
+      '  </div>',
+      groups.length ? '  <div class="vms-filters" role="tablist" aria-label="Lọc ảnh theo chặng">' + filterBtns + '</div>' : "",
+      '  <div class="vms-grid-wrap">',
+      '    <div class="vms-grid">' + tiles + '</div>',
+      '  </div>',
+      '  <div class="vms-more-wrap" hidden>',
+      '    <button type="button" class="vms-more-btn" data-vms-toggle>Xem toàn bộ ' + items.length + ' ảnh ↓</button>',
+      '  </div>',
+      '</div>'
+    ].filter(Boolean).join("\n");
+  }
+
   /* Wire interactive behaviors after DOM injection */
   function hydrateComponents(container, openLightbox) {
     // Before / After sliders
@@ -390,6 +444,164 @@
       }
     });
 
+    // Filterable Mosaic Wall + Isolated Lightbox (.vms-*)
+    container.querySelectorAll(".vms-card").forEach(function (card) {
+      var previewLimit = Number(card.dataset.vmsPreview || 12);
+      var pills = card.querySelectorAll(".vms-pill[data-vms-filter]");
+      var tiles = Array.from(card.querySelectorAll(".vms-tile"));
+      var countEl = card.querySelector("[data-vms-count]");
+      var moreWrap = card.querySelector(".vms-more-wrap");
+      var moreBtn = card.querySelector("[data-vms-toggle]");
+      var activeFilter = "all";
+      var expanded = false;
+
+      function getMatched() {
+        return tiles.filter(function (t) {
+          return activeFilter === "all" || t.dataset.vmsGroup === activeFilter;
+        });
+      }
+
+      function applyView() {
+        var matched = getMatched();
+        var shouldClamp = (activeFilter === "all" && !expanded && matched.length > previewLimit);
+        var visibleCount = 0;
+        tiles.forEach(function (t) {
+          var isMatch = (activeFilter === "all" || t.dataset.vmsGroup === activeFilter);
+          if (!isMatch) {
+            t.classList.add("vms-hidden");
+            return;
+          }
+          visibleCount += 1;
+          if (shouldClamp && visibleCount > previewLimit) {
+            t.classList.add("vms-hidden");
+          } else {
+            t.classList.remove("vms-hidden");
+          }
+        });
+
+        if (countEl) countEl.textContent = matched.length + " ảnh";
+
+        if (moreWrap && moreBtn) {
+          if (activeFilter === "all" && matched.length > previewLimit) {
+            moreWrap.hidden = false;
+            moreBtn.textContent = expanded
+              ? "Thu gọn bớt ↑"
+              : "Xem toàn bộ " + matched.length + " ảnh ↓";
+          } else {
+            moreWrap.hidden = true;
+          }
+        }
+      }
+
+      pills.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activeFilter = btn.dataset.vmsFilter || "all";
+          pills.forEach(function (p) { p.classList.toggle("active", p === btn); });
+          applyView();
+        });
+      });
+
+      if (moreBtn) {
+        moreBtn.addEventListener("click", function () {
+          expanded = !expanded;
+          applyView();
+        });
+      }
+
+      // Isolated Lightbox for Mosaic (supports Prev/Next, Esc, Touch Swipe)
+      function openMosaicLightbox(clickedTile) {
+        var matched = getMatched();
+        var cur = matched.indexOf(clickedTile);
+        if (cur < 0) cur = 0;
+
+        var lb = document.getElementById("vms-lightbox");
+        if (!lb) {
+          lb = document.createElement("div");
+          lb.id = "vms-lightbox";
+          lb.className = "vms-lb";
+          lb.setAttribute("role", "dialog");
+          lb.setAttribute("aria-modal", "true");
+          lb.innerHTML = [
+            '<div class="vms-lb-top">',
+            '  <span class="vms-lb-counter"></span>',
+            '  <button type="button" class="vms-lb-close" aria-label="Đóng">×</button>',
+            '</div>',
+            '<div class="vms-lb-stage">',
+            '  <button type="button" class="vms-lb-nav vms-lb-prev" aria-label="Ảnh trước">‹</button>',
+            '  <img class="vms-lb-img" alt="" />',
+            '  <button type="button" class="vms-lb-nav vms-lb-next" aria-label="Ảnh sau">›</button>',
+            '</div>',
+            '<div class="vms-lb-foot">',
+            '  <span class="vms-lb-date"></span>',
+            '  <p class="vms-lb-cap"></p>',
+            '</div>'
+          ].join("");
+          document.body.appendChild(lb);
+        }
+
+        var imgEl = lb.querySelector(".vms-lb-img");
+        var counterEl = lb.querySelector(".vms-lb-counter");
+        var dateEl = lb.querySelector(".vms-lb-date");
+        var capEl = lb.querySelector(".vms-lb-cap");
+        var prevBtn = lb.querySelector(".vms-lb-prev");
+        var nextBtn = lb.querySelector(".vms-lb-next");
+        var closeBtn = lb.querySelector(".vms-lb-close");
+
+        function renderSlide() {
+          var t = matched[cur];
+          if (!t) return;
+          imgEl.src = t.dataset.vmsSrc || "";
+          imgEl.alt = t.dataset.vmsCap || "";
+          counterEl.textContent = (cur + 1) + " / " + matched.length;
+          dateEl.textContent = t.dataset.vmsDate || "";
+          dateEl.style.display = t.dataset.vmsDate ? "inline-block" : "none";
+          capEl.textContent = t.dataset.vmsCap || "";
+        }
+
+        function step(delta) {
+          if (!matched.length) return;
+          cur = (cur + delta + matched.length) % matched.length;
+          renderSlide();
+        }
+
+        function close() {
+          lb.classList.remove("open");
+          document.removeEventListener("keydown", onKey);
+        }
+
+        function onKey(e) {
+          if (e.key === "Escape") close();
+          else if (e.key === "ArrowLeft") step(-1);
+          else if (e.key === "ArrowRight") step(1);
+        }
+
+        prevBtn.onclick = function (e) { e.stopPropagation(); step(-1); };
+        nextBtn.onclick = function (e) { e.stopPropagation(); step(1); };
+        closeBtn.onclick = function (e) { e.stopPropagation(); close(); };
+        lb.onclick = function (e) { if (e.target === lb) close(); };
+
+        var touchStartX = 0;
+        lb.ontouchstart = function (e) {
+          if (e.touches && e.touches.length === 1) touchStartX = e.touches[0].clientX;
+        };
+        lb.ontouchend = function (e) {
+          if (!e.changedTouches || !e.changedTouches.length) return;
+          var dx = e.changedTouches[0].clientX - touchStartX;
+          if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1);
+        };
+
+        document.addEventListener("keydown", onKey);
+        renderSlide();
+        lb.classList.add("open");
+      }
+
+      tiles.forEach(function (t) {
+        t.addEventListener("click", function () { openMosaicLightbox(t); });
+      });
+
+      applyView();
+    });
+
     // Lightbox clicks for Gallery & Markdown figures
     container.querySelectorAll("[data-zoom-src]").forEach(function (el) {
       el.addEventListener("click", function () {
@@ -406,6 +618,7 @@
     renderTree: renderTree,
     renderKpis: renderKpis,
     renderTimeline: renderTimeline,
+    renderMosaic: renderMosaic,
     hydrateComponents: hydrateComponents,
     escapeHtml: escapeHtml
   };
