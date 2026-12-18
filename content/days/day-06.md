@@ -57,26 +57,45 @@ du_khao: >-
   khảo sát thành một bản ghi minh bạch, có thể tra cứu và kiểm chứng công khai
   ngay trong lúc công việc đang diễn ra.
 tai_lieu_chuyen_sau:
-  - title: "Công văn số 01/CV-BVĐ gửi Trung tâm Phát triển quỹ đất tỉnh Khánh Hòa"
-    tag: "Hồ sơ Pháp lý · NĐ 30"
-    summary: "Văn bản đề nghị phối hợp khảo sát, cung cấp thông tin quỹ đất công để nghiên cứu đề xuất điểm đặt trụ sở và không gian giao dịch của Liên hiệp Hợp tác xã Phát triển Kinh tế Địa phương Nam Khánh Hòa."
-    url: "https://drive.google.com/file/d/1etJNKJzz3GaIeMjLkPjbQpZouYmvpklI/view?usp=drivesdk"
-  - title: "Dự thảo Đề án thành lập Liên hiệp HTX Phát triển Kinh tế Địa phương Nam Khánh Hòa"
-    tag: "Hồ sơ Pháp lý · NĐ 30"
-    summary: "Dự thảo Đề án (02/ĐA-BVĐ) xác lập cơ sở pháp lý, mô hình tổ chức, cơ cấu thành viên sáng lập và lộ trình vận hành Liên hiệp HTX Phát triển Kinh tế Địa phương Nam Khánh Hòa."
-    url: "https://drive.google.com/file/d/1sXqF1v-oyCbn9fZcJnkThtQNSx-BEG8m/view?usp=drivesdk"
-  - title: "Đề xuất Chương trình Phát triển Kinh tế Địa phương Nam Khánh Hòa 2027–2031, định hướng 2045"
-    tag: "Hồ sơ Pháp lý · NĐ 30"
-    summary: "Đề xuất Chương trình tổng thể (03/ĐX-BVĐ) lấy du lịch bền vững làm động lực, chuỗi giá trị nông nghiệp – văn hóa – dịch vụ làm động cơ và tri thức, công nghệ, nguồn vốn làm nền tảng."
-    url: "https://drive.google.com/file/d/1wjHtIZlAVH-BEQDlLNXWLTIbBjbHLwIK/view?usp=drivesdk"
-  - title: "Phụ lục 32 Chương trình, Nhiệm vụ, Dự án trọng tâm"
-    tag: "Hồ sơ Pháp lý · NĐ 30"
-    summary: "Danh mục chi tiết 32 chương trình, nhiệm vụ và dự án ưu tiên theo từng cấu phần và lộ trình triển khai đi kèm Đề xuất Chương trình Phát triển Kinh tế Địa phương Nam Khánh Hòa."
-    url: "https://drive.google.com/file/d/1W-N6j3qosURDSEKqJFUKYE2mZ9FdzrEE/view?usp=drivesdk"
-  - title: "Nghị quyết số 01-NQ/TU (14/7/2025) của Tỉnh ủy Khánh Hòa"
-    tag: "Chính sách công"
-    summary: "Nghị quyết về tăng trưởng kinh tế hai con số giai đoạn 2025–2030, xác lập 4 trụ cột động lực tăng trưởng (Công nghiệp; Năng lượng; Du lịch – Dịch vụ; Đô thị – Xây dựng) và yêu cầu khơi thông 3 điểm nghẽn, nút thắt."
-    url: "https://skhcn.khanhhoa.gov.vn/Portals/0/NQ%2001-2025-TU.pdf"
+  - tag: Hồ sơ Pháp lý · bản thảo
+    title: Công văn số 01/CV-BVĐ gửi Trung tâm Phát triển quỹ đất tỉnh Khánh Hòa
+    summary: >-
+      Văn bản đề nghị phối hợp khảo sát, cung cấp thông tin quỹ đất công để
+      nghiên cứu đề xuất điểm đặt trụ sở và không gian giao dịch của Liên hiệp
+      Hợp tác xã Phát triển Kinh tế Địa phương Nam Khánh Hòa.
+    url: https://drive.google.com/file/d/1etJNKJzz3GaIeMjLkPjbQpZouYmvpklI/view?usp=drivesdk
+  - tag: Hồ sơ Pháp lý · bản thảo
+    title: >-
+      Dự thảo Đề án thành lập Liên hiệp HTX Phát triển Kinh tế Địa phương Nam
+      Khánh Hòa
+    summary: >-
+      Dự thảo Đề án (02/ĐA-BVĐ) xác lập cơ sở pháp lý, mô hình tổ chức, cơ cấu
+      thành viên sáng lập và lộ trình vận hành Liên hiệp HTX Phát triển Kinh tế
+      Địa phương Nam Khánh Hòa.
+    url: https://drive.google.com/file/d/1sXqF1v-oyCbn9fZcJnkThtQNSx-BEG8m/view?usp=drivesdk
+  - tag: Hồ sơ Pháp lý · bản thảo
+    title: >-
+      Đề xuất Chương trình Phát triển Kinh tế Địa phương Nam Khánh Hòa
+      2027–2031, định hướng 2045
+    summary: >-
+      Đề xuất Chương trình tổng thể (03/ĐX-BVĐ) lấy du lịch bền vững làm động
+      lực, chuỗi giá trị nông nghiệp – văn hóa – dịch vụ làm động cơ và tri
+      thức, công nghệ, nguồn vốn làm nền tảng.
+    url: https://drive.google.com/file/d/1wjHtIZlAVH-BEQDlLNXWLTIbBjbHLwIK/view?usp=drivesdk
+  - tag: Hồ sơ Pháp lý · bản thảo
+    title: Phụ lục 32 Chương trình, Nhiệm vụ, Dự án trọng tâm
+    summary: >-
+      Danh mục chi tiết 32 chương trình, nhiệm vụ và dự án ưu tiên theo từng cấu
+      phần và lộ trình triển khai đi kèm Đề xuất Chương trình Phát triển Kinh tế
+      Địa phương Nam Khánh Hòa.
+    url: https://drive.google.com/file/d/1W-N6j3qosURDSEKqJFUKYE2mZ9FdzrEE/view?usp=drivesdk
+  - tag: Chính sách công
+    title: Nghị quyết số 01-NQ/TU (14/7/2025) của Tỉnh ủy Khánh Hòa
+    summary: >-
+      Nghị quyết về tăng trưởng kinh tế hai con số giai đoạn 2025–2030, xác lập
+      4 trụ cột động lực tăng trưởng (Công nghiệp; Năng lượng; Du lịch – Dịch
+      vụ; Đô thị – Xây dựng) và yêu cầu khơi thông 3 điểm nghẽn, nút thắt.
+    url: https://skhcn.khanhhoa.gov.vn/Portals/0/NQ%2001-2025-TU.pdf
 ---
 ### Quỹ: Khớp nối còn thiếu giữa tăng trưởng hai con số và kỷ luật ngân sách
 
