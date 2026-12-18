@@ -28,6 +28,7 @@
       if (lang === "tree") return C.renderTree(rawCode);
       if (lang === "kpis") return C.renderKpis(rawCode);
       if (lang === "timeline") return C.renderTimeline(rawCode);
+      if (lang === "mosaic") return C.renderMosaic(rawCode);
       return defaultCode(code, infostring, escaped);
     };
 
