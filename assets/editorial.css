@@ -122,7 +122,12 @@ body.editorial-theme .sb-timeline-heading {
   margin-bottom: 10px !important;
 }
 
-/* Desktop Sidebar Timeline */
+/* Desktop Sidebar Timeline (matches app.js .vtl-btn / .is-active / .badge-new) */
+body.editorial-theme .desktop-timeline {
+  gap: 2px !important;
+}
+
+body.editorial-theme .vtl-btn,
 body.editorial-theme .tl-item {
   border-radius: 0 !important;
   border: none !important;
@@ -131,48 +136,65 @@ body.editorial-theme .tl-item {
   padding: 9px 10px 9px 14px !important;
   margin-bottom: 2px !important;
   box-shadow: none !important;
+  text-align: left !important;
   transition: border-color 0.2s ease, background 0.2s ease !important;
 }
 
+body.editorial-theme .vtl-btn:hover,
 body.editorial-theme .tl-item:hover {
   background: rgba(20, 20, 20, 0.03) !important;
   border-left-color: var(--ed-rule) !important;
 }
 
+body.editorial-theme .vtl-btn.is-active,
 body.editorial-theme .tl-item.active {
   background: #FFFFFF !important;
   border-left: 2px solid var(--ed-ink) !important;
   color: var(--ed-ink) !important;
 }
 
-body.editorial-theme .tl-item.active .tl-day,
-body.editorial-theme .tl-item.active .tl-title {
-  color: var(--ed-ink) !important;
+body.editorial-theme .vtl-btn.is-editing {
+  opacity: 0.62 !important;
+  border-left-style: dashed !important;
 }
 
-body.editorial-theme .tl-day {
+body.editorial-theme .vtl-top {
   font-family: var(--ed-sans) !important;
-  font-size: 0.68rem !important;
+  font-size: 0.67rem !important;
+  font-weight: 600 !important;
   letter-spacing: 0.08em !important;
   text-transform: uppercase !important;
   color: var(--ed-bronze) !important;
 }
 
-body.editorial-theme .tl-title {
+body.editorial-theme .vtl-btn.is-active .vtl-top {
+  color: var(--ed-ink) !important;
+}
+
+body.editorial-theme .vtl-label {
   font-family: var(--ed-sans) !important;
-  font-size: 0.82rem !important;
+  font-size: 0.81rem !important;
   font-weight: 500 !important;
   color: var(--ed-ink-body) !important;
 }
 
-body.editorial-theme .tl-badge,
-body.editorial-theme .mobile-tl-badge {
+body.editorial-theme .vtl-btn.is-active .vtl-label {
+  color: var(--ed-ink) !important;
+  font-weight: 600 !important;
+}
+
+body.editorial-theme .badge-new {
   border-radius: 0 !important;
   background: var(--ed-bronze) !important;
   color: #FFFFFF !important;
-  font-size: 0.58rem !important;
-  letter-spacing: 0.08em !important;
+  font-family: var(--ed-sans) !important;
+  font-size: 0.56rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.1em !important;
+  text-transform: uppercase !important;
   padding: 2px 5px !important;
+  margin-left: 6px !important;
+  vertical-align: middle !important;
 }
 
 /* ==================== MOBILE & IPAD TOP HEADER ==================== */
@@ -212,10 +234,12 @@ body.editorial-theme .info-toggle-btn {
 
 body.editorial-theme .mobile-timeline-bar {
   background: var(--ed-bg) !important;
-  padding: 0 14px !important;
+  padding: 0 16px !important;
   gap: 20px !important;
+  align-items: stretch !important;
 }
 
+body.editorial-theme .tl-pill,
 body.editorial-theme .mobile-tl-pill {
   border-radius: 0 !important;
   border: none !important;
@@ -227,15 +251,27 @@ body.editorial-theme .mobile-tl-pill {
   font-weight: 500 !important;
   letter-spacing: 0.07em !important;
   text-transform: uppercase !important;
-  padding: 12px 2px !important;
+  padding: 11px 2px 10px !important;
   box-shadow: none !important;
+  white-space: nowrap !important;
+  transition: color 0.18s ease, border-color 0.18s ease !important;
 }
 
+body.editorial-theme .tl-pill:hover {
+  color: var(--ed-ink) !important;
+}
+
+body.editorial-theme .tl-pill.is-active,
 body.editorial-theme .mobile-tl-pill.active {
   background: transparent !important;
   color: var(--ed-ink) !important;
   font-weight: 700 !important;
   border-bottom: 2px solid var(--ed-ink) !important;
+}
+
+body.editorial-theme .tl-pill.is-editing {
+  color: var(--ed-ink-faint) !important;
+  border-bottom: 1px dashed var(--ed-rule) !important;
 }
 
 /* ==================== MAIN READING COLUMN ==================== */
@@ -333,15 +369,6 @@ body.editorial-theme .ed-hero-cap {
   gap: 4px;
   padding: 12px 0 14px 0;
   border-bottom: 1px solid var(--ed-rule);
-}
-
-body.editorial-theme .ed-hero-tag {
-  font-family: var(--ed-sans);
-  font-size: 0.64rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--ed-bronze);
 }
 
 body.editorial-theme .ed-hero-text {
@@ -1306,3 +1333,47 @@ body.editorial-theme .doc-cta {
   }
 }
 
+/* ==================== v4 PERFORMANCE & IMAGE LOADING POLISH ==================== */
+@keyframes edShimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+body.editorial-theme .ed-hero-frame {
+  position: relative !important;
+  aspect-ratio: 16 / 10 !important;
+  background: linear-gradient(90deg, #F3F1EC 25%, #EAE6DE 50%, #F3F1EC 75%) !important;
+  background-size: 200% 100% !important;
+  animation: edShimmer 1.4s ease-in-out infinite !important;
+}
+
+body.editorial-theme .ed-hero-frame.is-loaded {
+  animation: none !important;
+  background: #F4F3F0 !important;
+}
+
+body.editorial-theme .ed-hero-frame img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  opacity: 0 !important;
+  transition: opacity 0.28s ease-out, transform 0.6s ease !important;
+}
+
+body.editorial-theme .ed-hero-frame.is-loaded img {
+  opacity: 1 !important;
+}
+
+/* Smooth placeholder background on lazy body/gallery/mosaic images */
+body.editorial-theme .md-figure img,
+body.editorial-theme .gallery-card img,
+body.editorial-theme .vms-tile img {
+  background-color: #F2F0EB !important;
+}
+
+/* Defer offscreen rendering cost for heavy galleries & bottom sections */
+body.editorial-theme .vms-grid-wrap,
+body.editorial-theme .sec-tai-lieu {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 420px;
+}
