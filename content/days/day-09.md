@@ -17,9 +17,9 @@ sapo: >-
   vẹn 10 mốc pháp lý từ tháng 3 đến tháng 12, đồng thời mở ra Đề án Trục cảnh
   quan Sông Dinh – Phan Rang với một tâm thế mới: Nam Khánh Hòa — một vùng đất,
   một hệ sinh thái và một tương lai bền vững.
-du_khao: >
-  ### Công văn hỏa tốc trước mốc 20/12 & Đường dẫn pháp lý – quản trị tới dòng
-  vốn
+du_khao: >-
+  ### Công văn hỏa tốc trước mốc 20/12 &amp; Đường dẫn pháp lý – quản trị tới
+  dòng vốn
 
 
   Ngày 17/12/2026 mở đầu bằng nhịp chạy đua trước hạn chót 20/12 — thời điểm các
@@ -32,7 +32,7 @@ du_khao: >
 
 
   Song song với đường công văn, một đầu việc thầm lặng nhưng có ý nghĩa mở đường
-  trong ngày là chuẩn hóa bộ "Hồ sơ gốc" của HTX Đồng Thuận (đăng ký lần đầu
+  trong ngày là **chuẩn hóa bộ "Hồ sơ gốc"** của HTX Đồng Thuận (đăng ký lần đầu
   06/03/2020, thay đổi lần 1 năm 2021 và lần 3 năm 2026). Nhiều hợp tác xã có
   đất, có cây, có người làm thật nhưng mãi khó chạm tới dòng vốn lớn chỉ vì mọi
   giá trị còn nằm rải rác trên từng tập giấy rời. Để gỡ nút thắt ấy, đoàn sắp
@@ -43,20 +43,21 @@ du_khao: >
   hành song song giữa bản cứng (lưu dự phòng 3 bản dấu đỏ), bản mềm và sao lưu
   kép, tách bạch rạch ròi giữa từng HTX thành viên với Liên hiệp HTX. Nhìn từ
   góc độ của ngân hàng và tổ chức tài chính, đây không phải là chuyện giấy tờ
-  hành chính khô khan, mà chính là dựng lên một "đường dẫn tài chính" minh bạch
-  — nơi pháp lý sạch và quản trị rõ ràng gặp gỡ tài sản thật ngoài vùng trồng,
-  giúp hợp tác xã đủ tự tin bước vào bàn thẩm định giá và mở khóa dòng vốn dài
-  hạn cho chính cộng đồng mình.
+  hành chính khô khan, mà chính là **dựng lên một "đường dẫn tài chính" minh
+  bạch — nơi pháp lý sạch và quản trị rõ ràng gặp gỡ tài sản thật ngoài vùng
+  trồng, giúp hợp tác xã đủ tự tin bước vào bàn thẩm định giá và mở khóa dòng
+  vốn dài hạn cho chính cộng đồng mình.**
 
 
   ### 10 mốc hành trình pháp lý – thực địa (30/3 – 18/12/2026)
 
 
-  Không đi tắt hay dựng hồ sơ trên giấy trước khi chạm đất, toàn bộ hành trình
-  gần chín tháng được xây từng bước theo một luồng chặt chẽ: bắt đầu từ chủ
+  Không đi tắt hay dựng hồ sơ trên giấy trước khi chạm đất, toàn bộ **hành trình
+  gần chín tháng** được xây từng bước theo một luồng chặt chẽ: bắt đầu từ chủ
   trương và nghị quyết nội bộ, đi thực địa kiểm chứng cùng chính quyền cơ sở rồi
-  mới hội tụ thành Liên hiệp HTX và hệ thống báo cáo, đề án trình tỉnh — để mỗi
-  văn bản gửi đi đều đứng trên nền chứng cứ thật và sự đồng thuận từ dưới lên.
+  mới hội tụ thành Liên hiệp HTX và hệ thống báo cáo, đề án trình tỉnh — để
+  **mỗi văn bản gửi đi đều đứng trên nền chứng cứ thật và sự đồng thuận** từ
+  dưới lên.
 
 
   1. 30–31/3/2026: **Hội nghị Liên minh HTX Nam Khánh Hòa**.
@@ -107,12 +108,12 @@ du_khao: >
   này.
 
 
-  Từ mạch cảm hứng và chiều sâu tham mưu ấy, Đề án Trục cảnh quan Sông Dinh –
-  Phan Rang dần định hình như một dải nối liền ký ức với tương lai: bắt đầu từ
+  Từ mạch cảm hứng và chiều sâu tham mưu ấy, **Đề án Trục cảnh quan Sông Dinh –
+  Phan Rang** dần định hình như một dải nối liền ký ức với tương lai: bắt đầu từ
   Ga Tháp Chàm và Tháp Pô Klong Garai, xuôi theo con nước Sông Dinh rồi mở thẳng
   ra biển lớn. Trong không gian ấy, Phan Rang không chỉ là điểm đi qua mà bước
-  vào đúng vị thế thủ phủ kết nối của toàn vùng — nơi tụ hội thông tin, dữ liệu,
-  lưu trú và các dòng xúc tiến đầu tư, du lịch.
+  vào đúng vị thế **thủ phủ kết nối của toàn vùng** — nơi tụ hội thông tin, dữ
+  liệu, lưu trú và các dòng xúc tiến đầu tư, du lịch.
 
 
   ### Nhịp làm việc tới sát giờ bay về Hà Nội
