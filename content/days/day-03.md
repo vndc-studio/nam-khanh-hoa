@@ -12,8 +12,7 @@ sapo: >-
   và ngày thứ hai nối mạch hệ sinh thái kinh tế trên trang giấy, thì ngày thứ ba
   (11/12/2026) là lúc cả đoàn mang toàn bộ câu hỏi ra đối diện trực tiếp với mặt
   đất — để dáng hình của một "A Little Ninh Thuận" dần hiện lên rõ nét.
-du_khao: >
-
+du_khao: >-
 
   ### Ký ức Nha Hố và lớp trầm tích tri thức bản địa
 
@@ -65,8 +64,7 @@ du_khao: >
 
   layout: swipe
 
-  title: "Cụm ảnh 2 · Nha Hố, tư liệu lịch sử lò đường / Ông Che & Hệ tài nguyên
-  Oxfam (12 ảnh)"
+  title: "Cụm ảnh 2 · Cụm ảnh tư liệu sưu tầm (12 ảnh)"
 
   items:
     - src: "media/days/day-03/03-vien-bong-nha-ho.webp"
