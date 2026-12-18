@@ -241,14 +241,14 @@ du_khao: >-
       caption: "Phác thảo mới nhất của team VNDC nối vùng nguyên liệu 50.000 ha, cụm cảng Cà Ná và đầu ra thành phẩm tinh thành một trục liên hoàn."
   ```
 tai_lieu_chuyen_sau:
-  - tag: Báo cáo Tham mưu · bản thảo
+  - tag: Hồ sơ Pháp lý · bản thảo
     title: Báo cáo Tham mưu số 01/BC-BVĐ (ngày 18/12/2026)
     summary: >-
       Định hướng tổ chức và phát triển kinh tế khu vực Nam Khánh Hòa, lấy Phan
       Rang – Tháp Chàm làm trung tâm, kết nối các không gian kinh tế thuộc địa
       bàn Ninh Thuận trước đây (giai đoạn 2027–2030, định hướng đến năm 2045).
     url: https://drive.google.com/file/d/17m6ykx38ckPAxYu5nkOnyWs-fNha6MJ7/view?usp=drivesdk
-  - tag: Báo cáo Đề xuất Đề án · bản thảo
+  - tag: Hồ sơ Pháp lý · bản thảo
     title: Báo cáo Đề xuất số 02/BC-BVĐ (ngày 18/12/2026)
     summary: >-
       Đề xuất Đề án phát triển kinh tế khu vực Nam Khánh Hòa gắn với lộ trình
