@@ -9,54 +9,36 @@
 
   /* 1. Curated Full-Width Hero Editorial Photograph per Day */
   var DAY_HERO_MAP = {
-    "00": {
-      src: "./media/days/day-03/00-panorama-song-cai.webp",
-      kicker: "ẢNH BÌA · TỔNG QUAN HÀNH TRÌNH",
-      caption: "Toàn cảnh không gian Sông Dinh – Nam Khánh Hòa, nơi định hình cấu trúc hành trình thực địa và thiết kế hệ thống của đội ngũ VNDC."
-    },
     "01": {
       src: "./media/days/day-01/02-thiet-ke-kts-nguyen-quy-thien.webp",
-      kicker: "ẢNH ĐẠI DIỆN · NGÀY 01",
       caption: "Không gian điểm đến ven sông trong ngày khởi hành đầu tiên, đặt nền móng cho chuỗi khảo sát thực địa Nam Khánh Hòa."
     },
     "02": {
-      src: "./media/days/day-02/01-ban-ve-tay-chien-luoc-10-12-2026.webp",
-      kicker: "ẢNH ĐẠI DIỆN · NGÀY 02",
-      caption: "Bản phác thảo tay cấu trúc chiến lược và kiến trúc hồ sơ Nam Khánh Hòa được xác lập trong ngày làm việc thứ hai."
+      src: "./media/days/day-07/day07-tranh-vuon-dieu-van-tam.webp",
+      caption: "Không gian vườn điều Nam Khánh Hòa — hình ảnh khởi nguồn cho tư duy tổ chức lại chuỗi giá trị nông sản bản địa."
     },
     "03": {
       src: "./media/days/day-03/00-panorama-song-cai.webp",
-      kicker: "ẢNH ĐẠI DIỆN · NGÀY 03",
       caption: "Toàn cảnh dải cảnh quan Sông Dinh nhìn từ trên cao, kết nối trục không gian từ vùng đệm rừng đến dải ven biển."
     },
     "04": {
       src: "./media/days/day-04/20261212_flycam-con-cuoi_hien-trang.webp",
-      kicker: "ẢNH ĐẠI DIỆN · NGÀY 04",
       caption: "Góc nhìn flycam hiện trạng khu vực khảo sát thực địa trong ngày làm việc thứ tư."
     },
     "05": {
       src: "./media/days/day-05/20261213_155455.webp",
-      kicker: "ẢNH ĐẠI DIỆN · NGÀY 05",
       caption: "Khung cảnh thực địa ghi nhận trong chặng khảo sát ngày thứ năm, bổ sung dữ liệu trực quan cho hồ sơ địa phương."
     },
-    "06": {
-      src: "./media/days/day-06/day06-khanh-hoa-skyline.webp",
-      kicker: "ẢNH ĐẠI DIỆN · NGÀY 06",
-      caption: "Toàn cảnh đô thị Khánh Hòa trong ngày hoàn thiện trọn bộ hồ sơ pháp lý và khung chương trình phát triển kinh tế địa phương."
-    },
     "07": {
-      src: "./media/days/day-07/day07-ky-ket-can-canh-to-trinh.webp",
-      kicker: "ẢNH ĐẠI DIỆN · NGÀY 07",
-      caption: "Cận cảnh thời khắc ký kết tờ trình và bàn giao hồ sơ làm việc chính thức cùng đại diện các hợp tác xã sáng lập."
+      src: "./media/days/day-07/day07-ky-ket-dem-htx-thu-3.webp",
+      caption: "Khoảnh khắc hoàn thiện dấu đỏ thứ ba trong chiều tối ngày 15/12, khép lại bộ hồ sơ sáng lập ba hợp tác xã nòng cốt."
     },
     "08": {
       src: "./media/days/day-08/day08-01-cung-duong-ven-bien-ca-na.webp",
-      kicker: "ẢNH ĐẠI DIỆN · NGÀY 08",
       caption: "Cung đường ven biển Cà Ná mở ra trục khảo sát phía Nam, kết nối cảnh quan biển – muối – làng nghề."
     },
     "09": {
       src: "./media/days/day-09/hanh-trinh/ht-06-flycam-canh-dong-lua-chan-nui-tan-giang.webp",
-      kicker: "ẢNH ĐẠI DIỆN · NGÀY 09",
       caption: "Cánh đồng lúa dưới chân núi khu vực Tân Giang nhìn từ trên cao, khép lại chuỗi điền dã dài hơi từ tháng 4 đến tháng 12."
     }
   };
@@ -134,7 +116,7 @@
 
   /* 3. Determine Active Day Number (00–10) */
   function detectDayNumber() {
-    var activeBtn = document.querySelector(".tl-item.active[data-day], .mobile-tl-pill.active[data-day]");
+    var activeBtn = document.querySelector(".is-active[data-day], .tl-item.active[data-day], .mobile-tl-pill.active[data-day]");
     if (activeBtn && activeBtn.getAttribute("data-day")) {
       return activeBtn.getAttribute("data-day").padStart(2, "0");
     }
@@ -192,7 +174,6 @@
       '  <img src="' + cfg.src + '" alt="' + cfg.caption.replace(/"/g, "&quot;") + '" loading="eager" decoding="async" />',
       '</div>',
       '<figcaption class="ed-hero-cap">',
-      '  <span class="ed-hero-tag">' + cfg.kicker + '</span>',
       '  <span class="ed-hero-text">' + cfg.caption + '</span>',
       '</figcaption>'
     ].join("\n");
@@ -224,9 +205,30 @@
   /* 7. Observe Day Switches & Content Updates */
   function initEditorialObserver() {
     var scheduled = false;
+    function dedupBodyHeroImage() {
+      var prev = document.querySelectorAll(".ed-dedup-hidden");
+      for (var p = 0; p < prev.length; p++) prev[p].classList.remove("ed-dedup-hidden");
+      var hero = document.getElementById("ed-hero-figure");
+      if (!hero) return;
+      var heroImg = hero.querySelector("img");
+      if (!heroImg) return;
+      var heroFile = (heroImg.getAttribute("src") || "").split("/").pop().split("?")[0].toLowerCase();
+      if (!heroFile) return;
+      var figs = document.querySelectorAll("#body-du-khao figure.md-figure, #body-goc-nhin figure.md-figure, #body-du-khao figure.gallery-card, #body-goc-nhin figure.gallery-card, #body-du-khao figure.gallery-swipe-item, #body-goc-nhin figure.gallery-swipe-item");
+      for (var i = 0; i < figs.length; i++) {
+        var img = figs[i].querySelector("img");
+        if (!img) continue;
+        var f = (img.getAttribute("src") || "").split("/").pop().split("?")[0].toLowerCase();
+        if (f && f === heroFile) {
+          figs[i].classList.add("ed-dedup-hidden");
+        }
+      }
+    }
+
     function runAll() {
       scheduled = false;
       syncHeroPhoto();
+      dedupBodyHeroImage();
       upgradeDocCtas();
     }
     function schedule() {
