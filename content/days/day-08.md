@@ -1,7 +1,7 @@
 ---
 day_number: "08"
 date: 2026-12-16
-status: draft
+status: published
 is_latest: true
 kicker: >-
   NGÀY 08 · THỰC ĐỊA CÀ NÁ – SÔNG DINH, ĐÊM TRÒ CHUYỆN CÙNG ANH CƯỜI & TRỤC GIÁ
