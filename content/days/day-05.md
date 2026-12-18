@@ -30,12 +30,12 @@ du_khao: >-
 
 
   Đứng trước cụm tháp gạch đỏ sẫm màu thời gian, câu chuyện về vùng đất
-  **Panduranga** hiện ra rõ nét qua **trí tuệ tìm và dẫn nguồn nước thuận theo
-  địa hình** của người xưa. Vua **Po Klong Garai** được người dân vùng này nhớ
-  đến như vị thần thủy lợi, gắn liền với **đập Nha Trinh** và hệ thống kênh
-  mương cổ dẫn nước từ thượng nguồn về tưới cho cánh đồng Phan Rang và vùng Bàu
-  Trúc. Chính nguồn nước và tri thức nông nghiệp đó đã nối người **Chăm** vùng
-  đồng bằng với người **Raglai** trên dải rừng núi phía tây suốt nhiều thế hệ.
+  **Panduranga** hiện ra rõ nét qua **trí tuệ nương thủy** của người xưa. Vua
+  **Po Klong Garai** được người dân vùng này nhớ đến như vị thần thủy lợi, gắn
+  liền với **đập Nha Trinh** và hệ thống kênh mương cổ dẫn nước từ thượng nguồn
+  về tưới cho cánh đồng Phan Rang và vùng Bàu Trúc. Chính nguồn nước và tri thức
+  nông nghiệp đó đã nối người **Chăm** vùng đồng bằng với người **Raglai** trên
+  dải rừng núi phía tây suốt nhiều thế hệ.
 
 
   ### Cảm hứng từ đống đất đỏ pha cát mịn, dầu điều và gạch Chăm
