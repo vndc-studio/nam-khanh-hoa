@@ -3,32 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nhật ký hành trình — VNDC × Nam Khánh Hòa (Bản duyệt Tạp chí)</title>
+  <title>Nhật ký hành trình — VNDC × Nam Khánh Hòa (Bản duyệt Tạp chí v2)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
   <link rel="preload" as="fetch" href="./content/site.json" crossorigin />
   <link rel="preload" as="fetch" href="./content/days/manifest.json" crossorigin />
   <link rel="stylesheet" href="./assets/app.css?v=36" />
-  <link rel="stylesheet" href="./assets/editorial.css?v=1" />
+  <link rel="stylesheet" href="./assets/editorial.css?v=2" />
 </head>
-<body class="theme-editorial">
+<body class="editorial-theme">
 
-  <!-- Thanh nhận diện bản duyệt (tự ẩn khi in, có nút quay lại bản chính) -->
-  <div class="ed-preview-ribbon" id="edPreviewRibbon">
-    <span>Bản duyệt giao diện <strong>Tạp chí Tối giản</strong> · Dùng chung 100% dữ liệu thật</span>
-    <div class="ed-preview-actions">
-      <a href="./index.html">Xem bản cũ</a>
-      <button type="button" onclick="document.getElementById('edPreviewRibbon').remove()" aria-label="Ẩn thanh xem trước">×</button>
-    </div>
-  </div>
-
-  <!-- Mobile & iPad Portrait Slim Header + Underline Day Bar (< 1024px) -->
+  <!-- Mobile & iPad Portrait Slim Header + Single-Line Horizontal Timeline (< 1024px) -->
   <header class="mobile-header">
     <div class="mobile-slim-bar">
       <div class="mobile-brand-wrap">
         <span class="brand-dot" aria-hidden="true"></span>
-        <div class="mobile-brand-title" id="mobile-brand-title">NAM KHÁNH HÒA</div>
+        <div class="mobile-brand-title" id="mobile-brand-title">Nhật ký hành trình</div>
       </div>
       <button type="button" class="info-toggle-btn" id="infoToggleBtn" aria-expanded="false" aria-controls="mobileInfoDrawer">
         <span>Thông tin</span>
@@ -46,7 +37,7 @@
     <nav class="mobile-timeline-bar" id="mobile-timeline" role="tablist" aria-label="Timeline các ngày công tác"></nav>
   </header>
 
-  <!-- Desktop 2-Column Editorial Shell (>= 1024px) -->
+  <!-- Desktop 2-Column Responsive App Shell (>= 1024px: Sticky Left Sidebar + Reading Column) -->
   <div class="app-shell">
     <aside class="desktop-sidebar" aria-label="Thông tin dự án và Timeline các ngày">
       <div class="sb-brand-row">
@@ -73,7 +64,7 @@
           <p class="day-editorial-sapo" id="day-sapo"></p>
         </header>
 
-        <!-- Minimal Underline Jump Bar -->
+        <!-- 3-Pill Sticky Jump Bar (auto-hides pills for empty sections) -->
         <nav class="jump-bar" id="jump-bar" aria-label="Điều hướng nhanh 3 phần trong ngày">
           <a href="#sec-du-khao" class="jump-pill" data-jump-sec="sec-du-khao">01 · Du khảo</a>
           <a href="#sec-goc-nhin" class="jump-pill" data-jump-sec="sec-goc-nhin">02 · Góc nhìn</a>
@@ -125,6 +116,7 @@
   <script src="./assets/vendor/js-yaml.min.js" defer></script>
   <script src="./assets/vendor/marked.min.js" defer></script>
   <script src="./assets/components.js" defer></script>
+  <script src="./assets/editorial.js?v=2" defer></script>
   <script src="./assets/app.js" defer></script>
 </body>
 </html>
