@@ -60,35 +60,35 @@ du_khao: >-
   dưới lên.
 
 
-  1. 30–31/3/2026: **Hội nghị Liên minh HTX Nam Khánh Hòa**.
+  ```timeline
 
-  2. 11/4/2026: HTX Đồng Thuận ban hành **Nghị quyết 01** về việc tiếp thu ý
-  kiến Lãnh đạo tỉnh và triển khai liên kết các HTX, thúc đẩy du lịch dựa trên
-  nền tảng văn hóa bản địa.
+  title: "Lộ trình 9 tháng · 30/3 – 18/12/2026"
 
-  3. 12/4/2026: HTX Đồng Thuận ra **Quyết định tổ chức đoàn chuyên gia điền dã,
-  khảo sát**.
+  badge: "10 mốc"
 
-  4. 13–14/4/2026: HTX Đồng Thuận gửi **văn bản tới các xã** đề nghị phối hợp,
-  hỗ trợ đoàn chuyên gia điền dã.
-
-  5. 17–24/4/2026: **Đợt điền dã, khảo sát thực địa** của đoàn chuyên gia dưới
-  sự bảo trợ của HTX Đồng Thuận.
-
-  6. 26/4/2026: Trình bày **Báo cáo Điền dã** tại Nhà tưởng niệm Liệt sĩ.
-
-  7. 02–03/6/2026: Trình bày phương án cùng **Xã Phước Hà và Ban Quản lý Rừng
-  Phòng hộ Tân Giang – Thuận Nam**.
-
-  8. 01/12/2026: HTX Đồng Thuận ban hành **Nghị quyết 02 về việc thành lập Ban
-  Vận động** thành lập Liên hiệp HTX.
-
-  9. 15/12/2026: Ban Vận động Liên hiệp HTX gửi **Tờ trình Lãnh đạo tỉnh** về
-  việc thành lập Liên hiệp và hỗ trợ trụ sở phù hợp.
-
-  10. 18/12/2026: Hoàn thiện **Báo cáo Tham mưu (01/BC-BVĐ) và Báo cáo Đề xuất
-  Đề án (02/BC-BVĐ)** — nối tiếp trực tiếp bằng **Công văn gửi kèm Đề án
-  (01/CV-BVĐ) và Đề án Trục cảnh quan Sông Dinh – Phan Rang (01/ĐA-BVĐ)**.
+  items:
+    - date: "30–31/3/2026"
+      text: "**Hội nghị Liên minh HTX Nam Khánh Hòa**."
+    - date: "11/4/2026"
+      text: "HTX Đồng Thuận ban hành **Nghị quyết 01** về việc tiếp thu ý kiến Lãnh đạo tỉnh và triển khai liên kết các HTX, thúc đẩy du lịch dựa trên nền tảng văn hóa bản địa."
+    - date: "12/4/2026"
+      text: "HTX Đồng Thuận ra **Quyết định tổ chức đoàn chuyên gia điền dã, khảo sát**."
+    - date: "13–14/4/2026"
+      text: "HTX Đồng Thuận gửi **văn bản tới các xã** đề nghị phối hợp, hỗ trợ đoàn chuyên gia điền dã."
+    - date: "17–24/4/2026"
+      text: "**Đợt điền dã, khảo sát thực địa** của đoàn chuyên gia dưới sự bảo trợ của HTX Đồng Thuận."
+    - date: "26/4/2026"
+      text: "Trình bày **Báo cáo Điền dã** tại Nhà tưởng niệm Liệt sĩ."
+    - date: "02–03/6/2026"
+      text: "Trình bày phương án cùng **Xã Phước Hà và Ban Quản lý Rừng Phòng hộ Tân Giang – Thuận Nam**."
+    - date: "01/12/2026"
+      text: "HTX Đồng Thuận ban hành **Nghị quyết 02 về việc thành lập Ban Vận động** thành lập Liên hiệp HTX."
+    - date: "15/12/2026"
+      text: "Ban Vận động Liên hiệp HTX gửi **Tờ trình Lãnh đạo tỉnh** về việc thành lập Liên hiệp và hỗ trợ trụ sở phù hợp."
+    - date: "18/12/2026"
+      highlight: true
+      text: "Hoàn thiện **Báo cáo Tham mưu (01/BC-BVĐ) và Báo cáo Đề xuất Đề án (02/BC-BVĐ)** — nối tiếp trực tiếp bằng **Công văn gửi kèm Đề án (01/CV-BVĐ) và Đề án Trục cảnh quan Sông Dinh – Phan Rang (01/ĐA-BVĐ)**."
+  ```
 
 
   ### Chiều sâu tri thức dọc Sông Dinh: Từ "Little Ninh Thuận" đến Đề án Trục
