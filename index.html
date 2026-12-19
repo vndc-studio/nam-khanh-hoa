@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="color-scheme" content="light only" />
-  <meta name="supported-color-schemes" content="light" />
-  <meta name="theme-color" content="#FFFFFF" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="supported-color-schemes" content="light dark" />
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)" />
   <title>Nhật ký hành trình — VNDC × Nam Khánh Hòa</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,7 +15,7 @@
   <link rel="preload" as="fetch" href="./content/site.json" crossorigin />
   <link rel="preload" as="fetch" href="./content/days/manifest.json" crossorigin />
   <link rel="stylesheet" href="./assets/app.css?v=36" />
-  <link rel="stylesheet" href="./assets/editorial.css?v=5" />
+  <link rel="stylesheet" href="./assets/editorial.css?v=6" />
 </head>
 <body class="editorial-theme">
 
