@@ -313,7 +313,7 @@
       });
     }
 
-    var hero = HERO_BY_DAY[dayNum];
+    var hero = DAY_HERO_MAP[dayNum];
     if (hero && hero.src && hero.src.indexOf("day-09/hanh-trinh/") === -1 && hero.src.indexOf("day-" + dayNum + "/") !== -1) {
       add(hero.src, hero.caption || "");
     }
@@ -377,7 +377,7 @@
   }
 
   function enhanceDay09MasterGallery() {
-    if (getActiveDayNumber() !== "09") return;
+    if (detectDayNumber() !== "09") return;
     var card = document.querySelector("#day-article .vms-card");
     if (!card || card.dataset.vmsMaster === "1" || card.dataset.vmsMaster === "loading") return;
     card.dataset.vmsMaster = "loading";
