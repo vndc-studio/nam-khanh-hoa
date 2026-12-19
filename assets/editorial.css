@@ -1377,3 +1377,32 @@ body.editorial-theme .sec-tai-lieu {
   content-visibility: auto;
   contain-intrinsic-size: 1px 420px;
 }
+
+/* ==================== v5 MOBILE DARK-MODE LOCK & ACTIVE TAB FIX ==================== */
+:root, html, body.editorial-theme { color-scheme: light only !important; background-color: #FFFFFF !important; }
+body.editorial-theme .mobile-header,
+body.editorial-theme .mobile-slim-bar,
+body.editorial-theme .mobile-info-drawer,
+body.editorial-theme .mobile-timeline-bar,
+body.editorial-theme .main-reading,
+body.editorial-theme .day-editorial-intro { background: #FFFFFF !important; background-color: #FFFFFF !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+body.editorial-theme .mobile-brand-title,
+body.editorial-theme .day-editorial-title { color: #141414 !important; }
+body.editorial-theme .day-editorial-sapo { color: #4A4A4A !important; }
+body.editorial-theme .info-toggle-btn { background: #FFFFFF !important; color: #141414 !important; border-color: #D8D3CA !important; }
+body.editorial-theme .tl-pill.active,
+body.editorial-theme .tl-pill[aria-selected="true"] { background: transparent !important; color: #141414 !important; font-weight: 700 !important; border-bottom: 2px solid #141414 !important; }
+body.editorial-theme .vtl-btn.active,
+body.editorial-theme .vtl-btn[aria-selected="true"] { background: #FFFFFF !important; border-left: 2px solid #141414 !important; color: #141414 !important; }
+body.editorial-theme .vtl-btn.active .vtl-top,
+body.editorial-theme .vtl-btn[aria-selected="true"] .vtl-top,
+body.editorial-theme .vtl-btn.active .vtl-label,
+body.editorial-theme .vtl-btn[aria-selected="true"] .vtl-label { color: #141414 !important; font-weight: 600 !important; }
+@media (max-width: 540px) {
+  body.editorial-theme .mobile-slim-bar { padding: 10px 14px !important; gap: 8px !important; }
+  body.editorial-theme .mobile-brand-wrap { gap: 7px !important; }
+  body.editorial-theme .mobile-brand-title { font-size: 0.98rem !important; letter-spacing: 0.03em !important; }
+  body.editorial-theme .info-toggle-btn { padding: 5px 10px !important; font-size: 0.62rem !important; letter-spacing: 0.08em !important; }
+  body.editorial-theme .mobile-timeline-bar { padding: 0 14px !important; gap: 16px !important; }
+  body.editorial-theme .day-editorial-title { font-size: 1.85rem !important; line-height: 1.18 !important; }
+}
