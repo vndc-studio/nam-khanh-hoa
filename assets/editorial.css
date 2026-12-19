@@ -1451,9 +1451,13 @@ body.editorial-theme .vtl-btn[aria-selected="true"] .vtl-label {
     border-color: var(--ed-rule) !important;
   }
   body.editorial-theme .tree-search::placeholder { color: var(--ed-ink-faint) !important; }
-  body.editorial-theme .preset-btn.active {
-    background: var(--ed-ink) !important;
-    color: #141414 !important;
+  body.editorial-theme .preset-btn.active,
+  body.editorial-theme .tree-btn:hover,
+  body.editorial-theme .vms-more-btn:hover,
+  body.editorial-theme .doc-card:hover .doc-cta {
+    background: #8E6E43 !important;
+    border-color: #C9A675 !important;
+    color: #FFFFFF !important;
   }
   body.editorial-theme .ed-hero-frame {
     background: linear-gradient(90deg, #1E1E1E 25%, #2A2A2A 50%, #1E1E1E 75%) !important;
