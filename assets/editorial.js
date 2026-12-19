@@ -36,12 +36,12 @@
       caption: "Khoảnh khắc hoàn thiện dấu đỏ thứ ba trong chiều tối ngày 15/12, khép lại bộ hồ sơ sáng lập ba hợp tác xã nòng cốt."
     },
     "08": {
-      src: "./media/days/day-08/day08-01-cung-duong-ven-bien-ca-na.webp",
-      caption: "Cung đường ven biển Cà Ná mở ra trục khảo sát phía Nam, kết nối cảnh quan biển – muối – làng nghề."
+      src: "./media/days/day-08/day08-20-rac-thai-ke-bien.webp",
+      caption: "Hiện trạng rác thải và ngư cụ dọc bờ kè ven biển ghi nhận trực tiếp trong ngày khảo sát thứ tám — câu hỏi thực địa về bảo tồn không gian biển."
     },
     "09": {
-      src: "./media/days/day-09/hanh-trinh/ht-06-flycam-canh-dong-lua-chan-nui-tan-giang.webp",
-      caption: "Cánh đồng lúa dưới chân núi khu vực Tân Giang nhìn từ trên cao, khép lại chuỗi điền dã dài hơi từ tháng 4 đến tháng 12."
+      src: "./media/days/day-09/hanh-trinh/ht-09-flycam-ban-dao-giua-long-ho-tan-giang.webp",
+      caption: "Toàn cảnh hồ Tân Giang xanh biếc ôm lấy dải bán đảo và dãy núi phía sau nhìn từ trên cao trong chuỗi hành trình điền dã."
     }
   };
 
