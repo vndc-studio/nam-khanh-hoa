@@ -15,7 +15,7 @@
   <link rel="preload" as="fetch" href="./content/site.json" crossorigin />
   <link rel="preload" as="fetch" href="./content/days/manifest.json" crossorigin />
   <link rel="stylesheet" href="./assets/app.css?v=36" />
-  <link rel="stylesheet" href="./assets/editorial.css?v=10" />
+  <link rel="stylesheet" href="./assets/editorial.css?v=11" />
 </head>
 <body class="editorial-theme">
 
@@ -26,9 +26,14 @@
         <span class="brand-dot" aria-hidden="true"></span>
         <div class="mobile-brand-title" id="mobile-brand-title">Nhật ký hành trình</div>
       </div>
-      <button type="button" class="info-toggle-btn" id="infoToggleBtn" aria-expanded="false" aria-controls="mobileInfoDrawer">
-        <span>Thông tin</span>
-      </button>
+      <div class="mobile-actions">
+        <button type="button" class="photo-hub-btn" id="mobilePhotoHubBtn" aria-haspopup="dialog">
+          <span>Kho ảnh</span>
+        </button>
+        <button type="button" class="info-toggle-btn" id="infoToggleBtn" aria-expanded="false" aria-controls="mobileInfoDrawer">
+          <span>Thông tin</span>
+        </button>
+      </div>
     </div>
 
     <div class="mobile-info-drawer" id="mobileInfoDrawer">
@@ -53,6 +58,11 @@
       <div class="sb-org" id="sb-org"></div>
       <p class="sb-desc" id="sb-desc"></p>
       <div class="sb-meta" id="sb-meta"></div>
+
+      <button type="button" class="sb-photo-hub-btn" id="desktopPhotoHubBtn" aria-haspopup="dialog">
+        <span>Kho ảnh thực địa</span>
+        <span class="sb-photo-hub-arrow" aria-hidden="true">→</span>
+      </button>
 
       <div class="sb-timeline-heading">Lộ trình theo ngày</div>
       <nav class="desktop-timeline" id="desktop-timeline" role="tablist" aria-label="Timeline các ngày công tác"></nav>
@@ -122,7 +132,7 @@
   <script src="./assets/vendor/js-yaml.min.js" defer></script>
   <script src="./assets/vendor/marked.min.js" defer></script>
   <script src="./assets/components.js" defer></script>
-  <script src="./assets/editorial.js?v=8" defer></script>
+  <script src="./assets/editorial.js?v=9" defer></script>
   <script src="./assets/app.js" defer></script>
 </body>
 </html>

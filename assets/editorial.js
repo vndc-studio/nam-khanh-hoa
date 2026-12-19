@@ -283,13 +283,59 @@
 
   /* 8. Observe Day Switches & Content Updates */
 
-  /* ==================== v8 MASTER AUTO-SYNC PHOTO HUB (DAY 09) ==================== */
-  var _masterGalleryPromise = null;
+  /* ==================== v11 STANDALONE 2-TIER TIMELINE PHOTO HUB ==================== */
+  var _hubDataPromise = null;
+  var _hubState = { phase: "all", sub: "all", sort: "desc" };
   var EXT_PATH_RE = /(oxfam|ban-do-ve-tinh|ban-do-tam-giac|nguon-ngoai|suu-tam|external|stock|reference)/i;
   var EXT_CAP_RE = /(ngu\u1ed3n ngo\u00e0i|s\u01b0u t\u1ea7m|t\u01b0 li\u1ec7u oxfam|\u1ea3nh oxfam)/i;
 
   function isExternalPhoto(src, cap) {
     return EXT_PATH_RE.test(src || "") || EXT_CAP_RE.test(cap || "");
+  }
+
+  function escHtml(s) {
+    return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function extractBaseT46Photos(day09Md) {
+    var m = day09Md.match(/```mosaic([\s\S]*?)```/);
+    if (!m) return [];
+    var lines = m[1].split(/\r?\n/);
+    var out = [];
+    var cur = null;
+    for (var i = 0; i < lines.length; i++) {
+      var ln = lines[i];
+      var sm = ln.match(/^\s*-\s*src\s*:\s*["']?([^"'\s]+)["']?/);
+      if (sm) {
+        if (cur) out.push(cur);
+        cur = { src: "./" + sm[1].replace(/^\.\//, ""), sub: "t4-1", date: "", caption: "" };
+      } else if (cur) {
+        var gm = ln.match(/^\s*group\s*:\s*["']?([^"'\s]+)["']?/);
+        var dm = ln.match(/^\s*date\s*:\s*["']?([^"'\n]+)["']?/);
+        var cm = ln.match(/^\s*caption\s*:\s*(.+)$/);
+        if (gm) cur.sub = gm[1].trim();
+        if (dm) cur.date = dm[1].trim().replace(/^["']|["']$/g, "");
+        if (cm) cur.caption = cm[1].trim().replace(/^["']|["']$/g, "");
+      }
+    }
+    if (cur) out.push(cur);
+    var subLabels = { "t4-1": "15\u201317/4", "t4-2": "19\u201320/4", "t6": "02\u201303/6" };
+    var subSort = { "t4-1": 20260417, "t4-2": 20260420, "t6": 20260603 };
+    var bySub = {};
+    out.forEach(function (it) {
+      if (!bySub[it.sub]) bySub[it.sub] = [];
+      bySub[it.sub].push(it);
+    });
+    return ["t4-1", "t4-2", "t6"].filter(function (k) { return bySub[k] && bySub[k].length; }).map(function (k) {
+      return {
+        id: "t46-" + k,
+        phaseId: "t46",
+        label: subLabels[k],
+        heading: subLabels[k] + "/2026 \u00b7 \u0110i\u1ec1n d\u00e3 kh\u1ea3o s\u00e1t",
+        sortKey: subSort[k],
+        photos: bySub[k]
+      };
+    });
   }
 
   function extractDayFieldPhotos(md, dayNum, dateShort) {
@@ -307,7 +353,6 @@
       seen[key] = true;
       out.push({
         src: "./" + src,
-        group: "day-" + dayNum,
         date: dateShort,
         caption: cap || ("Th\u1ef1c \u0111\u1ecba Ng\u00e0y " + dayNum)
       });
@@ -317,12 +362,9 @@
     if (hero && hero.src && hero.src.indexOf("day-09/hanh-trinh/") === -1 && hero.src.indexOf("day-" + dayNum + "/") !== -1) {
       add(hero.src, hero.caption || "");
     }
-
     var mdRe = /!\[([^\]]*)\]\(([^)\s]+)\)/g;
     var m;
-    while ((m = mdRe.exec(md)) !== null) {
-      add(m[2], m[1]);
-    }
+    while ((m = mdRe.exec(md)) !== null) add(m[2], m[1]);
 
     var lines = md.split(/\r?\n/);
     for (var i = 0; i < lines.length; i++) {
@@ -340,9 +382,9 @@
     return out;
   }
 
-  function loadAllDaysPhotos() {
-    if (_masterGalleryPromise) return _masterGalleryPromise;
-    _masterGalleryPromise = fetch("./content/days/manifest.json")
+  function loadPhotoHubData() {
+    if (_hubDataPromise) return _hubDataPromise;
+    _hubDataPromise = fetch("./content/days/manifest.json")
       .then(function (r) { return r.json(); })
       .then(function (manifest) {
         var list = Array.isArray(manifest) ? manifest : (manifest.days || []);
@@ -353,96 +395,304 @@
         return Promise.all(pubDays.map(function (d) {
           var num = String(d.day_number || d.day || "").padStart(2, "0");
           var rawDt = String(d.date || "");
-          var dt = /^\d{4}-\d{2}-\d{2}$/.test(rawDt) ? (rawDt.slice(8, 10) + "/" + rawDt.slice(5, 7)) : String(d.date_short || "").replace(/\/20\d\d$/, "");
+          var mDt = rawDt.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+          var dtShort = mDt ? (mDt[3] + "/" + mDt[2]) : ("N" + num);
+          var phaseId = mDt ? ("m-" + mDt[1] + "-" + mDt[2]) : "m-other";
+          var phaseLabel = mDt ? ("T" + parseInt(mDt[2], 10) + "/" + mDt[1]) : "C\u00e1c ng\u00e0y kh\u00e1c";
+          var sortKey = mDt ? parseInt(mDt[1] + mDt[2] + mDt[3], 10) : (20261200 + parseInt(num, 10));
           var filePath = String(d.file || "").replace(/^\.\//, "");
           var url = filePath.indexOf("content/days/") === -1 ? ("./content/days/" + filePath) : ("./" + filePath);
           return fetch(url)
             .then(function (r) { return r.ok ? r.text() : ""; })
             .then(function (md) {
               return {
-                day: num,
-                label: "N" + num + (dt ? " \u00b7 " + dt : ""),
-                photos: md ? extractDayFieldPhotos(md, num, dt || ("N" + num)) : []
+                num: num,
+                rawDt: rawDt,
+                dtShort: dtShort,
+                phaseId: phaseId,
+                phaseLabel: phaseLabel,
+                sortKey: sortKey,
+                md: md,
+                photos: md ? extractDayFieldPhotos(md, num, dtShort) : []
               };
             })
-            .catch(function () { return { day: num, label: "N" + num, photos: [] }; });
+            .catch(function () { return { num: num, photos: [], md: "" }; });
         }));
       })
-      .then(function (dayGroups) {
-        dayGroups.sort(function (a, b) { return parseInt(b.day, 10) - parseInt(a.day, 10); });
-        return dayGroups.filter(function (g) { return g.photos.length > 0; });
+      .then(function (days) {
+        var sections = [];
+        var phasesMap = {};
+
+        var day09 = days.find(function (d) { return d.num === "09" && d.md; });
+        if (day09) {
+          var t46Secs = extractBaseT46Photos(day09.md);
+          if (t46Secs.length) {
+            phasesMap["t46"] = { id: "t46", label: "T4\u20136/2026 \u00b7 \u0110i\u1ec1n d\u00e3", sortKey: 20260401, count: 0 };
+            t46Secs.forEach(function (s) {
+              phasesMap["t46"].count += s.photos.length;
+              sections.push(s);
+            });
+          }
+        }
+
+        days.forEach(function (d) {
+          if (!d.photos || !d.photos.length) return;
+          if (!phasesMap[d.phaseId]) {
+            phasesMap[d.phaseId] = {
+              id: d.phaseId,
+              label: d.phaseLabel + " \u00b7 Th\u1ef1c \u0111\u1ecba",
+              sortKey: d.sortKey,
+              count: 0
+            };
+          }
+          phasesMap[d.phaseId].count += d.photos.length;
+          sections.push({
+            id: "day-" + d.num,
+            phaseId: d.phaseId,
+            label: "N" + d.num + " \u00b7 " + d.dtShort,
+            heading: d.dtShort + " \u00b7 Ng\u00e0y " + d.num,
+            sortKey: d.sortKey,
+            photos: d.photos
+          });
+        });
+
+        var phases = Object.keys(phasesMap).map(function (k) { return phasesMap[k]; })
+          .sort(function (a, b) { return a.sortKey - b.sortKey; });
+        sections.sort(function (a, b) { return a.sortKey - b.sortKey; });
+        var total = sections.reduce(function (acc, s) { return acc + s.photos.length; }, 0);
+        return { phases: phases, sections: sections, total: total };
       })
-      .catch(function () { return []; });
-    return _masterGalleryPromise;
+      .catch(function () { return { phases: [], sections: [], total: 0 }; });
+    return _hubDataPromise;
   }
 
-  function enhanceDay09MasterGallery() {
-    if (detectDayNumber() !== "09") return;
-    var card = document.querySelector("#day-article .vms-card");
-    if (!card || card.dataset.vmsMaster === "1" || card.dataset.vmsMaster === "loading") return;
-    card.dataset.vmsMaster = "loading";
+  function openHubLightbox(list, startIdx) {
+    var cur = startIdx || 0;
+    var lb = document.getElementById("vms-lightbox");
+    if (!lb) {
+      lb = document.createElement("div");
+      lb.id = "vms-lightbox";
+      lb.className = "vms-lb";
+      lb.setAttribute("role", "dialog");
+      lb.setAttribute("aria-modal", "true");
+      lb.innerHTML = [
+        '<div class="vms-lb-top">',
+        '  <span class="vms-lb-counter"></span>',
+        '  <button type="button" class="vms-lb-close" aria-label="\u0110\u00f3ng">\u00d7</button>',
+        '</div>',
+        '<div class="vms-lb-stage">',
+        '  <button type="button" class="vms-lb-nav vms-lb-prev" aria-label="\u1ea2nh tr\u01b0\u1edbc">\u2039</button>',
+        '  <img class="vms-lb-img" alt="" />',
+        '  <button type="button" class="vms-lb-nav vms-lb-next" aria-label="\u1ea2nh sau">\u203a</button>',
+        '</div>',
+        '<div class="vms-lb-foot">',
+        '  <span class="vms-lb-date"></span>',
+        '  <p class="vms-lb-cap"></p>',
+        '</div>'
+      ].join("");
+      document.body.appendChild(lb);
+    }
 
-    var basePhotos = Array.prototype.slice.call(card.querySelectorAll(".vms-tile")).map(function (t) {
-      return {
-        src: t.dataset.vmsSrc || "",
-        group: "t46",
-        date: t.dataset.vmsDate || "",
-        caption: t.dataset.vmsCap || ""
-      };
+    var imgEl = lb.querySelector(".vms-lb-img");
+    var counterEl = lb.querySelector(".vms-lb-counter");
+    var dateEl = lb.querySelector(".vms-lb-date");
+    var capEl = lb.querySelector(".vms-lb-cap");
+    var prevBtn = lb.querySelector(".vms-lb-prev");
+    var nextBtn = lb.querySelector(".vms-lb-next");
+    var closeBtn = lb.querySelector(".vms-lb-close");
+
+    function renderSlide() {
+      var it = list[cur];
+      if (!it) return;
+      imgEl.src = it.src;
+      imgEl.alt = it.caption || "";
+      counterEl.textContent = (cur + 1) + " / " + list.length;
+      dateEl.textContent = it.date || "";
+      dateEl.style.display = it.date ? "inline-block" : "none";
+      capEl.textContent = it.caption || "";
+    }
+    function step(d) { cur = (cur + d + list.length) % list.length; renderSlide(); }
+    function closeLb() {
+      lb.classList.remove("open");
+      document.removeEventListener("keydown", onKey);
+    }
+    function onKey(e) {
+      if (e.key === "Escape") { e.stopPropagation(); closeLb(); }
+      else if (e.key === "ArrowLeft") step(-1);
+      else if (e.key === "ArrowRight") step(1);
+    }
+    prevBtn.onclick = function (e) { e.stopPropagation(); step(-1); };
+    nextBtn.onclick = function (e) { e.stopPropagation(); step(1); };
+    closeBtn.onclick = closeLb;
+    lb.onclick = function (e) { if (e.target === lb) closeLb(); };
+
+    var sx = 0;
+    lb.ontouchstart = function (e) { sx = e.touches[0].clientX; };
+    lb.ontouchend = function (e) {
+      var dx = e.changedTouches[0].clientX - sx;
+      if (Math.abs(dx) > 45) step(dx > 0 ? -1 : 1);
+    };
+
+    renderSlide();
+    lb.classList.add("open");
+    document.addEventListener("keydown", onKey);
+  }
+
+  function renderPhotoHubModal(data) {
+    var modal = document.getElementById("vndc-photo-hub-modal");
+    if (!modal) return;
+    var tier1El = modal.querySelector("[data-phub-tier1]");
+    var tier2El = modal.querySelector("[data-phub-tier2]");
+    var bodyEl = modal.querySelector("[data-phub-body]");
+    var countEl = modal.querySelector("[data-phub-count]");
+    var sortBtn = modal.querySelector("[data-phub-sort]");
+
+    // Tier 1: Phases (chronological)
+    var t1Html = '<button type="button" class="phub-tab' + (_hubState.phase === "all" ? " is-active" : "") + '" data-phase="all">T\u1ea5t c\u1ea3 <span>' + data.total + '</span></button>';
+    data.phases.forEach(function (ph) {
+      t1Html += '<button type="button" class="phub-tab' + (_hubState.phase === ph.id ? " is-active" : "") + '" data-phase="' + escHtml(ph.id) + '">' + escHtml(ph.label) + ' <span>' + ph.count + '</span></button>';
+    });
+    tier1El.innerHTML = t1Html;
+
+    // Tier 2: Sub-timeline for selected phase (chronological)
+    if (_hubState.phase === "all") {
+      tier2El.hidden = true;
+      tier2El.innerHTML = "";
+    } else {
+      var phaseSecs = data.sections.filter(function (s) { return s.phaseId === _hubState.phase; });
+      var phTotal = phaseSecs.reduce(function (a, s) { return a + s.photos.length; }, 0);
+      var t2Html = '<button type="button" class="phub-pill' + (_hubState.sub === "all" ? " is-active" : "") + '" data-sub="all">C\u1ea3 \u0111\u1ee3t <span>' + phTotal + '</span></button>';
+      phaseSecs.forEach(function (s) {
+        t2Html += '<button type="button" class="phub-pill' + (_hubState.sub === s.id ? " is-active" : "") + '" data-sub="' + escHtml(s.id) + '">' + escHtml(s.label) + ' <span>' + s.photos.length + '</span></button>';
+      });
+      tier2El.innerHTML = t2Html;
+      tier2El.hidden = false;
+    }
+
+    // Filter + Sort sections
+    var activeSecs = data.sections.filter(function (s) {
+      if (_hubState.phase !== "all" && s.phaseId !== _hubState.phase) return false;
+      if (_hubState.sub !== "all" && s.id !== _hubState.sub) return false;
+      return true;
+    }).slice();
+    activeSecs.sort(function (a, b) {
+      return _hubState.sort === "desc" ? (b.sortKey - a.sortKey) : (a.sortKey - b.sortKey);
     });
 
-    loadAllDaysPhotos().then(function (dayGroups) {
-      var curCard = document.querySelector("#day-article .vms-card");
-      if (!curCard || curCard.dataset.vmsMaster === "1") return;
-      if (!dayGroups.length) { curCard.dataset.vmsMaster = "1"; return; }
-
-      var C = window.VNDCComponents;
-      if (!C) return;
-      var esc = C.escapeHtml;
-
-      var allItems = [];
-      var groups = [];
-      dayGroups.forEach(function (g) {
-        groups.push({ id: "day-" + g.day, label: g.label, count: g.photos.length });
-        g.photos.forEach(function (p) { allItems.push(p); });
-      });
-      if (basePhotos.length) {
-        groups.push({ id: "t46", label: "\u0110i\u1ec1n d\u00e3 T4\u20136", count: basePhotos.length });
-        basePhotos.forEach(function (p) { allItems.push(p); });
-      }
-
-      var filterBtns = [
-        '<button type="button" class="vms-pill active" data-vms-filter="all">T\u1ea5t c\u1ea3 <span>' + allItems.length + '</span></button>'
-      ].concat(groups.map(function (g) {
-        return '<button type="button" class="vms-pill" data-vms-filter="' + esc(g.id) + '">' + esc(g.label) + ' <span>' + g.count + '</span></button>';
-      })).join("\n");
-
-      var tiles = allItems.map(function (it, idx) {
-        return [
-          '<button type="button" class="vms-tile" data-vms-idx="' + idx + '" data-vms-group="' + esc(it.group) + '" data-vms-src="' + esc(it.src) + '" data-vms-date="' + esc(it.date) + '" data-vms-cap="' + esc(it.caption) + '" aria-label="' + esc((it.date ? it.date + ": " : "") + it.caption) + '">',
-          '  <img src="' + esc(it.src) + '" alt="' + esc(it.caption || it.date) + '" loading="lazy" decoding="async" />',
-          it.date ? '  <span class="vms-date-tag">' + esc(it.date) + '</span>' : "",
+    var flatPhotos = [];
+    var sectionsHtml = activeSecs.map(function (s) {
+      var tilesHtml = s.photos.map(function (p) {
+        var idx = flatPhotos.length;
+        flatPhotos.push(p);
+        return (
+          '<button type="button" class="phub-tile" data-idx="' + idx + '" aria-label="' + escHtml((p.date ? p.date + ": " : "") + p.caption) + '">' +
+          '<img src="' + escHtml(p.src) + '" alt="' + escHtml(p.caption || p.date) + '" loading="lazy" decoding="async" />' +
+          (p.date ? '<span class="phub-date-tag">' + escHtml(p.date) + '</span>' : '') +
           '</button>'
-        ].filter(Boolean).join("\n");
-      }).join("\n");
+        );
+      }).join("");
+      return (
+        '<section class="phub-section">' +
+        '  <div class="phub-sec-head">' +
+        '    <span class="phub-sec-title">' + escHtml(s.heading) + '</span>' +
+        '    <span class="phub-sec-count">' + s.photos.length + ' \u1ea3nh</span>' +
+        '  </div>' +
+        '  <div class="phub-grid">' + tilesHtml + '</div>' +
+        '</section>'
+      );
+    }).join("");
 
-      var html = [
-        '<div class="vms-card" data-vms-preview="12" data-vms-master="1">',
-        '  <div class="vms-head">',
-        '    <span class="vms-title">Kho l\u1ecdc \u1ea3nh h\u00e0nh tr\u00ecnh th\u1ef1c \u0111\u1ecba \u00b7 To\u00e0n b\u1ed9 c\u00e1c ng\u00e0y</span>',
-        '    <span class="vms-count" data-vms-count>' + allItems.length + ' \u1ea3nh</span>',
+    countEl.textContent = flatPhotos.length + " \u1ea3nh";
+    sortBtn.textContent = _hubState.sort === "desc" ? "M\u1edbi nh\u1ea5t \u2193" : "C\u0169 nh\u1ea5t \u2191";
+    bodyEl.innerHTML = sectionsHtml || '<p class="phub-empty">Ch\u01b0a c\u00f3 \u1ea3nh trong m\u1ee5c n\u00e0y.</p>';
+    bodyEl.scrollTop = 0;
+
+    tier1El.querySelectorAll(".phub-tab").forEach(function (btn) {
+      btn.onclick = function () {
+        _hubState.phase = btn.dataset.phase || "all";
+        _hubState.sub = "all";
+        renderPhotoHubModal(data);
+      };
+    });
+    tier2El.querySelectorAll(".phub-pill").forEach(function (btn) {
+      btn.onclick = function () {
+        _hubState.sub = btn.dataset.sub || "all";
+        renderPhotoHubModal(data);
+      };
+    });
+    bodyEl.querySelectorAll(".phub-tile").forEach(function (tile) {
+      tile.onclick = function () {
+        openHubLightbox(flatPhotos, parseInt(tile.dataset.idx, 10) || 0);
+      };
+    });
+  }
+
+  function closePhotoHub() {
+    var modal = document.getElementById("vndc-photo-hub-modal");
+    if (modal) modal.classList.remove("open");
+    document.body.classList.remove("phub-scroll-lock");
+  }
+
+  function openPhotoHub() {
+    var infoDrawer = document.getElementById("mobileInfoDrawer");
+    var infoBtn = document.getElementById("infoToggleBtn");
+    if (infoDrawer && infoDrawer.classList.contains("open")) {
+      infoDrawer.classList.remove("open");
+      if (infoBtn) infoBtn.setAttribute("aria-expanded", "false");
+    }
+
+    var modal = document.getElementById("vndc-photo-hub-modal");
+    if (!modal) {
+      modal = document.createElement("div");
+      modal.id = "vndc-photo-hub-modal";
+      modal.className = "phub-modal";
+      modal.setAttribute("role", "dialog");
+      modal.setAttribute("aria-modal", "true");
+      modal.setAttribute("aria-label", "Kho \u1ea3nh th\u1ef1c \u0111\u1ecba");
+      modal.innerHTML = [
+        '<div class="phub-header">',
+        '  <div class="phub-head-top">',
+        '    <div class="phub-title-wrap">',
+        '      <span class="phub-title">Kho \u1ea3nh th\u1ef1c \u0111\u1ecba</span>',
+        '      <span class="phub-count" data-phub-count>\u0110ang t\u1ea3i...</span>',
+        '    </div>',
+        '    <div class="phub-head-actions">',
+        '      <button type="button" class="phub-sort-btn" data-phub-sort>M\u1edbi nh\u1ea5t \u2193</button>',
+        '      <button type="button" class="phub-close-btn" data-phub-close aria-label="\u0110\u00f3ng kho \u1ea3nh">\u00d7</button>',
+        '    </div>',
         '  </div>',
-        '  <div class="vms-filters" role="tablist" aria-label="L\u1ecdc \u1ea3nh theo ng\u00e0y">' + filterBtns + '</div>',
-        '  <div class="vms-grid-wrap"><div class="vms-grid">' + tiles + '</div></div>',
-        '  <div class="vms-more-wrap" hidden><button type="button" class="vms-more-btn" data-vms-toggle>Xem to\u00e0n b\u1ed9 ' + allItems.length + ' \u1ea3nh \u2193</button></div>',
-        '</div>'
-      ].join("\n");
+        '  <div class="phub-tier1" data-phub-tier1 role="tablist"></div>',
+        '  <div class="phub-tier2" data-phub-tier2 role="tablist" hidden></div>',
+        '</div>',
+        '<div class="phub-body" data-phub-body><p class="phub-empty">\u0110ang t\u1ed5ng h\u1ee3p \u1ea3nh th\u1ef1c \u0111\u1ecba...</p></div>'
+      ].join("");
+      document.body.appendChild(modal);
 
-      var wrap = document.createElement("div");
-      wrap.innerHTML = html;
-      var newCard = wrap.firstElementChild;
-      curCard.parentNode.replaceChild(newCard, curCard);
-      C.hydrateComponents(newCard.parentNode, function () {});
+      modal.querySelector("[data-phub-close]").onclick = closePhotoHub;
+      modal.querySelector("[data-phub-sort]").onclick = function () {
+        _hubState.sort = _hubState.sort === "desc" ? "asc" : "desc";
+        loadPhotoHubData().then(renderPhotoHubModal);
+      };
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && modal.classList.contains("open")) {
+          var lb = document.getElementById("vms-lightbox");
+          if (!lb || !lb.classList.contains("open")) closePhotoHub();
+        }
+      });
+    }
+
+    modal.classList.add("open");
+    document.body.classList.add("phub-scroll-lock");
+    loadPhotoHubData().then(renderPhotoHubModal);
+  }
+
+  function initPhotoHubTriggers() {
+    ["mobilePhotoHubBtn", "desktopPhotoHubBtn"].forEach(function (id) {
+      var btn = document.getElementById(id);
+      if (btn && !btn.dataset.phubBound) {
+        btn.dataset.phubBound = "1";
+        btn.addEventListener("click", openPhotoHub);
+      }
     });
   }
 
@@ -453,7 +703,7 @@
       syncHeroPhoto();
       dedupBodyHeroImage();
       upgradeDocCtas();
-      enhanceDay09MasterGallery();
+      initPhotoHubTriggers();
     }
     function schedule() {
       if (scheduled) return;
