@@ -282,6 +282,7 @@
   }
 
   /* 8. Observe Day Switches & Content Updates */
+
   /* ==================== v8 MASTER AUTO-SYNC PHOTO HUB (DAY 09) ==================== */
   var _masterGalleryPromise = null;
   var EXT_PATH_RE = /(oxfam|ban-do-ve-tinh|ban-do-tam-giac|nguon-ngoai|suu-tam|external|stock|reference)/i;
@@ -346,14 +347,16 @@
       .then(function (manifest) {
         var list = Array.isArray(manifest) ? manifest : (manifest.days || []);
         var pubDays = list.filter(function (d) {
-          var num = String(d.day || "").padStart(2, "0");
-          return num !== "00" && d.status !== "editing" && d.file;
+          var num = String(d.day_number || d.day || "").padStart(2, "0");
+          return num && num !== "00" && d.status !== "editing" && d.file;
         });
         return Promise.all(pubDays.map(function (d) {
-          var num = String(d.day || "").padStart(2, "0");
-          var dt = String(d.date_short || d.date || "").replace(/\/20\d\d$/, "");
+          var num = String(d.day_number || d.day || "").padStart(2, "0");
+          var rawDt = String(d.date || "");
+          var dt = /^\d{4}-\d{2}-\d{2}$/.test(rawDt) ? (rawDt.slice(8, 10) + "/" + rawDt.slice(5, 7)) : String(d.date_short || "").replace(/\/20\d\d$/, "");
           var filePath = String(d.file || "").replace(/^\.\//, "");
-          return fetch("./" + filePath)
+          var url = filePath.indexOf("content/days/") === -1 ? ("./content/days/" + filePath) : ("./" + filePath);
+          return fetch(url)
             .then(function (r) { return r.ok ? r.text() : ""; })
             .then(function (md) {
               return {
