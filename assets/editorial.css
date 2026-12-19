@@ -1483,3 +1483,14 @@ body.editorial-theme .vtl-btn[aria-selected="true"] .vtl-label {
   body.editorial-theme .table-scroll th,
   body.editorial-theme .table-scroll td { padding: 9px 10px !important; font-size: 0.78rem !important; }
 }
+
+/* v8-master-gallery-scroll */
+body.editorial-theme .vms-filters {
+  flex-wrap: nowrap !important;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+  scrollbar-width: none !important;
+  padding-bottom: 12px !important;
+}
+body.editorial-theme .vms-filters::-webkit-scrollbar { display: none; }
+body.editorial-theme .vms-pill { flex-shrink: 0 !important; white-space: nowrap !important; }

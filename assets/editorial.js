@@ -282,6 +282,167 @@
   }
 
   /* 8. Observe Day Switches & Content Updates */
+  /* ==================== v8 MASTER AUTO-SYNC PHOTO HUB (DAY 09) ==================== */
+  var _masterGalleryPromise = null;
+  var EXT_PATH_RE = /(oxfam|ban-do-ve-tinh|ban-do-tam-giac|nguon-ngoai|suu-tam|external|stock|reference)/i;
+  var EXT_CAP_RE = /(ngu\u1ed3n ngo\u00e0i|s\u01b0u t\u1ea7m|t\u01b0 li\u1ec7u oxfam|\u1ea3nh oxfam)/i;
+
+  function isExternalPhoto(src, cap) {
+    return EXT_PATH_RE.test(src || "") || EXT_CAP_RE.test(cap || "");
+  }
+
+  function extractDayFieldPhotos(md, dayNum, dateShort) {
+    var out = [];
+    var seen = {};
+    function add(src, cap) {
+      if (!src) return;
+      src = String(src).trim().replace(/^\.\//, "");
+      if (!/^media\/days\/.+\.(webp|jpe?g|png)$/i.test(src)) return;
+      if (src.indexOf("day-09/hanh-trinh/") !== -1) return;
+      var key = src.replace(/\.[^.]+$/, "").toLowerCase();
+      if (seen[key]) return;
+      cap = String(cap || "").trim().replace(/^["']|["']$/g, "");
+      if (isExternalPhoto(src, cap)) return;
+      seen[key] = true;
+      out.push({
+        src: "./" + src,
+        group: "day-" + dayNum,
+        date: dateShort,
+        caption: cap || ("Th\u1ef1c \u0111\u1ecba Ng\u00e0y " + dayNum)
+      });
+    }
+
+    var hero = HERO_BY_DAY[dayNum];
+    if (hero && hero.src && hero.src.indexOf("day-09/hanh-trinh/") === -1 && hero.src.indexOf("day-" + dayNum + "/") !== -1) {
+      add(hero.src, hero.caption || "");
+    }
+
+    var mdRe = /!\[([^\]]*)\]\(([^)\s]+)\)/g;
+    var m;
+    while ((m = mdRe.exec(md)) !== null) {
+      add(m[2], m[1]);
+    }
+
+    var lines = md.split(/\r?\n/);
+    for (var i = 0; i < lines.length; i++) {
+      var sm = lines[i].match(/^\s*(?:-\s*)?(?:src|before|after)\s*:\s*["']?([^"'\s]+)["']?/);
+      if (sm) {
+        var cap = "";
+        for (var j = i + 1; j < Math.min(i + 5, lines.length); j++) {
+          if (/^\s*-\s*(?:src|before|after)\s*:/.test(lines[j])) break;
+          var cm = lines[j].match(/^\s*(?:caption|title|before_label|after_label)\s*:\s*(.+)$/);
+          if (cm) { cap = cm[1].trim(); break; }
+        }
+        add(sm[1], cap);
+      }
+    }
+    return out;
+  }
+
+  function loadAllDaysPhotos() {
+    if (_masterGalleryPromise) return _masterGalleryPromise;
+    _masterGalleryPromise = fetch("./content/days/manifest.json")
+      .then(function (r) { return r.json(); })
+      .then(function (manifest) {
+        var list = Array.isArray(manifest) ? manifest : (manifest.days || []);
+        var pubDays = list.filter(function (d) {
+          var num = String(d.day || "").padStart(2, "0");
+          return num !== "00" && d.status !== "editing" && d.file;
+        });
+        return Promise.all(pubDays.map(function (d) {
+          var num = String(d.day || "").padStart(2, "0");
+          var dt = String(d.date_short || d.date || "").replace(/\/20\d\d$/, "");
+          var filePath = String(d.file || "").replace(/^\.\//, "");
+          return fetch("./" + filePath)
+            .then(function (r) { return r.ok ? r.text() : ""; })
+            .then(function (md) {
+              return {
+                day: num,
+                label: "N" + num + (dt ? " \u00b7 " + dt : ""),
+                photos: md ? extractDayFieldPhotos(md, num, dt || ("N" + num)) : []
+              };
+            })
+            .catch(function () { return { day: num, label: "N" + num, photos: [] }; });
+        }));
+      })
+      .then(function (dayGroups) {
+        dayGroups.sort(function (a, b) { return parseInt(b.day, 10) - parseInt(a.day, 10); });
+        return dayGroups.filter(function (g) { return g.photos.length > 0; });
+      })
+      .catch(function () { return []; });
+    return _masterGalleryPromise;
+  }
+
+  function enhanceDay09MasterGallery() {
+    if (getActiveDayNumber() !== "09") return;
+    var card = document.querySelector("#day-article .vms-card");
+    if (!card || card.dataset.vmsMaster === "1" || card.dataset.vmsMaster === "loading") return;
+    card.dataset.vmsMaster = "loading";
+
+    var basePhotos = Array.prototype.slice.call(card.querySelectorAll(".vms-tile")).map(function (t) {
+      return {
+        src: t.dataset.vmsSrc || "",
+        group: "t46",
+        date: t.dataset.vmsDate || "",
+        caption: t.dataset.vmsCap || ""
+      };
+    });
+
+    loadAllDaysPhotos().then(function (dayGroups) {
+      var curCard = document.querySelector("#day-article .vms-card");
+      if (!curCard || curCard.dataset.vmsMaster === "1") return;
+      if (!dayGroups.length) { curCard.dataset.vmsMaster = "1"; return; }
+
+      var C = window.VNDCComponents;
+      if (!C) return;
+      var esc = C.escapeHtml;
+
+      var allItems = [];
+      var groups = [];
+      dayGroups.forEach(function (g) {
+        groups.push({ id: "day-" + g.day, label: g.label, count: g.photos.length });
+        g.photos.forEach(function (p) { allItems.push(p); });
+      });
+      if (basePhotos.length) {
+        groups.push({ id: "t46", label: "\u0110i\u1ec1n d\u00e3 T4\u20136", count: basePhotos.length });
+        basePhotos.forEach(function (p) { allItems.push(p); });
+      }
+
+      var filterBtns = [
+        '<button type="button" class="vms-pill active" data-vms-filter="all">T\u1ea5t c\u1ea3 <span>' + allItems.length + '</span></button>'
+      ].concat(groups.map(function (g) {
+        return '<button type="button" class="vms-pill" data-vms-filter="' + esc(g.id) + '">' + esc(g.label) + ' <span>' + g.count + '</span></button>';
+      })).join("\n");
+
+      var tiles = allItems.map(function (it, idx) {
+        return [
+          '<button type="button" class="vms-tile" data-vms-idx="' + idx + '" data-vms-group="' + esc(it.group) + '" data-vms-src="' + esc(it.src) + '" data-vms-date="' + esc(it.date) + '" data-vms-cap="' + esc(it.caption) + '" aria-label="' + esc((it.date ? it.date + ": " : "") + it.caption) + '">',
+          '  <img src="' + esc(it.src) + '" alt="' + esc(it.caption || it.date) + '" loading="lazy" decoding="async" />',
+          it.date ? '  <span class="vms-date-tag">' + esc(it.date) + '</span>' : "",
+          '</button>'
+        ].filter(Boolean).join("\n");
+      }).join("\n");
+
+      var html = [
+        '<div class="vms-card" data-vms-preview="12" data-vms-master="1">',
+        '  <div class="vms-head">',
+        '    <span class="vms-title">Kho l\u1ecdc \u1ea3nh h\u00e0nh tr\u00ecnh th\u1ef1c \u0111\u1ecba \u00b7 To\u00e0n b\u1ed9 c\u00e1c ng\u00e0y</span>',
+        '    <span class="vms-count" data-vms-count>' + allItems.length + ' \u1ea3nh</span>',
+        '  </div>',
+        '  <div class="vms-filters" role="tablist" aria-label="L\u1ecdc \u1ea3nh theo ng\u00e0y">' + filterBtns + '</div>',
+        '  <div class="vms-grid-wrap"><div class="vms-grid">' + tiles + '</div></div>',
+        '  <div class="vms-more-wrap" hidden><button type="button" class="vms-more-btn" data-vms-toggle>Xem to\u00e0n b\u1ed9 ' + allItems.length + ' \u1ea3nh \u2193</button></div>',
+        '</div>'
+      ].join("\n");
+
+      var wrap = document.createElement("div");
+      wrap.innerHTML = html;
+      var newCard = wrap.firstElementChild;
+      curCard.parentNode.replaceChild(newCard, curCard);
+      C.hydrateComponents(newCard.parentNode, function () {});
+    });
+  }
+
   function initEditorialObserver() {
     var scheduled = false;
     function runAll() {
@@ -289,6 +450,7 @@
       syncHeroPhoto();
       dedupBodyHeroImage();
       upgradeDocCtas();
+      enhanceDay09MasterGallery();
     }
     function schedule() {
       if (scheduled) return;
