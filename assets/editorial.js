@@ -24,8 +24,8 @@
       caption: "Toàn cảnh dải cảnh quan Sông Dinh nhìn từ trên cao, kết nối trục không gian từ vùng đệm rừng đến dải ven biển."
     },
     "04": {
-      src: "./media/days/day-04/20261212_flycam-con-cuoi_hien-trang.webp",
-      caption: "Góc nhìn flycam hiện trạng khu vực khảo sát thực địa trong ngày làm việc thứ tư."
+      src: "./media/days/day-04/day04-hero-truc-ven-bien-phan-rang.webp",
+      caption: "Toàn cảnh trục ven biển và tổ hợp đô thị – nghỉ dưỡng ven vịnh Phan Rang nhìn từ trên cao trong ngày khảo sát thứ tư."
     },
     "05": {
       src: "./media/days/day-05/20261213_155455.webp",
