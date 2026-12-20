@@ -1911,14 +1911,20 @@ body.phub-scroll-lock { overflow: hidden !important; }
     color: var(--ed-ink) !important;
   }
 
-  /* 5. Diamond Diagram SVG (Day 00) - harmonize bright white SVG boxes with dark editorial theme */
+  /* 5. Diamond Diagram SVG (Day 00) - exact match for editorial.js + components.js */
+  body.editorial-theme .diamond-svg-wrap svg polygon[fill="#FAF9F6"],
   body.editorial-theme .diamond-svg-wrap svg polygon[fill="#F6F9F7"] {
-    fill: #1A1C1B !important;
+    fill: #1A1B1A !important;
+    stroke: #3A3833 !important;
+  }
+  body.editorial-theme .diamond-svg-wrap svg polygon[fill="none"][stroke="#8E6E43"] {
     stroke: #C9A675 !important;
   }
+  body.editorial-theme .diamond-svg-wrap svg line[stroke="#141414"],
   body.editorial-theme .diamond-svg-wrap svg line[stroke="#163C30"] {
     stroke: #5FA68C !important;
   }
+  body.editorial-theme .diamond-svg-wrap svg line[stroke="#8E6E43"],
   body.editorial-theme .diamond-svg-wrap svg line[stroke="#A27842"] {
     stroke: #C9A675 !important;
   }
@@ -1926,10 +1932,19 @@ body.phub-scroll-lock { overflow: hidden !important; }
     fill: #20201E !important;
     stroke: #8E6E43 !important;
   }
+  body.editorial-theme .diamond-svg-wrap svg rect[fill="#FFFFFF"][stroke="#141414"] {
+    stroke: #5FA68C !important;
+  }
+  body.editorial-theme .diamond-svg-wrap svg rect[fill="#FFFFFF"][stroke="#E5E2DC"] {
+    fill: #1A1B1A !important;
+    stroke: #4A463E !important;
+  }
+  body.editorial-theme .diamond-svg-wrap svg text[fill="#141414"],
   body.editorial-theme .diamond-svg-wrap svg text[fill="#163C30"] {
     fill: #F3EFE8 !important;
   }
+  body.editorial-theme .diamond-svg-wrap svg text[fill="#8E6E43"],
   body.editorial-theme .diamond-svg-wrap svg text[fill="#A27842"] {
-    fill: #C9A675 !important;
+    fill: #D4B483 !important;
   }
 }
