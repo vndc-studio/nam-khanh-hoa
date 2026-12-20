@@ -190,11 +190,11 @@ Khi một hệ sinh thái chạy cùng lúc nhiều mảng — từ **xây dựn
 2. **Hạ tầng giao dịch:** Toàn bộ dòng tiền và chứng từ được chuẩn hóa theo **Thông tư 99** (quy định chế độ kế toán doanh nghiệp mới thay thế Thông tư 200) cùng hệ thống luật thuế, kế toán, kiểm toán hiện hành.
 3. **Bộ máy quản trị nằm ở giữa:** Thay vì đọc từng báo cáo chuyên môn rời rạc, bộ máy quản trị đứng giữa hai lớp trên để đọc dữ liệu giao dịch thống nhất, theo sát tiến độ của mọi ngành trên cùng một mặt bằng số liệu.
 
-Điểm mấu chốt của cách tiếp cận này nằm ở một nguyên lý quản trị thực tế: kế toán pháp định là bước ghi nhận hệ quả, còn nguyên tắc vận hành phải bắt đầu từ việc phân tách rạch ròi từng hành vi về tiền ngay khi giao dịch phát sinh. Hệ quản trị dòng tiền nội bộ này không thay thế sổ sách kế toán theo luật, mà đóng vai trò bộ lọc thời gian thực để đối chiếu minh bạch vào chuẩn mực kế toán – thuế hiện hành (theo **Thông tư 99/2025/TT-BTC**). Toàn bộ dòng chảy tài chính của một dự án đa ngành nhờ đó được kiểm soát trọn vẹn qua các nhóm hành vi về giao dịch:
+Kế toán pháp định ghi nhận hệ quả, còn quản trị vận hành phải tách rạch ròi từng hành vi về tiền ngay khi giao dịch phát sinh — đóng vai trò bộ lọc thời gian thực đối chiếu minh bạch vào chuẩn **Thông tư 99/2025/TT-BTC** qua sáu dòng chảy:
 
-- Tập trung nguồn lực và điều phối theo kế hoạch: Gom dòng vốn về một đầu mối minh bạch, kiểm soát chặt và chỉ giải ngân theo từng hạng mục thực thi đã được phê duyệt.
-- Kinh doanh trực tiếp và vận hành chuỗi cung ứng: Tách rạch ròi giữa doanh thu trao đổi ngang giá ("tiền đâu hàng đấy") với dòng chi trả cho nhà cung cấp, mặt bằng, vật tư và nhân lực vận hành ở đầu vào.
-- Phân phối mở rộng, nâng chuẩn chất lượng và tạo lập tài sản vô hình: Ghi nhận riêng dòng thu thương mại vệ tinh đi kèm điểm đến (như đặc sản, dịch vụ bổ trợ), đồng thời tách biệt ngân sách nghiên cứu – nâng chuẩn (R&amp;D) và khoản đầu tư cho chất xám, dữ liệu, bản quyền để tài sản vô hình được tích lũy thành tài sản thực thay vì tan biến vào chi phí thường xuyên.
-- Tiêu dùng trả trước và cam kết hoàn hủy: Mọi khoản đặt cọc tour, suất lưu trú dài hạn hay hợp đồng bao tiêu đều được giữ tách biệt với dòng tiền vận hành, vừa chống thất thoát vừa bảo vệ tuyệt đối quyền lợi của người trả tiền trước.
-- Góp vốn cổ phần và phân phối lợi nhuận: Ghi nhận minh bạch phần vốn góp dài hạn của thành viên, nhà đầu tư và cơ chế chi trả cổ tức dựa trên hiệu quả vận hành thực tế.
-- Tín dụng có kỳ hạn và nghĩa vụ hoàn trả: Tách bạch hoàn toàn nguồn vốn vay kèm chi phí lãi suất ra khỏi vốn chủ sở hữu và tiền trả trước của khách hàng, bảo đảm kỷ luật trả nợ cho toàn hệ thống.
+- **Điều phối nguồn lực theo kế hoạch:** Gom vốn về một đầu mối và chỉ giải ngân theo hạng mục đã phê duyệt.
+- **Kinh doanh trực tiếp & chuỗi cung ứng:** Tách bạch doanh thu trao đổi ngang giá khỏi dòng chi trả nhà cung cấp, vật tư và nhân lực.
+- **Thương mại mở rộng & tài sản vô hình:** Tách riêng doanh thu vệ tinh (đặc sản, dịch vụ bổ trợ) cùng ngân sách R&amp;D, dữ liệu và bản quyền để chất xám tích lũy thành tài sản thực.
+- **Tiêu dùng trả trước & cam kết hoàn hủy:** Giữ tách biệt toàn bộ khoản cọc tour, lưu trú dài hạn và bao tiêu khỏi dòng tiền vận hành để bảo vệ người trả tiền trước.
+- **Góp vốn & phân phối lợi nhuận:** Ghi nhận minh bạch vốn góp dài hạn và cổ tức theo hiệu quả vận hành thực.
+- **Tín dụng & nghĩa vụ hoàn trả:** Tách hẳn vốn vay và chi phí lãi ra khỏi vốn chủ sở hữu lẫn tiền cọc của khách, bảo đảm cam kết trả nợ toàn hệ thống.

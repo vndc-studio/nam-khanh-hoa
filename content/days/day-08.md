@@ -149,25 +149,16 @@ du_khao: >-
   mãi phần việc của cả một bộ máy kinh tế.
 
 
-  Và chính ngay lúc đó, cách làm của **team VNDC** hiện lên như một lời giải
-  trực diện. Thay vì để người sáng tạo trải nghiệm phải kiệt sức trong guồng vận
-  hành lẻ tẻ, cấu trúc **Liên hiệp Hợp tác xã** sẽ tách bạch rõ hai phần việc:
-  **anh Cười chỉ nên đi chơi và làm tổng đạo diễn thiết kế tour**, còn việc bảo
-  vệ tài sản chất xám, chuẩn hóa vận hành, kết nối nguồn khách và biến những
-  trải nghiệm tinh tế ấy thành giá trị kinh tế bền vững sẽ do hệ sinh thái Liên
-  hiệp HTX đảm nhiệm. Khi chốt với nhau câu ngắn gọn *"xong anh Cười là xong
-  phần sản phẩm"*, cả nhóm cùng nhìn thấy một viễn cảnh rất rõ: nếu ghép được
-  chất sống tinh tế của những người làm nghề bản địa với bộ máy liên kết bài bản
-  của Liên hiệp HTX, Nam Khánh Hòa hoàn toàn có khả năng **làm tốt tới tầm quốc
-  tế** — không phải bằng sự xa xỉ khép kín sau cánh cổng resort, mà bằng chiều
-  sâu văn hóa, sinh thái và con người sống thật của cả một vùng đất.
+  Lời giải của **team VNDC** bật ra ngay trên bàn trà: tách bạch hai phần việc
+  để **anh Cười chỉ việc đi chơi và làm tổng đạo diễn thiết kế tour**, còn bảo
+  vệ chất xám, chuẩn hóa vận hành, kéo nguồn khách và chia sẻ rủi ro tài chính
+  sẽ do hệ sinh thái **Liên hiệp HTX** gánh vác.
 
-
-  Câu chuyện của anh Hai Cười cũng là tiếng nói chung của nhiều người làm nghề
-  tử tế tại địa phương: họ có gu, có chiều sâu hiểu biết, nhưng đơn độc trước
-  bài toán vận hành và rủi ro tài chính. Giữ và bảo vệ được những con người sáng
-  tạo trải nghiệm như thế chính là điều kiện để Nam Khánh Hòa đi đường dài bằng
-  bản sắc thật thay vì chạy đua bê tông hóa.
+  Khi chốt câu ngắn gọn *"xong anh Cười là xong phần sản phẩm"*, cả nhóm nhìn
+  thấy rất rõ: ghép chất sống tinh tế của những người làm nghề bản địa với bộ
+  máy tổ chức bài bản, Nam Khánh Hòa hoàn toàn đủ sức **vươn tới tầm quốc tế**
+  bằng chính chiều sâu văn hóa, sinh thái và con người sống thật — thay vì chạy
+  đua bê tông hóa.
 
 
   ### Bản vẽ tay 3 tầng giá trị liên vùng của team VNDC
@@ -179,28 +170,18 @@ du_khao: >-
   du lịch rời rạc, mà nằm ở một **trục giá trị gồm 3 tầng liên hoàn**:
 
 
-  - **Tầng Đầu vào:** Một **vùng nguyên liệu hiếm có của cả nước** với định
-  hướng quy hoạch **50.000 ha nông, lâm sản hữu cơ** (phối hợp cùng ngành nông
-  nghiệp địa phương). Trong cuộc cạnh tranh hàng hóa xuất khẩu những năm tới,
-  nút thắt lớn nhất của mọi doanh nghiệp chính là **vùng nguyên liệu đạt chuẩn**
-  — điều cấp Trung ương đã nhìn thấy rất rõ, và nếu tỉnh nắm bắt kịp thì đây là
-  lợi thế chiến lược hiếm địa phương nào có được.
+  - **Tầng Đầu vào:** Định hướng quy hoạch **50.000 ha nông, lâm sản hữu cơ** —
+  lợi thế chiến lược hiếm có khi vùng nguyên liệu đạt chuẩn đang là nút thắt lớn
+  nhất của hàng xuất khẩu.
 
   - **Tầng R&amp;D, Sản xuất và Thương mại:** Đặt trọng tâm tại **cụm cảng biển
-  và Khu công nghiệp Cà Ná** — đầu mối cực kỳ thuận tiện khi nối thẳng ra Quốc
-  lộ 1A và cao tốc CT01. Thực tế cho thấy nhu cầu về không gian nghiên cứu phát
-  triển (R&amp;D), công nghiệp nhẹ, chế tác thủ công và thương mại hóa sản phẩm
-  đang là nhu cầu có thật của rất nhiều đơn vị làm hàng xuất khẩu.
+  và Khu công nghiệp Cà Ná** nối thẳng Quốc lộ 1A và cao tốc CT01 — đáp ứng nhu
+  cầu thực về không gian R&amp;D, công nghiệp nhẹ và chế tác thủ công xuất khẩu.
 
-  - **Tầng Đầu ra:** Quyết định biên giá trị của cả vùng là **xuất khẩu thành
-  phẩm tinh chứ không xuất thô**. Hạt điều đang là một trong những nguyên liệu
-  đầu tàu có cơ hội bứt phá mạnh nhất cho tỉnh khi bước vào chế biến sâu và nâng
-  chuẩn thiết kế. Ở tầng cao hơn, khi áp dụng đúng tinh thần và chức năng của
-  một nhà chế tác thủ công – thiết kế cao cấp định vị quốc tế (chuyển hóa chất
-  liệu bản địa thành vật phẩm tinh xảo có câu chuyện văn hóa), sản phẩm Nam
-  Khánh Hòa có thể đi song song trên ba kênh đầu ra giá trị cao: **du lịch cao
-  cấp**, **kênh ngoại giao – Đại sứ quán**, và **các hội chợ xúc tiến thương mại
-  hàng trang trí – quà tặng xuất khẩu**.
+  - **Tầng Đầu ra:** Chuyển thẳng sang **xuất khẩu thành phẩm tinh** thay vì bán
+  thô (với hạt điều chế biến sâu làm mũi nhọn) và nâng chuẩn thiết kế thủ công
+  cao cấp để đi song song ba kênh giá trị cao: **du lịch cao cấp**, **ngoại giao
+  – Đại sứ quán** và **hội chợ xúc tiến hàng trang trí – quà tặng xuất khẩu**.
 
 
   ```gallery

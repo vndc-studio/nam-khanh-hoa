@@ -103,13 +103,13 @@ tai_lieu_chuyen_sau: []
 | **Chủ thể 04 · Nhánh 04** | **Ban Vận động KTĐP** | Chuẩn bị, khảo sát và xúc tiến thành lập Liên hiệp HTX. |
 | **Chủ thể 05 · Nhánh 05** | **Liên hiệp HTX Nam Khánh Hòa** | Tổ chức hệ sinh thái kinh tế hợp tác và điều phối chuỗi. |
 
-### Hệ thống Hồ sơ Pháp lý & Quản trị (`HE-THONG-HO-SO-NAM-KHANH-HOA/`)
+### Hệ thống Hồ sơ Pháp lý & Quản trị (Danh mục tra cứu)
 
 Cây thư mục chuẩn hóa gồm **08 phân hệ (00–07) · 34 thư mục con · 282 danh mục hồ sơ mẫu** phục vụ đồng bộ vận hành cho Ban Vận động và Liên hiệp HTX (hỗ trợ tìm nhanh theo mã hoặc tên hồ sơ).
 
 ```tree
 - folder: 00. HỒ SƠ MASTER – QUẢN LÝ CHUNG HỆ THỐNG
-  open: true
+  open: false
   items:
   - 00.01_De-an-tong-the-thiet-lap-he-thong.docx [DOCX]
   - 00.02_So-do-cau-truc-to-chuc-va-lien.pdf [PDF]

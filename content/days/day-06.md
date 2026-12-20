@@ -33,16 +33,15 @@ du_khao: >-
   nhiệm và gỡ từng điểm vướng về pháp lý lẫn vận hành trước khi bước sang giai
   đoạn làm việc chính thức.
 
-  - **Chuẩn hóa trọn bộ 4 văn bản xương sống theo Nghị định 30:** Nhóm biên
-  soạn, đối chiếu từng tên cơ quan chức năng, thuật ngữ địa danh và chuẩn hóa
-  thể thức theo **Nghị định 30/2020/NĐ-CP** cho trọn bộ hồ sơ của **Ban Vận động
-  thành lập Liên hiệp HTX Phát triển Kinh tế Địa phương Nam Khánh Hòa**, căn cứ
-  **Luật Hợp tác xã năm 2023**, để sẵn sàng gửi làm việc với lãnh đạo tỉnh và
-  đối tác:
-    1. **Công văn gửi Trung tâm Phát triển quỹ đất tỉnh Khánh Hòa và UBND tỉnh Khánh Hòa:** Đề xuất phương án rà soát, tận dụng cơ sở vật chất hiện có — cụ thể là **trụ sở cũ của Liên minh Hợp tác xã tỉnh Ninh Thuận** — làm nơi làm việc trong giai đoạn chuẩn bị và trụ sở hoạt động ban đầu, nhằm tiết kiệm chi phí đầu tư cố định và tập trung nguồn lực cho phát triển kinh tế thực chất.
-    2. **Dự thảo Đề án thành lập Liên hiệp HTX Phát triển Kinh tế Địa phương Nam Khánh Hòa:** Xác lập tư cách đầu mối kinh tế tập thể kết nối hợp tác xã, doanh nghiệp, nhà đầu tư và giới chuyên môn trên cấu trúc ba lớp vận hành tách bạch (Liên hiệp HTX làm ngân hàng nguồn lực và dữ liệu; Công ty Cổ phần thiết kế sản phẩm và phân phối thị trường; Công ty TNHH MTV vận hành thực địa và chăm sóc cộng đồng khách hàng).
-    3. **Đề xuất Chương trình Phát triển Kinh tế Địa phương tỉnh Khánh Hòa giai đoạn 2027–2031, định hướng đến năm 2045:** Định hình kiến trúc tổng thể lấy **du lịch bền vững làm động lực mở thị trường**, lấy **nông nghiệp, chuỗi cung ứng, văn hóa và dịch vụ làm động cơ tạo giá trị**, và lấy **nhân tài, tri thức, khoa học công nghệ cùng nguồn vốn làm nền tảng** — nối liền trục không gian từ **khu vực du lịch trải nghiệm rừng thuộc Ban Quản lý rừng phòng hộ Tân Giang - Thuận Nam** qua **Sông Dinh Phan Rang ra biển** và **vùng nguyên liệu ngành điều**.
-    4. **Phụ lục Danh mục Chương trình, Nhiệm vụ và Dự án ưu tiên giai đoạn 2027–2031:** Hệ thống hóa **32 chương trình, nhiệm vụ và dự án ưu tiên** trải trên **7 nhóm lĩnh vực** (du lịch bền vững và kinh tế trải nghiệm; nông nghiệp, chế biến và ngành điều; văn hóa, di sản Chăm – Raglai và tài sản trí tuệ; dịch vụ và hạ tầng logistics; thị trường và xuất khẩu; nhân tài, AI và dữ liệu song sinh; thu hút đầu tư và phát triển quỹ địa phương).
+  - **Chuẩn hóa trọn bộ 04 văn bản nền tảng theo Nghị định 30:** Nhóm đối chiếu
+  từng cơ quan chức năng, địa danh và thể thức theo **Nghị định 30/2020/NĐ-CP**
+  (căn cứ **Luật Hợp tác xã 2023**) cho trọn bộ hồ sơ của **Ban Vận động thành
+  lập Liên hiệp HTX** (chi tiết toàn văn nằm ở mục *Tài liệu chuyên sâu* bên
+  dưới):
+    1. **Công văn quỹ đất & trụ sở:** Đề xuất tận dụng cơ sở vật chất hiện hữu (trụ sở cũ Liên minh HTX tỉnh Ninh Thuận) để tiết kiệm chi phí cố định.
+    2. **Dự thảo Đề án thành lập Liên hiệp HTX:** Xác lập đầu mối kinh tế tập thể trên cấu trúc ba lớp vận hành tách bạch (Liên hiệp HTX – Công ty Cổ phần – Công ty TNHH MTV).
+    3. **Đề xuất Chương trình Phát triển Kinh tế Địa phương 2027–2031, tầm nhìn 2045:** Lấy du lịch bền vững mở thị trường, nông nghiệp – văn hóa – dịch vụ tạo giá trị, nối trục rừng Tân Giang – Thuận Nam qua Sông Dinh ra biển và vùng nguyên liệu điều.
+    4. **Phụ lục 32 chương trình, nhiệm vụ, dự án ưu tiên:** Trải đều trên 7 nhóm lĩnh vực trọng tâm từ du lịch, chế biến điều, di sản Chăm – Raglai đến logistics, AI và quỹ đầu tư địa phương.
   - **Biên tập và chuẩn hóa chính Cổng thông tin Nhật ký Hành trình:** Song hành
   cùng hồ sơ giấy, nhóm trực tiếp rà soát dữ liệu, hoàn thiện cấu trúc hiển thị
   và đồng bộ nội dung cho chính trang **Nhật ký Hành trình** này — biến mỗi ngày
@@ -89,9 +88,9 @@ tai_lieu_chuyen_sau:
       vụ; Đô thị – Xây dựng) và yêu cầu khơi thông 3 điểm nghẽn, nút thắt.
     url: https://skhcn.khanhhoa.gov.vn/Portals/0/NQ%2001-2025-TU.pdf
 ---
-### Quỹ: Khớp nối còn thiếu giữa tăng trưởng hai con số và kỷ luật ngân sách
+### Quỹ: Khớp nối còn thiếu giữa tăng trưởng hai con số và an toàn ngân sách
 
-Lãnh đạo địa phương bước vào giai đoạn 2026–2030 trong một thế lưỡng nan. Một bên là mệnh lệnh **tăng trưởng kinh tế hai con số** — cụ thể hóa từ **Kết luận 18-KL/TW** (GDP từ 10%/năm) đến **Nghị quyết 01-NQ/TU** của Tỉnh ủy Khánh Hòa trên 4 trụ cột: *Công nghiệp, Năng lượng, Du lịch – Dịch vụ và Đô thị – Xây dựng*. Bên kia là **trần nợ công không quá 60% GDP** cùng kỷ luật hạch toán hiệu quả ngày càng nghiêm ngặt.
+Lãnh đạo địa phương bước vào giai đoạn 2026–2030 trong một thế lưỡng nan. Một bên là mệnh lệnh **tăng trưởng kinh tế hai con số** — cụ thể hóa từ **Kết luận 18-KL/TW** (GDP từ 10%/năm) đến **Nghị quyết 01-NQ/TU** của Tỉnh ủy Khánh Hòa trên 4 trụ cột: *Công nghiệp, Năng lượng, Du lịch – Dịch vụ và Đô thị – Xây dựng*. Bên kia là **trần nợ công không quá 60% GDP** cùng chuẩn mực hạch toán hiệu quả ngày càng nghiêm ngặt.
 
 Khi ngân sách không thể gánh hết và mô hình dự án đơn lẻ tiềm ẩn rủi ro pháp lý, địa phương không thể chỉ trông chờ vào giải ngân đầu tư công. Đáp án nằm ở một công cụ đã có sẵn trong khung pháp luật: **Quỹ Đầu tư phát triển địa phương**.
 

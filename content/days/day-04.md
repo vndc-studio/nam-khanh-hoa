@@ -24,7 +24,7 @@ du_khao: >-
   Trong điều kiện khí hậu nắng nhiều, ít mưa đặc trưng của Nam Khánh Hòa, khu
   vực cồn nổi này sở hữu tầm nhìn thoáng rộng về hai bờ sông và giữ được vẻ mộc
   mạc hiếm có. Đoàn thống nhất định hướng biến nơi đây thành điểm chạm sinh thái
-  trên tuyến du lịch đường sông theo tinh thần **tài sản nhẹ**: ưu tiên bảo vệ
+  trên tuyến du lịch đường sông theo tinh thần **tác động tối thiểu**: ưu tiên bảo vệ
   cảnh quan tự nhiên, nghiên cứu giải pháp chống sạt lở bền vững, chỉ bố trí
   không gian dừng chân dã ngoại hoặc lưu trú di động gọn nhẹ cho các hoạt động
   buổi tối ven sông thay vì bê tông hóa.

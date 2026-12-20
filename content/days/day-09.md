@@ -31,11 +31,14 @@ du_khao: >-
   từng lớp quản trị từ điều lệ, nghị quyết, hợp đồng kinh tế đến chứng nhận góp
   vốn, sổ cổ đông và danh sách chủ sở hữu hưởng lợi. Toàn bộ hệ thống được vận
   hành song song giữa bản cứng (lưu dự phòng 3 bản dấu đỏ), bản mềm và sao lưu
-  kép, tách bạch rạch ròi giữa từng HTX thành viên với Liên hiệp HTX. Nhìn từ
+  kép, tách bạch rạch ròi giữa từng HTX thành viên với Liên hiệp HTX.
+
+
+  Nhìn từ
   góc độ của ngân hàng và tổ chức tài chính, đây không phải là chuyện giấy tờ
   hành chính khô khan, mà chính là **dựng lên một "đường dẫn tài chính" minh
   bạch — nơi pháp lý sạch và quản trị rõ ràng gặp gỡ tài sản thật ngoài vùng
-  trồng, giúp hợp tác xã đủ tự tin bước vào bàn thẩm định giá và mở khóa dòng
+  trồng, giúp hợp tác xã đủ tự tin bước vào bàn thẩm định giá và khơi thông dòng
   vốn dài hạn cho chính cộng đồng mình.**
 
 

@@ -60,17 +60,22 @@ du_khao: >
 
 
   Buổi chiều, cả nhóm về văn phòng **HTX Dịch vụ Nông nghiệp Đồng Thuận** đối
-  chiếu trực tiếp từng Giấy chứng nhận đăng ký hợp tác xã để kiện toàn liên danh
-  **ba hợp tác xã sáng lập**. Ba đơn vị ghép lại thành một dải địa lý tự nhiên
-  nối vùng cao xuống đồng bằng: **HTX Dịch vụ Nông nghiệp Đồng Thuận** (thôn Tà
-  Lọt, xã Bác Ái Tây) giữ hạt nhân vùng nguyên liệu điều, chế biến sâu với sản
-  phẩm hạt điều rang muối OCOP 3 sao; **HTX Dịch vụ sản xuất tổng hợp nông
-  nghiệp Phước Đại** (thôn Tà Lú 1, xã Bác Ái Đông) mang theo hơn một thập kỷ
-  hoạt động từ năm 2014 cùng mạng lưới hộ sản xuất miền núi; và **HTX Kinh doanh
-  vật tư nông nghiệp và thu mua chế biến nông sản Phước Vinh 59** (thôn Liên Sơn
-  2, xã Phước Hậu) bổ sung mảnh ghép đồng bằng về vật tư, thu mua – chế biến –
-  bảo quản rau quả (nho, táo, măng tây xanh, cây giống) cùng vận tải đường bộ
-  cho cả hàng hóa lẫn khách du lịch.
+  chiếu trực tiếp từng Giấy chứng nhận đăng ký để kiện toàn liên danh **ba hợp
+  tác xã sáng lập**, ghép thành một dải địa lý tự nhiên nối vùng cao xuống đồng
+  bằng:
+
+  - **HTX Dịch vụ Nông nghiệp Đồng Thuận** (thôn Tà Lọt, xã Bác Ái Tây): giữ hạt
+  nhân vùng nguyên liệu điều và chế biến sâu với sản phẩm hạt điều rang muối
+  OCOP 3 sao.
+
+  - **HTX Dịch vụ sản xuất tổng hợp nông nghiệp Phước Đại** (thôn Tà Lú 1, xã
+  Bác Ái Đông): mang theo hơn một thập kỷ hoạt động từ năm 2014 cùng mạng lưới
+  hộ sản xuất vùng cao.
+
+  - **HTX Kinh doanh vật tư nông nghiệp và thu mua chế biến nông sản Phước Vinh
+  59** (thôn Liên Sơn 2, xã Phước Hậu): bổ sung mảnh ghép đồng bằng về vật tư,
+  thu mua – bảo quản rau quả (nho, táo, măng tây xanh, cây giống) và vận tải
+  đường bộ.
 
 
   Xuyên suốt buổi làm việc, lựa chọn mô hình **Liên hiệp Hợp tác xã** cũng được
@@ -166,7 +171,7 @@ Nông nghiệp, Lâm nghiệp và Ngư nghiệp tại chỗ không thể tự n�
 
 ## 2. Hai trụ sản phẩm cốt lõi và nhóm khách ưa trải nghiệm
 
-Để chiếc cầu Dịch vụ ấy hình thành thực chất, trọng tâm đặt vào hai trụ cốt lõi. Thứ nhất là một **khu lưu trú tập trung quy mô vừa ven Sông Dinh** được tổ chức bài bản ngay từ nền vận hành: tránh cả hai vết xe đổ phổ biến của nhiều mô hình lưu trú ven sông trước đây — hoặc chỉ dựng vỏ "sinh thái" để bán concept mà thiếu tính bền vững trước dòng chảy, hoặc làm thuần tự nhiên nhưng thiếu dòng tiền bảo trì nên nhanh xuống cấp và nhếch nhác. Không gian lưu trú ở đây được thiết kế tinh gọn, thích ứng khí hậu khô nắng, ưu tiên vật liệu bền dễ chăm sóc và gắn chặt với kỷ luật vận hành sạch đẹp dài hạn — vừa phục vụ khách tử tế, vừa tạo hình mẫu thực tế để từng bước nâng thị hiếu làm lưu trú tại địa phương. Thứ hai là một **chuỗi xử lý công nghiệp kết hợp văn hóa dành cho F&B**, lấy nguyên liệu và bản sắc địa phương làm gốc.
+Để chiếc cầu Dịch vụ ấy hình thành thực chất, trọng tâm đặt vào hai trụ cốt lõi. Thứ nhất là một **khu lưu trú tập trung quy mô vừa ven Sông Dinh** được tổ chức bài bản ngay từ nền vận hành: tránh cả hai vết xe đổ phổ biến của nhiều mô hình lưu trú ven sông trước đây — hoặc chỉ dựng vỏ "sinh thái" để bán concept mà thiếu tính bền vững trước dòng chảy, hoặc làm thuần tự nhiên nhưng thiếu dòng tiền bảo trì nên nhanh xuống cấp và nhếch nhác. Không gian lưu trú ở đây được thiết kế tinh gọn, thích ứng khí hậu khô nắng, ưu tiên vật liệu bền dễ chăm sóc và gắn chặt với chuẩn mực vận hành sạch đẹp dài hạn — vừa phục vụ khách tử tế, vừa tạo hình mẫu thực tế để từng bước nâng thị hiếu làm lưu trú tại địa phương. Thứ hai là một **chuỗi xử lý công nghiệp kết hợp văn hóa dành cho F&B**, lấy nguyên liệu và bản sắc địa phương làm gốc.
 
 Tệp khách phù hợp nhất với Nam Khánh Hòa là **nhóm khách thích trải nghiệm**. Họ không cần những khu nghỉ dưỡng cầu kỳ, mà cần đúng hai trụ lưu trú – ẩm thực kể trên đi cùng một **Bản đồ (Map)** rõ ràng về điểm đến, đường đi và mức giá. Đây cũng chính là nền tảng để làm việc trực tiếp với các đại lý lữ hành, trước hết tại thị trường Hà Nội — và lý giải vì sao những "tay làm" địa phương như **anh Cười** và **chị Hiền** giữ vai trò đặc biệt quan trọng.
 
