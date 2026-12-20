@@ -11,7 +11,7 @@ sapo: >-
   ra góc nhìn sắc bén cho sản phẩm di sản sống Nam Khánh Hòa. Ngay trong ngày,
   team VNDC hoàn tất bộ hồ sơ Hội đồng Sáng lập CTCP, khớp nhịp cùng Nghị định
   440/2026/NĐ-CP.
-du_khao: >
+du_khao: >-
   ### Sáng 19/12 cùng chị Nguyễn Thu Trang: Đừng dựng "cái giả" giữa một di sản
   đang sống
 
@@ -67,7 +67,7 @@ du_khao: >
   doanh nghiệp và đối tác nhìn thấy ngay phần việc và giá trị đồng hành.
 
 
-  ### Chạy nước rút bộ hồ sơ CTCP & điểm khớp nối kịp thời từ Nghị định 440
+  ### Chạy nước rút bộ hồ sơ CTCP &amp; điểm khớp nối kịp thời từ Nghị định 440
 
 
   Mang theo nguồn năng lượng từ buổi phản biện sáng, suốt ngày 19/12 team VNDC
@@ -81,9 +81,7 @@ du_khao: >
 
   Đúng nhịp hoàn thiện bộ hồ sơ, **Nghị định 440/2026/NĐ-CP** (hiệu lực từ
   01/02/2027) mở ra một điểm tựa pháp lý khớp đến bất ngờ với cả định vị sản
-  phẩm lẫn cấu trúc thể chế của Nam Khánh Hòa. Thay vì diễn giải dài dòng bằng
-  chữ, ba nhóm quy định khớp nối trực tiếp nhất được trích gọn ngay trong bảng
-  tư liệu dưới đây.
+  phẩm lẫn cấu trúc thể chế của Nam Khánh Hòa.
 
 
   ```gallery
