@@ -3,15 +3,9 @@ day_number: "05"
 date: 2026-12-13
 status: published
 is_latest: false
-kicker: NGÀY 05 · LỐI ĐI THỨ BA
-title: >-
-  Chạm mạch nguồn Panduranga, đánh thức vật liệu bản địa và mở "lối đi thứ ba"
-  từ dòng tiền thật.
-sapo: >-
-  Qua Thiền viện Trúc Lâm Viên Ngộ, Trùng Sơn Cổ Tự và Tháp Pô Klong Garai, hành
-  trình Ngày 5 nối liền mạch văn hóa Phật giáo – Chăm Pa, gợi mở hướng thử
-  nghiệm vật liệu bản địa cho lưu trú cao cấp, đồng thời đặt ra "lối đi thứ ba"
-  từ kinh tế trải nghiệm và cách điều phối dự án đa ngành theo hành vi về tiền.
+kicker: "NGÀY 05 · LỐI ĐI THỨ BA"
+title: "Chạm mạch nguồn Panduranga, đánh thức vật liệu bản địa và mở \"lối đi thứ ba\""
+sapo: "Qua Thiền viện Trúc Lâm Viên Ngộ, Trùng Sơn Cổ Tự và Tháp Pô Klong Garai, hành trình nối liền mạch văn hóa Phật giáo – Chăm Pa, gợi mở hướng vật liệu đất – tre – dầu điều và đặt ra \"lối đi thứ ba\" từ dòng tiền thực."
 du_khao: >-
   ### Nối liền trục tâm linh &amp; mạch thủy lợi vùng đất Panduranga
 

@@ -3,21 +3,10 @@ day_number: "09"
 date: 2026-12-17
 status: published
 is_latest: false
-kicker: >-
-  NGÀY 09 · KHÉP LẠI CHUYẾN CÔNG TÁC NAM KHÁNH HÒA, CHUẨN HÓA HỒ SƠ GỐC & ĐỀ ÁN
-  TRỤC CẢNH QUAN SÔNG DINH – PHAN RANG
+kicker: "NGÀY 09 · TRỤC CẢNH QUAN SÔNG DINH"
 nav_label: "TRỤC CẢNH QUAN SÔNG DINH"
-title: >-
-  Ngày cuối ở Phan Rang trước mốc 20/12: Nối pháp lý với dòng vốn và mở ra Trục
-  cảnh quan Sông Dinh
-sapo: >-
-  Ngày thứ chín khép lại đợt công tác thực địa tại Phan Rang trong nhịp làm việc
-  gấp rút tới tận phòng chờ sân bay Cam Ranh và trên chuyến bay tối về Hà Nội.
-  Trước hạn chót hành chính 20/12, đoàn hoàn tất gửi công văn hỏa tốc, chuẩn hóa
-  bộ hồ sơ gốc hợp tác xã theo hai trục quản trị – vùng trồng, xâu chuỗi trọn
-  vẹn 10 mốc pháp lý từ tháng 3 đến tháng 12, đồng thời mở ra Đề án Trục cảnh
-  quan Sông Dinh – Phan Rang với một tâm thế mới: Nam Khánh Hòa — một vùng đất,
-  một hệ sinh thái và một tương lai bền vững.
+title: "Ngày cuối ở Phan Rang: Nối pháp lý với dòng vốn và mở Trục Sông Dinh"
+sapo: "Khép lại đợt thực địa trong nhịp làm việc gấp rút tới tận phòng chờ sân bay Cam Ranh, đoàn hoàn tất hồ sơ trước mốc 20/12, chuẩn hóa hồ sơ gốc hợp tác xã và mở ra Đề án Trục cảnh quan Sông Dinh – Phan Rang với tâm thế mới."
 du_khao: >-
   ### Công văn hỏa tốc trước mốc 20/12 &amp; Đường dẫn pháp lý – quản trị tới
   dòng vốn

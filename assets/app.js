@@ -29,6 +29,17 @@
       if (lang === "kpis") return C.renderKpis(rawCode);
       if (lang === "timeline") return C.renderTimeline(rawCode);
       if (lang === "mosaic") return C.renderMosaic(rawCode);
+
+      // v19 fallback: Pages CMS rich-text editor may strip language tag from fenced blocks
+      if (!lang || lang === "yaml" || lang === "yml" || lang === "text" || lang === "plaintext") {
+        var txt = String(rawCode || "");
+        if (/^\s*items\s*:/m.test(txt) && (/^\s*layout\s*:\s*(single|swipe|grid|cols-3)\b/m.test(txt) || (/\bsrc\s*:/m.test(txt) && /(media\/|\.(webp|jpe?g|png))/i.test(txt)))) {
+          return C.renderGallery(rawCode);
+        }
+        if (/^\s*before\s*:/m.test(txt) && /^\s*after\s*:/m.test(txt)) {
+          return C.renderBeforeAfter(rawCode);
+        }
+      }
       return defaultCode(code, infostring, escaped);
     };
 

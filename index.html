@@ -3,8 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="color-scheme" content="light dark" />
-  <meta name="supported-color-schemes" content="light dark" />
+  <meta name="color-scheme" id="meta-color-scheme" content="only light" />
   <meta name="theme-color" id="meta-theme-color" content="#FFFFFF" />
   <script>
     (function () {
@@ -13,10 +12,14 @@
       var mode = (saved === "light" || saved === "dark") ? saved : "auto";
       var sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
       var resolved = mode === "auto" ? (sysDark ? "dark" : "light") : mode;
-      document.documentElement.setAttribute("data-theme", resolved);
-      document.documentElement.setAttribute("data-theme-mode", mode);
-      var m = document.getElementById("meta-theme-color");
-      if (m) m.setAttribute("content", resolved === "dark" ? "#141414" : "#FFFFFF");
+      var root = document.documentElement;
+      root.setAttribute("data-theme", resolved);
+      root.setAttribute("data-theme-mode", mode);
+      root.style.colorScheme = resolved === "dark" ? "dark" : "only light";
+      var mc = document.getElementById("meta-color-scheme");
+      if (mc) mc.setAttribute("content", resolved === "dark" ? "dark" : "only light");
+      var mt = document.getElementById("meta-theme-color");
+      if (mt) mt.setAttribute("content", resolved === "dark" ? "#141414" : "#FFFFFF");
     })();
   </script>
   <title>Nhật ký hành trình — VNDC × Nam Khánh Hòa</title>
@@ -26,8 +29,8 @@
   <noscript><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" /></noscript>
   <link rel="preload" as="fetch" href="./content/site.json" crossorigin />
   <link rel="preload" as="fetch" href="./content/days/manifest.json" crossorigin />
-  <link rel="stylesheet" href="./assets/app.css?v=36" />
-  <link rel="stylesheet" href="./assets/editorial.css?v=18" />
+  <link rel="stylesheet" href="./assets/app.css?v=37" />
+  <link rel="stylesheet" href="./assets/editorial.css?v=19" />
 </head>
 <body class="editorial-theme">
 
@@ -150,8 +153,8 @@
 
   <script src="./assets/vendor/js-yaml.min.js" defer></script>
   <script src="./assets/vendor/marked.min.js" defer></script>
-  <script src="./assets/components.js?v=14" defer></script>
-  <script src="./assets/editorial.js?v=18" defer></script>
-  <script src="./assets/app.js?v=18" defer></script>
+  <script src="./assets/components.js?v=15" defer></script>
+  <script src="./assets/editorial.js?v=19" defer></script>
+  <script src="./assets/app.js?v=19" defer></script>
 </body>
 </html>

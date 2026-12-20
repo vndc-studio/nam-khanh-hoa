@@ -3,18 +3,10 @@ day_number: "07"
 date: 2026-12-15
 status: published
 is_latest: false
-kicker: NGÀY 07 · XOAY TRỤC CHIẾN LƯỢC, CHỐT 3 HTX SÁNG LẬP & DẤU ĐỎ CHIỀU TỐI
+kicker: "NGÀY 07 · CHỐT DẤU ĐỎ 3 HTX"
 nav_label: "CHỐT DẤU ĐỎ 3 HTX"
-title: >-
-  Từ cú xoay trục sáng 15/12 đến dấu đỏ thứ ba lúc chiều tối: Một ngày khép kín
-  bộ hồ sơ sáng lập
-sapo: >-
-  Ngày thứ bảy mở ra bằng cú xoay trục ngay trong buổi sáng khi Kế hoạch
-  15896/KH-UBND vừa ban hành ngày 14/12 mở ra cửa sổ chính sách mới. Từ cuộc gặp
-  đầy cảm hứng với những 'tay làm' dịch vụ có chất ngay tại Phan Rang, phiên
-  kiện toàn ba hợp tác xã sáng lập, đến con dấu đỏ thứ ba đóng xuống trên chiếc
-  bàn inox trong buổi chiều tối — tất cả khép lại Vòng 1 pháp lý và mở thẳng
-  sang bài toán Dịch vụ cho Vòng 2.
+title: "Cú xoay trục sáng 15/12 và con dấu đỏ thứ ba lúc chiều tối"
+sapo: "Bắt đúng cửa sổ chính sách vừa mở ngay buổi sáng, đoàn gặp gỡ những \"tay làm\" dịch vụ có chất giữa lòng Phan Rang, kiện toàn ba hợp tác xã sáng lập và khép lại Vòng 1 pháp lý bằng con dấu đỏ thứ ba ngay trên chiếc bàn inox."
 du_khao: >
   ### Sáng 15/12: Cú chuyển nhịp chiến lược và tinh thần "nương thủy"
 

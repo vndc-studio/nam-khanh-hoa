@@ -3,17 +3,9 @@ day_number: "06"
 date: 2026-12-14
 status: published
 is_latest: false
-kicker: NGÀY 06 · CHẠY HỒ SƠ
-title: >-
-  Một ngày không bước chân thực địa: Chạy nước rút hoàn thiện hồ sơ và bài toán
-  Quỹ cho tăng trưởng hai con số
-sapo: >-
-  Ngày thứ sáu không có chuyến khảo sát ngoài trời và không có ảnh thực địa của
-  đoàn. Toàn bộ thời gian từ sáng đến khuya dành cho nhịp chạy nước rút chuẩn
-  hóa trọn bộ 4 văn bản (với 32 chương trình, dự án ưu tiên giai đoạn
-  2027–2031), hoàn thiện Cổng thông tin Nhật ký Hành trình, và bóc tách vai trò
-  "vốn mồi" của Quỹ Đầu tư phát triển địa phương trước mục tiêu tăng trưởng hai
-  con số.
+kicker: "NGÀY 06 · CHẠY HỒ SƠ"
+title: "Một ngày không ra thực địa: Chạy nước rút hồ sơ và bài toán vốn mồi"
+sapo: "Không có chuyến đi ngoài trời, cả ngày thứ sáu dồn trọn vào nhịp chạy nước rút chuẩn hóa bộ hồ sơ nền tảng, dựng Cổng thông tin Nhật ký Hành trình và bóc tách vai trò \"vốn mồi\" của Quỹ địa phương cho tăng trưởng hai con số."
 du_khao: >-
   ### Một ngày không bước chân ra ngoài thực địa
 

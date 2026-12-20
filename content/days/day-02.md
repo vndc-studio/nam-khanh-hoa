@@ -3,15 +3,9 @@ day_number: "02"
 date: 2026-12-10
 status: published
 is_latest: false
-kicker: NGÀY 02 · CHUỖI ĐIỀU & HỆ SINH THÁI
-title: >-
-  Từ vùng nguyên liệu nắng gió Phước Hà – Phước Thái đến cấu trúc chuỗi giá trị
-  hạt điều
-sapo: >-
-  Rời trung tâm Phan Rang, ngày thứ hai đưa đoàn công tác đi sâu vào vùng nguyên
-  liệu điều và các phiên làm việc căng sức về kinh tế nông sản — nơi những lợi
-  thế khắc nghiệt của tự nhiên được nhìn lại như nền tảng cho một thương hiệu
-  bản địa có sức bật dài hạn.
+kicker: "NGÀY 02 · CHUỖI ĐIỀU & HỆ SINH THÁI"
+title: "Nắng gió Phước Hà – Phước Thái và bài toán nâng tầm hạt điều bản địa"
+sapo: "Rời trung tâm thành phố để đi sâu vào vùng nguyên liệu điều, ngày thứ hai mở ra những phiên làm việc căng sức về kinh tế nông sản — nơi sự khắc nghiệt của nắng gió được nhìn lại như nền tảng cho một thương hiệu bản địa bền sức."
 du_khao: >-
   ### Vùng nguyên liệu thực tế và lợi thế từ sự khắc nghiệt
 

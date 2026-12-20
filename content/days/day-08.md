@@ -3,20 +3,10 @@ day_number: "08"
 date: 2026-12-16
 status: published
 is_latest: false
-kicker: >-
-  NGÀY 08 · THỰC ĐỊA CÀ NÁ – SÔNG DINH, ĐÊM TRÒ CHUYỆN CÙNG ANH CƯỜI & TRỤC GIÁ
-  TRỊ LIÊN VÙNG
+kicker: "NGÀY 08 · THỰC ĐỊA CÀ NÁ – SÔNG DINH"
 nav_label: "THỰC ĐỊA CÀ NÁ – SÔNG DINH"
-title: >-
-  Từ rác ven biển, HTX bỏ hoang đến lời giải cho người làm nghề bản địa: Trục
-  giá trị liên vùng Nam Khánh Hòa
-sapo: >-
-  Ngày thứ tám rời khỏi bàn hồ sơ để đi trọn một vòng thực địa từ Bãi Rêu Từ
-  Thiện, đồng muối Phước Diêm, làng chài và cụm cảng Cà Ná đến ven Sông Dinh —
-  nhìn thẳng vào cả tiềm năng hiếm có lẫn những bài toán thực tế cần giải quyết
-  tận gốc như rác ven bờ và một hợp tác xã bỏ hoang. Buổi tối bên anh Hai Cười
-  mở ra nút thắt cốt lõi của nghề làm dịch vụ bản địa, trước khi team VNDC hoàn
-  thiện bản vẽ tay 3 tầng giá trị cho toàn vùng Nam Khánh Hòa.
+title: "Bãi Rêu, làng chài Cà Ná và bản vẽ ba tầng giá trị Nam Khánh Hòa"
+sapo: "Rời bàn hồ sơ để đi trọn vòng thực địa qua Bãi Rêu Từ Thiện, đồng muối Phước Diêm, cảng Cà Ná đến ven Sông Dinh — nhìn thẳng cả tiềm năng hiếm có lẫn bài toán thật, trước khi đêm trò chuyện cùng anh Hai Cười mở ra bản vẽ ba tầng giá trị."
 du_khao: >-
   ### Tuyến ven biển: Từ Bãi Rêu Từ Thiện, tam giác liên vùng đến làng chài
   &amp; cụm cảng Cà Ná

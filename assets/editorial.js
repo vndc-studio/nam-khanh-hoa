@@ -799,16 +799,14 @@
     initEditorialObserver();
   }
 
-  /* ==================== v17 AUTO / LIGHT / DARK THEME CONTROLLER ==================== */
+  /* ==================== v19 SMART AUTO / LIGHT / DARK THEME CONTROLLER ==================== */
   (function initThemeController() {
     var STORAGE_KEY = "vndc_theme";
-    var ORDER = ["auto", "light", "dark"];
-    var META = {
-      auto:  { glyph: "◐", text: "Tự động", label: "Giao diện: Tự động theo thiết bị (bấm để đổi)" },
-      light: { glyph: "☀", text: "Sáng",    label: "Giao diện: Sáng (bấm để đổi)" },
-      dark:  { glyph: "☾", text: "Tối",     label: "Giao diện: Tối (bấm để đổi)" }
-    };
     var mq = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+
+    function isSysDark() {
+      return !!(mq && mq.matches);
+    }
 
     function getSavedMode() {
       try {
@@ -819,43 +817,72 @@
     }
 
     function applyTheme(mode) {
-      var sysDark = mq ? mq.matches : false;
-      var resolved = mode === "auto" ? (sysDark ? "dark" : "light") : mode;
-      document.documentElement.setAttribute("data-theme", resolved);
-      document.documentElement.setAttribute("data-theme-mode", mode);
-      var metaEl = document.getElementById("meta-theme-color");
-      if (metaEl) metaEl.setAttribute("content", resolved === "dark" ? "#141414" : "#FFFFFF");
+      var resolved = mode === "auto" ? (isSysDark() ? "dark" : "light") : mode;
+      var root = document.documentElement;
+      root.setAttribute("data-theme", resolved);
+      root.setAttribute("data-theme-mode", mode);
+      root.style.colorScheme = resolved === "dark" ? "dark" : "only light";
 
-      var cfg = META[mode] || META.auto;
+      var mc = document.getElementById("meta-color-scheme");
+      if (mc) mc.setAttribute("content", resolved === "dark" ? "dark" : "only light");
+      var mt = document.getElementById("meta-theme-color");
+      if (mt) mt.setAttribute("content", resolved === "dark" ? "#141414" : "#FFFFFF");
+
+      var glyph = resolved === "dark" ? "☾" : "☀";
+      var text = mode === "auto"
+        ? (resolved === "dark" ? "Tối · Tự động" : "Sáng · Tự động")
+        : (resolved === "dark" ? "Tối" : "Sáng");
+      var label = resolved === "dark"
+        ? "Đang ở chế độ Tối — bấm để chuyển sang Sáng"
+        : "Đang ở chế độ Sáng — bấm để chuyển sang Tối";
+
       ["desktopThemeToggle", "mobileThemeToggle"].forEach(function (id) {
         var btn = document.getElementById(id);
         if (!btn) return;
-        btn.setAttribute("aria-label", cfg.label);
-        btn.setAttribute("title", cfg.label);
+        btn.setAttribute("aria-label", label);
+        btn.setAttribute("title", label);
         btn.setAttribute("data-mode", mode);
+        btn.setAttribute("data-resolved", resolved);
         var g = btn.querySelector(".theme-toggle-glyph");
-        if (g) g.textContent = cfg.glyph;
+        if (g) g.textContent = glyph;
         var t = btn.querySelector(".theme-toggle-text");
-        if (t) t.textContent = cfg.text;
+        if (t) t.textContent = text;
       });
     }
 
-    function cycleTheme() {
-      var cur = getSavedMode();
-      var next = ORDER[(ORDER.indexOf(cur) + 1) % ORDER.length];
+    function toggleTheme() {
+      var curMode = getSavedMode();
+      var sysDark = isSysDark();
+      var curResolved = curMode === "auto" ? (sysDark ? "dark" : "light") : curMode;
+      var target = curResolved === "dark" ? "light" : "dark";
+      // If target matches OS theme, return to 'auto' so future OS changes track seamlessly
+      var nextMode = ((target === "dark" && sysDark) || (target === "light" && !sysDark)) ? "auto" : target;
       try {
-        if (next === "auto") localStorage.removeItem(STORAGE_KEY);
-        else localStorage.setItem(STORAGE_KEY, next);
+        if (nextMode === "auto") localStorage.removeItem(STORAGE_KEY);
+        else localStorage.setItem(STORAGE_KEY, nextMode);
       } catch (e) {}
-      applyTheme(next);
+      applyTheme(nextMode);
     }
 
-    applyTheme(getSavedMode());
+    function bindButtons() {
+      applyTheme(getSavedMode());
+      ["desktopThemeToggle", "mobileThemeToggle"].forEach(function (id) {
+        var btn = document.getElementById(id);
+        if (btn && !btn.dataset.themeBound) {
+          btn.dataset.themeBound = "1";
+          btn.addEventListener("click", function (e) {
+            e.preventDefault();
+            toggleTheme();
+          });
+        }
+      });
+    }
 
-    ["desktopThemeToggle", "mobileThemeToggle"].forEach(function (id) {
-      var btn = document.getElementById(id);
-      if (btn) btn.addEventListener("click", cycleTheme);
-    });
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", bindButtons);
+    } else {
+      bindButtons();
+    }
 
     if (mq) {
       var onSysChange = function () {

@@ -3,12 +3,9 @@ day_number: "01"
 date: 2026-12-09
 status: published
 is_latest: false
-kicker: NGÀY 01 · TRỤ SỞ PHAN RANG
-title: Từ mặt bằng hiện hữu đến hình hài ngôi nhà chung tại Phan Rang
-sapo: >-
-  Chuyến công tác Nam Khánh Hòa mở màn bằng một ngày đi thực địa dày đặc giữa
-  trung tâm Phan Rang — đo đạc từng góc phố, đối chiếu năm phương án địa điểm và
-  phác thảo ngay tại chỗ diện mạo đầu tiên cho trụ sở chung của Liên hiệp HTX.
+kicker: "NGÀY 01 · TRỤ SỞ PHAN RANG"
+title: "Mở màn tại Phan Rang: Đi tìm ngôi nhà chung cho Liên hiệp HTX"
+sapo: "Chuyến công tác khởi đầu bằng một ngày đi bộ, đo đạc dày đặc giữa trung tâm Phan Rang. Đối chiếu năm mặt bằng hiện hữu ngay ngoài thực địa, cả đoàn phác thảo ngay tại chỗ diện mạo đầu tiên cho trụ sở chung của Liên hiệp HTX."
 du_khao: >-
   Ngày đầu tiên đặt chân tới Phan Rang (09/12/2026), đoàn công tác dành trọn
   thời gian đi khảo sát thực tế năm vị trí tiềm năng để tìm một không gian đủ

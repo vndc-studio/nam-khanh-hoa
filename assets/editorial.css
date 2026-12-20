@@ -1379,7 +1379,7 @@ body.editorial-theme .sec-tai-lieu {
 }
 
 /* ==================== v6 ADAPTIVE LIGHT/DARK EDITORIAL & MOBILE POLISH ==================== */
-:root { color-scheme: light dark; }
+/* [v19] color-scheme controlled explicitly by html[data-theme] */
 body.editorial-theme .mobile-header,
 body.editorial-theme .mobile-slim-bar,
 body.editorial-theme .mobile-info-drawer,
@@ -2196,4 +2196,158 @@ body.editorial-theme .lightbox img {
 html[data-theme="dark"] body.editorial-theme .lightbox img[src*="nghi-dinh"],
 html[data-theme="dark"] body.editorial-theme .lightbox img[src*="highlight"] {
   filter: brightness(0.90) sepia(0.07) contrast(1.04) !important;
+}
+
+/* ==================== v19 MOBILE LIGHT MODE AIRTIGHT LOCK & TOUCH POLISH ==================== */
+html[data-theme="light"] {
+  color-scheme: only light !important;
+  background-color: #FFFFFF !important;
+  --ed-bg: #FFFFFF;
+  --ed-paper: #FAF9F6;
+  --ed-surface: #FFFFFF;
+  --ed-ink: #141414;
+  --ed-ink-body: #222222;
+  --ed-ink-muted: #5A5A5A;
+  --ed-ink-faint: #888888;
+  --ed-accent: #163C30;
+  --ed-bronze: #8E6E43;
+  --ed-rule: #E5E2DC;
+  --ed-rule-strong: #141414;
+  --bg: #FAF8F4;
+  --surface: #FFFFFF;
+  --surface-soft: #F3EFE7;
+  --goc-nhin-bg: #F1F5F2;
+  --goc-nhin-border: #D5E2DA;
+  --ink: #1B2420;
+  --ink-muted: #525E58;
+  --accent: #163C30;
+  --accent-light: #225444;
+  --accent-soft: #E8F0EC;
+  --bronze: #A27842;
+  --bronze-soft: #F6EFE4;
+  --border: #E5DFD3;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark !important;
+  background-color: #141414 !important;
+}
+
+html[data-theme="light"] body.editorial-theme,
+html[data-theme="light"] body.editorial-theme .app-shell,
+html[data-theme="light"] body.editorial-theme .main-reading,
+html[data-theme="light"] body.editorial-theme .mobile-header,
+html[data-theme="light"] body.editorial-theme .mobile-slim-bar,
+html[data-theme="light"] body.editorial-theme .mobile-timeline-bar,
+html[data-theme="light"] body.editorial-theme .mobile-info-drawer,
+html[data-theme="light"] body.editorial-theme .mobile-footer {
+  background-color: #FFFFFF !important;
+  background: #FFFFFF !important;
+  color: #222222 !important;
+}
+
+html[data-theme="light"] body.editorial-theme .mobile-brand-title,
+html[data-theme="light"] body.editorial-theme .info-toggle-btn,
+html[data-theme="light"] body.editorial-theme .tl-pill.active,
+html[data-theme="light"] body.editorial-theme .tl-pill[aria-selected="true"],
+html[data-theme="light"] body.editorial-theme .jump-pill.active,
+html[data-theme="light"] body.editorial-theme .day-editorial-title,
+html[data-theme="light"] body.editorial-theme .doc-title,
+html[data-theme="light"] body.editorial-theme .doc-cta,
+html[data-theme="light"] body.editorial-theme .pager-btn {
+  color: #141414 !important;
+}
+
+html[data-theme="light"] body.editorial-theme .theme-toggle-btn {
+  background: #FAF9F6 !important;
+  border-color: #D8D3CA !important;
+  color: #141414 !important;
+}
+
+html[data-theme="light"] body.editorial-theme .photo-hub-btn {
+  background: #FFFFFF !important;
+  border-color: #8E6E43 !important;
+  color: #8E6E43 !important;
+}
+
+html[data-theme="light"] body.editorial-theme .info-toggle-btn {
+  background: #FFFFFF !important;
+  border-color: #D8D3CA !important;
+  color: #141414 !important;
+}
+
+html[data-theme="light"] body.editorial-theme .badge-new {
+  background: #8E6E43 !important;
+  color: #FFFFFF !important;
+}
+
+html[data-theme="light"] body.editorial-theme .mobile-info-drawer .sb-title {
+  color: #141414 !important;
+}
+
+html[data-theme="light"] body.editorial-theme .mobile-info-drawer .sb-desc,
+html[data-theme="light"] body.editorial-theme .mobile-info-drawer .sb-meta {
+  color: #5A5A5A !important;
+}
+
+/* Comfortable Mobile Touch Targets (iOS Safari / Chrome Mobile) */
+body.editorial-theme .mobile-slim-bar {
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+body.editorial-theme .mobile-actions {
+  position: relative !important;
+  z-index: 3 !important;
+}
+
+body.editorial-theme .theme-toggle-btn {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body.editorial-theme .theme-toggle-icon {
+  min-width: 32px !important;
+  min-height: 32px !important;
+  width: 32px !important;
+  height: 32px !important;
+  font-size: 0.92rem !important;
+}
+
+@media (max-width: 400px) {
+  body.editorial-theme .theme-toggle-icon {
+    min-width: 30px !important;
+    min-height: 30px !important;
+    width: 30px !important;
+    height: 30px !important;
+    font-size: 0.86rem !important;
+  }
+}
+
+/* ==================== v19 TITLE CLAMP (2 BALANCED LINES) & 1-LINE SIDEBAR BRAND ==================== */
+body.editorial-theme .sb-brand {
+  font-size: 0.62rem !important;
+  letter-spacing: 0.11em !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+body.editorial-theme .theme-toggle-desktop {
+  padding: 3px 7px !important;
+  font-size: 0.58rem !important;
+  letter-spacing: 0.06em !important;
+}
+
+body.editorial-theme .day-editorial-title {
+  font-size: clamp(1.75rem, 3.1vw, 2.52rem) !important;
+  line-height: 1.18 !important;
+  text-wrap: balance;
+}
+
+@media (max-width: 640px) {
+  body.editorial-theme .day-editorial-title {
+    font-size: clamp(1.58rem, 6.2vw, 1.88rem) !important;
+    line-height: 1.2 !important;
+  }
 }

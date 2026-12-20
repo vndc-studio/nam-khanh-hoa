@@ -3,13 +3,9 @@ day_number: "00"
 date: 2026-12-08
 status: published
 is_latest: false
-kicker: NGÀY 00 · THÔNG TIN DỰ ÁN
-title: "Nam Khánh Hòa: Từ nguồn lực phân tán đến hệ sinh thái kinh tế địa phương"
-sapo: >-
-  Tài nguyên không tự động thành tài sản, và tài sản không tự động tạo ra thị
-  trường. Trang này khái quát cách VNDC cùng các đối tác tổ chức nguồn lực,
-  thiết kế danh mục đầu tư và định hình cấu trúc vận hành cho vùng đất Nam Khánh
-  Hòa trước khi bước vào từng ngày thực địa.
+kicker: "NGÀY 00 · THÔNG TIN DỰ ÁN"
+title: "Nam Khánh Hòa: Đánh thức nguồn lực phân tán thành hệ sinh thái kinh tế"
+sapo: "Tài nguyên không tự động thành tài sản, và tài sản không tự động tạo ra thị trường. Trang này phác họa cách VNDC cùng đối tác tổ chức nguồn lực, thiết kế danh mục đầu tư và định hình cấu trúc vận hành trước khi bước vào từng ngày thực địa."
 du_khao: >
   ### Đặt vấn đề Nam Khánh Hòa và ba hướng mở nguồn lực
 

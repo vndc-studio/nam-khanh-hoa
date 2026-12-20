@@ -3,15 +3,9 @@ day_number: "04"
 date: 2026-12-12
 status: published
 is_latest: false
-kicker: NGÀY 04 · GÓI TRẢI NGHIỆM 5.555.555 VNĐ
-title: >-
-  Ngược dòng Sông Dinh, định vị trục văn hóa – tài chính biển và tư duy OPEX dẫn
-  đường CAPEX
-sapo: >-
-  Từ thực địa Cồn "Cười" và trục đô thị biển khu K2, đoàn khảo sát đi ngược
-  tuyến Làng Hải Chữ – Sông Dinh để định hình Tour 01 (5.555.555 VNĐ/khách), xác
-  lập kiến trúc 3 đơn vị rẽ nhánh từ Liên hiệp HTX và nguyên lý kỷ luật tài
-  chính OPEX đi trước, dẫn đường cho CAPEX.
+kicker: "NGÀY 04 · GÓI TRẢI NGHIỆM 5.555.555 VNĐ"
+title: "Ngược dòng Sông Dinh, chạm nhịp sống làng chài và định hình Tour 01"
+sapo: "Đi ngược từ vịnh biển Làng Hải Chữ vào triền Sông Dinh qua Cồn \"Cười\" và trục biển khu K2, cả đoàn định hình gói trải nghiệm Tour 01 (5.555.555 VNĐ/khách), xác lập ba đơn vị tách bạch và nguyên tắc OPEX dẫn đường CAPEX."
 du_khao: >-
   ### Buổi sáng: Kết nối đầu cầu địa phương và khảo sát Cồn "Cười" trên Sông
   Dinh

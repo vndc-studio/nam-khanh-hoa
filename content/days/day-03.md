@@ -3,15 +3,9 @@ day_number: "03"
 date: 2026-12-11
 status: published
 is_latest: false
-kicker: NGÀY 03 · DU KHẢO "A LITTLE NINH THUẬN"
-title: >-
-  Du khảo "A Little Ninh Thuận": Từ ký ức Nha Hố, xuôi dòng Sông Dinh đến cầu
-  nối tri thức
-sapo: >-
-  Nếu ngày đầu tiên ở Phan Rang là chặng đi tìm một địa chỉ cụ thể để đặt trụ sở
-  và ngày thứ hai nối mạch hệ sinh thái kinh tế trên trang giấy, thì ngày thứ ba
-  (11/12/2026) là lúc cả đoàn mang toàn bộ câu hỏi ra đối diện trực tiếp với mặt
-  đất — để dáng hình của một "A Little Ninh Thuận" dần hiện lên rõ nét.
+kicker: "NGÀY 03 · DU KHẢO \"A LITTLE NINH THUẬN\""
+title: "Ký ức Nha Hố, dòng chảy Sông Dinh và dáng hình \"A Little Ninh Thuận\""
+sapo: "Mang toàn bộ câu hỏi trên trang giấy ra đối diện trực tiếp với mặt đất, ngày thứ ba đi qua ký ức nông nghiệp Nha Hố, xuôi dòng Sông Dinh và chạm vào tri thức thủ công bản địa — để một \"A Little Ninh Thuận\" dần hiện lên sống động."
 du_khao: >-
 
   ### Ký ức Nha Hố và lớp trầm tích tri thức bản địa

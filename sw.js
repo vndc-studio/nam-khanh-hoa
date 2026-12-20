@@ -1,6 +1,6 @@
 /* VNDC Media Cache-First Service Worker (v14)
    Pha gioi han Cache-Control: max-age=600 cua GitHub Pages rieng cho thu muc /media/ */
-const CACHE_NAME = "vndc-media-v1";
+const CACHE_NAME = "vndc-media-v2";
 
 self.addEventListener("install", (event) => {
   self.skipWaiting();

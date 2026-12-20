@@ -3,20 +3,10 @@ day_number: "10"
 date: 2026-12-18
 status: published
 is_latest: false
-kicker: >-
-  NGÀY 10 · HỘI QUÂN TẠI HÀ NỘI, MỞ HƯỚNG CÔNG TY CỔ PHẦN & DỰNG KHUNG HỒ SƠ
-  TRÌNH HỘI ĐỒNG SÁNG LẬP
+kicker: "NGÀY 10 · VNDC HỘI QUÂN HÀ NỘI"
 nav_label: "VNDC HỘI QUÂN HÀ NỘI"
-title: >-
-  Trở về Hà Nội, hội quân VNDC: Mở thêm cánh tay Công ty Cổ phần cho hệ sinh
-  thái Nam Khánh Hòa
-sapo: >-
-  Ngay trong ngày trở về Hà Nội sau chín ngày thực địa liên tục tại Phan Rang,
-  team VNDC lập tức hội quân tại số 2 Hàng Nón để bàn luận bước chuyển thể chế
-  quan trọng: mở thêm mũi chiến lược Công ty Cổ phần song hành cùng Liên hiệp
-  HTX. Trọng tâm của ngày làm việc là dựng khung phương án tổ chức, quản trị và
-  vận hành bài bản để chuẩn bị gửi toàn bộ Hội đồng Sáng lập CTCP phản biện thấu đáo
-  trước khi chính thức thành lập.
+title: "Hội quân tại 2 Hàng Nón: Mở thêm cánh tay Công ty Cổ phần"
+sapo: "Vừa trở về Hà Nội sau chín ngày thực địa, team VNDC hội quân ngay tại số 2 Hàng Nón để mở thêm mũi chiến lược Công ty Cổ phần song hành cùng Liên hiệp HTX, dựng khung tổ chức và vận hành gửi Hội đồng Sáng lập phản biện."
 hero_image: media/days/day-10/01-hop-team-2-hang-non.webp
 hero_caption: >-
   Các thành viên team VNDC hội quân tại số 2 Hàng Nón (Hà Nội) ngay sau chuyến
