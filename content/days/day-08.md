@@ -3,10 +3,14 @@ day_number: "08"
 date: 2026-12-16
 status: published
 is_latest: false
-kicker: "NGÀY 08 · THỰC ĐỊA CÀ NÁ – SÔNG DINH"
-nav_label: "THỰC ĐỊA CÀ NÁ – SÔNG DINH"
-title: "Bãi Rêu, làng chài Cà Ná và bản vẽ ba tầng giá trị Nam Khánh Hòa"
-sapo: "Rời bàn hồ sơ để đi trọn vòng thực địa qua Bãi Rêu Từ Thiện, đồng muối Phước Diêm, cảng Cà Ná đến ven Sông Dinh — nhìn thẳng cả tiềm năng hiếm có lẫn bài toán thật, trước khi đêm trò chuyện cùng anh Hai Cười mở ra bản vẽ ba tầng giá trị."
+kicker: NGÀY 08 · THỰC ĐỊA CÀ NÁ – SÔNG DINH
+nav_label: THỰC ĐỊA CÀ NÁ – SÔNG DINH
+title: Thực địa Cà Ná và bản vẽ ba tầng giá trị Nam Khánh Hòa
+sapo: >-
+  Rời bàn hồ sơ để đi trọn vòng thực địa qua Bãi Rêu Từ Thiện, đồng muối Phước
+  Diêm, cảng Cà Ná đến ven Sông Dinh — nhìn thẳng cả tiềm năng hiếm có lẫn bài
+  toán thật, trước khi đêm trò chuyện cùng anh Hai Cười mở ra bản vẽ ba tầng giá
+  trị.
 du_khao: >-
   ### Tuyến ven biển: Từ Bãi Rêu Từ Thiện, tam giác liên vùng đến làng chài
   &amp; cụm cảng Cà Ná
