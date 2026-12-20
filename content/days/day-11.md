@@ -79,11 +79,6 @@ du_khao: >-
   từng giả định trước khi chính thức thành lập.
 
 
-  Đúng nhịp hoàn thiện bộ hồ sơ, **Nghị định 440/2026/NĐ-CP** (hiệu lực từ
-  01/02/2027) mở ra một điểm tựa pháp lý khớp đến bất ngờ với cả định vị sản
-  phẩm lẫn cấu trúc thể chế của Nam Khánh Hòa.
-
-
   ```gallery
 
   layout: single
