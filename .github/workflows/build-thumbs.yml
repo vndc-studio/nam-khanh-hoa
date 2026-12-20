@@ -1,0 +1,98 @@
+name: Build Media Thumbnails & Optimize Heavy JPGs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'media/days/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-thumbs:
+    if: "!startsWith(github.event.head_commit.message, 'chore(media):')"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Pillow
+        run: pip install --quiet Pillow
+
+      - name: Generate 480px WebP thumbnails & optimize heavy JPGs
+        run: |
+          python3 - << 'PYEOF'
+          import os
+          from pathlib import Path
+          from PIL import Image, ImageOps
+
+          ROOT = Path("media/days")
+          THUMBS = Path("media/thumbs/days")
+          EXTS = {".webp", ".jpg", ".jpeg", ".png"}
+          created = 0
+          optimized = 0
+
+          for src in sorted(ROOT.rglob("*")):
+              if not src.is_file() or src.suffix.lower() not in EXTS:
+                  continue
+              rel = src.relative_to(ROOT)
+
+              # 1) Nen tai cho cac file JPG/JPEG nang > 250KB (giu nguyen ten file, khong hong link Markdown)
+              if src.suffix.lower() in {".jpg", ".jpeg"} and src.stat().st_size > 250 * 1024:
+                  try:
+                      with Image.open(src) as im:
+                          im = ImageOps.exif_transpose(im)
+                          if im.mode not in ("RGB", "L"):
+                              im = im.convert("RGB")
+                          if im.width > 1600:
+                              h = int(im.height * 1600 / im.width)
+                              im = im.resize((1600, h), Image.Resampling.LANCZOS)
+                          tmp = src.with_suffix(".tmp.jpg")
+                          im.save(tmp, format="JPEG", quality=78, optimize=True, progressive=True)
+                      if tmp.stat().st_size < src.stat().st_size * 0.92:
+                          tmp.replace(src)
+                          optimized += 1
+                      else:
+                          tmp.unlink(missing_ok=True)
+                  except Exception as e:
+                      print(f"[WARN] Optimize failed {src}: {e}")
+
+              # 2) Tao thumbnail WebP 480px (~15-20KB) tai media/thumbs/days/...
+              dst = (THUMBS / rel).with_suffix(".webp")
+              if dst.exists() and dst.stat().st_mtime >= src.stat().st_mtime:
+                  continue
+              dst.parent.mkdir(parents=True, exist_ok=True)
+              try:
+                  with Image.open(src) as im:
+                      im = ImageOps.exif_transpose(im)
+                      if im.mode not in ("RGB", "RGBA"):
+                          im = im.convert("RGB")
+                      if im.width > 480:
+                          h = max(1, int(im.height * 480 / im.width))
+                          im = im.resize((480, h), Image.Resampling.LANCZOS)
+                      im.save(dst, format="WEBP", quality=74, method=4)
+                  created += 1
+              except Exception as e:
+                  print(f"[WARN] Thumb failed {src}: {e}")
+
+          print(f"Done: created/updated {created} thumbs, optimized {optimized} heavy JPGs.")
+          PYEOF
+
+      - name: Commit & push generated thumbnails
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add media/thumbs media/days
+          if git diff --cached --quiet; then
+            echo "No media changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(media): auto-generate 480px WebP thumbnails & optimize heavy JPGs"
+          git push
