@@ -9,6 +9,20 @@
 (function () {
   "use strict";
 
+  /* v14 Service Worker registration (Cache-First for /media/*) */
+  if (typeof navigator !== "undefined" && "serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("./sw.js").catch(function () {});
+    });
+  }
+
+  function toThumbSrc(src) {
+    if (!src) return "";
+    var s = String(src).trim();
+    if (/media\/thumbs\//i.test(s)) return s;
+    return s.replace(/^(\.?\/?)media\/(days\/.+)\.(webp|jpe?g|png)$/i, "$1media/thumbs/$2.webp");
+  }
+
   /* 1. Curated Full-Width Hero Editorial Photograph per Day */
   var DAY_HERO_MAP = {
     "01": {
@@ -510,6 +524,13 @@
       dateEl.textContent = it.date || "";
       dateEl.style.display = it.date ? "inline-block" : "none";
       capEl.textContent = it.caption || "";
+      /* v14 hub lightbox prefetch */
+      if (list.length > 1) {
+        [1, -1].forEach(function (d) {
+          var nxt = list[(cur + d + list.length) % list.length];
+          if (nxt && nxt.src) { var pre = new Image(); pre.src = nxt.src; }
+        });
+      }
     }
     function step(d) { cur = (cur + d + list.length) % list.length; renderSlide(); }
     function closeLb() {
@@ -586,7 +607,7 @@
         flatPhotos.push(p);
         return (
           '<button type="button" class="phub-tile" data-idx="' + idx + '" aria-label="' + escHtml((p.date ? p.date + ": " : "") + p.caption) + '">' +
-          '<img src="' + escHtml(p.src) + '" alt="' + escHtml(p.caption || p.date) + '" loading="lazy" decoding="async" />' +
+          '<img src="' + escHtml(toThumbSrc(p.src)) + '" data-full-src="' + escHtml(p.src) + '" onerror="if(this.dataset.fullSrc&&this.src!==this.dataset.fullSrc){this.onerror=null;this.src=this.dataset.fullSrc;}" alt="' + escHtml(p.caption || p.date) + '" loading="lazy" decoding="async" />' +
           (p.date ? '<span class="phub-date-tag">' + escHtml(p.date) + '</span>' : '') +
           '</button>'
         );
