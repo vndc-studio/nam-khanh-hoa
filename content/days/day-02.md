@@ -3,9 +3,12 @@ day_number: "02"
 date: 2026-12-10
 status: published
 is_latest: false
-kicker: "NGÀY 02 · CHUỖI ĐIỀU & HỆ SINH THÁI"
-title: "Nắng gió Phước Hà – Phước Thái và bài toán nâng tầm hạt điều bản địa"
-sapo: "Rời trung tâm thành phố để đi sâu vào vùng nguyên liệu điều, ngày thứ hai mở ra những phiên làm việc căng sức về kinh tế nông sản — nơi sự khắc nghiệt của nắng gió được nhìn lại như nền tảng cho một thương hiệu bản địa bền sức."
+kicker: NGÀY 02 · CHUỖI ĐIỀU & HỆ SINH THÁI
+title: Nắng gió Phước Hà – Phước Thái và bài toán nâng tầm hạt điều bản địa
+sapo: >-
+  Rời trung tâm thành phố để đi sâu vào vùng nguyên liệu điều, ngày thứ hai mở
+  ra những phiên làm việc căng sức về kinh tế nông sản — nơi sự khắc nghiệt của
+  nắng gió được nhìn lại như nền tảng cho một thương hiệu bản địa bền sức.
 du_khao: >-
   ### Vùng nguyên liệu thực tế và lợi thế từ sự khắc nghiệt
 
@@ -83,9 +86,9 @@ tai_lieu_chuyen_sau: []
 ---
 ### Ba khối thành phần kinh tế trong hệ sinh thái Liên hiệp HTX
 
-- **Khối 01 · Đầu vào & Sản xuất — Sản xuất và Chế biến tại chỗ:** Tập hợp vùng trồng, hộ nông dân, hợp tác xã nông nghiệp, cơ sở thu mua và nhà máy chế biến nhằm bảo đảm nguồn cung ổn định, có truy xuất nguồn gốc minh bạch và chất lượng đồng đều.
-- **Khối 02 · Thương mại & Giá trị — Thị trường, Xuất khẩu và Trải nghiệm:** Gắn kết xuất khẩu và phân phối nội địa với trung tâm nghiên cứu phát triển (R&D) và Trung tâm Trải nghiệm Quốc tế về Điều, kết hợp thương mại sản phẩm với giới thiệu quy trình và văn hóa bản địa.
-- **Khối 03 · Hạ tầng & Điều phối — Dịch vụ Hỗ trợ và Điều phối Giao dịch:** Kết nối đơn vị logistics, tài chính, bảo hiểm, pháp lý và công nghệ để chuẩn hóa giao dịch toàn chuỗi. Mọi tổ chức tham gia giữ nguyên tư cách pháp lý và quyền tự chủ tài sản; Liên hiệp HTX giữ vai trò điều phối quyền kinh tế, không làm thay thành viên.
+- **Khối 01 · Đầu vào &amp; Sản xuất — Sản xuất và Chế biến tại chỗ:** Tập hợp vùng trồng, hộ nông dân, hợp tác xã nông nghiệp, cơ sở thu mua và nhà máy chế biến nhằm bảo đảm nguồn cung ổn định, có truy xuất nguồn gốc minh bạch và chất lượng đồng đều.
+- **Khối 02 · Thương mại &amp; Giá trị — Thị trường, Xuất khẩu và Trải nghiệm:** Gắn kết xuất khẩu và phân phối nội địa với trung tâm nghiên cứu phát triển (R&amp;D) và Trung tâm Trải nghiệm Quốc tế về Điều, kết hợp thương mại sản phẩm với giới thiệu quy trình và văn hóa bản địa.
+- **Khối 03 · Hạ tầng &amp; Điều phối — Dịch vụ Hỗ trợ và Điều phối Giao dịch:** Kết nối đơn vị logistics, tài chính, bảo hiểm, pháp lý và công nghệ để chuẩn hóa giao dịch toàn chuỗi. Mọi tổ chức tham gia giữ nguyên tư cách pháp lý và quyền tự chủ tài sản; Liên hiệp HTX giữ vai trò điều phối quyền kinh tế, không làm thay thành viên.
 
 ### Ba nguyên tắc thống nhất khi tổ chức chuỗi giá trị
 
@@ -96,14 +99,14 @@ tai_lieu_chuyen_sau: []
 ### Cấu trúc 05 thực thể pháp lý đồng hành
 
 | Mã phân vai | Thực thể pháp lý | Vai trò trong hệ sinh thái |
-| :--- | :--- | :--- |
+| :------------------------- | :------------------------------- | :-------------------------------------------------------- |
 | **Chủ thể 01 · Nhánh 01** | **Công ty NEMO** | Doanh nghiệp đầu vào, huy động nguồn lực và đầu tư. |
 | **Chủ thể 02 · Nhánh 02** | **Công ty VNDC** | Doanh nghiệp quản trị, tư vấn chiến lược và điều phối. |
 | **Chủ thể 03 · Nhánh 03** | **HTX Đồng Thuận** | Đầu mối tổ chức và phát triển kinh tế địa phương. |
 | **Chủ thể 04 · Nhánh 04** | **Ban Vận động KTĐP** | Chuẩn bị, khảo sát và xúc tiến thành lập Liên hiệp HTX. |
 | **Chủ thể 05 · Nhánh 05** | **Liên hiệp HTX Nam Khánh Hòa** | Tổ chức hệ sinh thái kinh tế hợp tác và điều phối chuỗi. |
 
-### Hệ thống Hồ sơ Pháp lý & Quản trị (Danh mục tra cứu)
+### Hệ thống Hồ sơ Pháp lý &amp; Quản trị (Danh mục tra cứu)
 
 Cây thư mục chuẩn hóa gồm **08 phân hệ (00–07) · 34 thư mục con · 282 danh mục hồ sơ mẫu** phục vụ đồng bộ vận hành cho Ban Vận động và Liên hiệp HTX (hỗ trợ tìm nhanh theo mã hoặc tên hồ sơ).
 
@@ -295,7 +298,7 @@ Cây thư mục chuẩn hóa gồm **08 phân hệ (00–07) · 34 thư mục co
     - 3.5.04_Ke-hoach-va-tien-do-thuc-hien.docx [DOCX]
     - 3.5.05_Bien-ban-nghiem-thu.docx [DOCX]
     - 3.5.06_Ho-so-thanh-toan-va-quyet-toan.docx [DOCX]
-- folder: 04. BAN VẬN ĐỘNG PHÁT TRIỂN KINH TẾ ĐỊA PHƯƠNG – CHUẨN BỊ VÀ XÚC TIẾN THÀNH LẬP LIÊN HIỆP HTX
+- folder: 04. BAN VẬN ĐỘNG PHÁT TRIỂN KINH TẾ ĐỊA PHƯƠNG
   open: false
   items:
   - folder: 4.1. Hồ sơ hình thành tổ chức
