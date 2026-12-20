@@ -5,7 +5,8 @@ status: published
 is_latest: false
 kicker: >-
   NGÀY 10 · HỘI QUÂN TẠI HÀ NỘI, MỞ HƯỚNG CÔNG TY CỔ PHẦN & DỰNG KHUNG HỒ SƠ
-  TRÌNH BAN SÁNG LẬP
+  TRÌNH HỘI ĐỒNG SÁNG LẬP
+nav_label: "VNDC HỘI QUÂN HÀ NỘI"
 title: >-
   Trở về Hà Nội, hội quân VNDC: Mở thêm cánh tay Công ty Cổ phần cho hệ sinh
   thái Nam Khánh Hòa
@@ -14,7 +15,7 @@ sapo: >-
   team VNDC lập tức hội quân tại số 2 Hàng Nón để bàn luận bước chuyển thể chế
   quan trọng: mở thêm mũi chiến lược Công ty Cổ phần song hành cùng Liên hiệp
   HTX. Trọng tâm của ngày làm việc là dựng khung phương án tổ chức, quản trị và
-  vận hành bài bản để chuẩn bị gửi toàn bộ Ban Sáng Lập CTCP phản biện thấu đáo
+  vận hành bài bản để chuẩn bị gửi toàn bộ Hội đồng Sáng lập CTCP phản biện thấu đáo
   trước khi chính thức thành lập.
 hero_image: media/days/day-10/01-hop-team-2-hang-non.webp
 hero_caption: >-
@@ -87,14 +88,14 @@ du_khao: >-
   trị hệ sinh thái dài hạn.
 
 
-  ### Chuẩn bị hồ sơ đầy đủ cho phiên phản biện của Ban Sáng Lập CTCP
+  ### Chuẩn bị hồ sơ đầy đủ cho phiên phản biện của Hội đồng Sáng lập CTCP
 
 
   Xác định thành lập doanh nghiệp là bước đi dài hạn giai đoạn 2027–2030, tầm
   nhìn 2045, cả nhóm thống nhất không vội vàng chốt hình thức trên giấy mà dồn
   lực hoàn thiện **bộ hồ sơ phương án đầy đủ** ngay trong đêm 18/12 và sáng
   19/12. Mục tiêu là đặt toàn bộ cấu trúc pháp lý, mô hình kinh doanh, cơ chế
-  quản trị rủi ro và lộ trình vận hành lên bàn để **Ban Sáng Lập CTCP** cùng
+  quản trị rủi ro và lộ trình vận hành lên bàn để **Hội đồng Sáng lập CTCP** cùng
   phản biện thẳng thắn, mổ xẻ hết nhẽ từng giả định trước khi bấm nút thành lập
   chính thức.
 tai_lieu_chuyen_sau:
@@ -104,7 +105,7 @@ tai_lieu_chuyen_sau:
       phần Quản lý, Khai thác và Vận hành Di sản Nam Khánh Hòa
     summary: >-
       Bộ hồ sơ khung giai đoạn 2027–2030, tầm nhìn 2045 do team VNDC tổng hợp để
-      trình Ban Sáng Lập CTCP phản biện, làm rõ kiến trúc ba chủ thể độc lập,
+      trình Hội đồng Sáng lập CTCP phản biện, làm rõ kiến trúc ba chủ thể độc lập,
       nguyên tắc OPEX trước CAPEX và chín nhóm kinh doanh F01–F09.
     url: "https://drive.google.com/file/d/10FyX18gN8EJ8vwlQkC5QuT1UUPSwUzhb/view?usp=sharing"
 ---
@@ -114,4 +115,4 @@ Bước chuyển từ chín ngày thực địa sang phiên hội quân mở hư
 
 **Thứ hai**, **nguyên tắc "OPEX trước CAPEX – Dòng tiền trước tài sản – Thị trường trước mở rộng quy mô"**: không dàn trải vốn vào xây dựng hạ tầng lớn khi chưa có giao dịch thực và nhu cầu thị trường được kiểm chứng. Mọi bước mở rộng đều đi theo vòng tuần hoàn thực chất: giữ vững vùng nguyên liệu, nâng cao năng lực R&D, phát triển sản xuất, mở rộng thương mại và du lịch chất lượng cao, rồi quay lại nâng đời sống cộng đồng và tái đầu tư bảo vệ chính vùng nguyên liệu.
 
-**Thứ ba**, **phản biện đến cùng trước khi thành lập**: việc chủ động dựng bộ hồ sơ đầy đủ để gửi **Ban Sáng Lập CTCP** mổ xẻ toàn diện trước khi lập pháp nhân là cách làm chặt chẽ nhất — thà tranh luận thẳng thắn trên bản vẽ để lộ sớm mọi điểm mờ, còn hơn mang theo những giả định chưa kiểm chứng vào giai đoạn vận hành thực tế.
+**Thứ ba**, **phản biện đến cùng trước khi thành lập**: việc chủ động dựng bộ hồ sơ đầy đủ để gửi **Hội đồng Sáng lập CTCP** mổ xẻ toàn diện trước khi lập pháp nhân là cách làm chặt chẽ nhất — thà tranh luận thẳng thắn trên bản vẽ để lộ sớm mọi điểm mờ, còn hơn mang theo những giả định chưa kiểm chứng vào giai đoạn vận hành thực tế.

@@ -4,6 +4,7 @@ date: "2026-12-19"
 status: published
 is_latest: true
 kicker: "NGÀY 11 · PHẢN BIỆN SẢN PHẨM CÙNG CHUYÊN GIA & HOÀN THIỆN TRỌN BỘ HỒ SƠ HỘI ĐỒNG SÁNG LẬP CTCP"
+nav_label: "PHẢN BIỆN SẢN PHẨM"
 title: "Giữ trọn 'cái thật' của di sản sống và cấp tốc hoàn thiện bộ hồ sơ Công ty Cổ phần gửi Hội đồng Sáng lập phản biện"
 sapo: "Sáng 19/12 tại Hà Nội, phiên trao đổi thẳng thắn với chị Nguyễn Thu Trang mang lại hàng loạt góc nhìn sắc sảo về thiết kế sản phẩm du lịch di sản cho Nam Khánh Hòa: không dựng mô hình thu nhỏ nhân tạo giữa đời sống thật, số hóa phải gắn với khả năng tạo giá trị vận hành, và gọi đúng hình thái của sản phẩm hạt nhân. Ngay trong ngày, team VNDC tăng tốc hoàn thiện trọn bộ 04 văn bản (83 trang) của Hội đồng Sáng lập Công ty Cổ phần song hành cùng khung pháp lý mới nhất để gửi toàn thể Hội đồng phản biện trước khi thành lập."
 hero_image: "media/days/day-11/01-highlight-nghi-dinh-440-2026-nd-cp.webp"

@@ -6,6 +6,7 @@ is_latest: false
 kicker: >-
   NGÀY 09 · KHÉP LẠI CHUYẾN CÔNG TÁC NAM KHÁNH HÒA, CHUẨN HÓA HỒ SƠ GỐC & ĐỀ ÁN
   TRỤC CẢNH QUAN SÔNG DINH – PHAN RANG
+nav_label: "TRỤC CẢNH QUAN SÔNG DINH"
 title: >-
   Ngày cuối ở Phan Rang trước mốc 20/12: Nối pháp lý với dòng vốn và mở ra Trục
   cảnh quan Sông Dinh

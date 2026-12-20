@@ -177,7 +177,7 @@
       var isEditing = d.status === "editing";
       var dayTag = isDay0 ? "Ngày 00" : (d.date ? ("Ngày " + d.day_number + " · " + formatShortDate(d.date)) : ("Ngày " + d.day_number));
       var badge = (!isEditing && d.is_latest) ? '<span class="badge-new">Mới</span>' : "";
-      var shortLabel = isEditing ? (d.title || "Đang biên tập") : (d.kicker ? d.kicker.replace(/^NGÀY\s*\d+\s*·\s*/i, "") : d.title);
+      var shortLabel = isEditing ? (d.title || "Đang biên tập") : ((d.nav_label && d.nav_label.trim()) ? d.nav_label.trim() : (d.kicker ? d.kicker.replace(/^NGÀY\s*\d+\s*·\s*/i, "") : d.title));
       var cls = isEditing ? "vtl-btn is-editing" : "vtl-btn";
       return [
         '<button type="button" class="' + cls + '" data-day="' + C.escapeHtml(d.day_number) + '" role="tab">',

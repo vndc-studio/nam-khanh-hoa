@@ -6,6 +6,7 @@ is_latest: false
 kicker: >-
   NGÀY 08 · THỰC ĐỊA CÀ NÁ – SÔNG DINH, ĐÊM TRÒ CHUYỆN CÙNG ANH CƯỜI & TRỤC GIÁ
   TRỊ LIÊN VÙNG
+nav_label: "THỰC ĐỊA CÀ NÁ – SÔNG DINH"
 title: >-
   Từ rác ven biển, HTX bỏ hoang đến lời giải cho người làm nghề bản địa: Trục
   giá trị liên vùng Nam Khánh Hòa

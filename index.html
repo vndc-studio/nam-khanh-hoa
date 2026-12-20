@@ -5,8 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light dark" />
   <meta name="supported-color-schemes" content="light dark" />
-  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" id="meta-theme-color" content="#FFFFFF" />
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem("vndc_theme"); } catch (e) {}
+      var mode = (saved === "light" || saved === "dark") ? saved : "auto";
+      var sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      var resolved = mode === "auto" ? (sysDark ? "dark" : "light") : mode;
+      document.documentElement.setAttribute("data-theme", resolved);
+      document.documentElement.setAttribute("data-theme-mode", mode);
+      var m = document.getElementById("meta-theme-color");
+      if (m) m.setAttribute("content", resolved === "dark" ? "#141414" : "#FFFFFF");
+    })();
+  </script>
   <title>Nhật ký hành trình — VNDC × Nam Khánh Hòa</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,7 +27,7 @@
   <link rel="preload" as="fetch" href="./content/site.json" crossorigin />
   <link rel="preload" as="fetch" href="./content/days/manifest.json" crossorigin />
   <link rel="stylesheet" href="./assets/app.css?v=36" />
-  <link rel="stylesheet" href="./assets/editorial.css?v=13" />
+  <link rel="stylesheet" href="./assets/editorial.css?v=18" />
 </head>
 <body class="editorial-theme">
 
@@ -27,6 +39,9 @@
         <div class="mobile-brand-title" id="mobile-brand-title">Nhật ký hành trình</div>
       </div>
       <div class="mobile-actions">
+        <button type="button" class="theme-toggle-btn theme-toggle-icon" id="mobileThemeToggle" aria-label="Chuyển giao diện Sáng / Tối / Tự động" title="Giao diện: Tự động">
+          <span class="theme-toggle-glyph" aria-hidden="true">◐</span>
+        </button>
         <button type="button" class="photo-hub-btn" id="mobilePhotoHubBtn" aria-haspopup="dialog">
           <span>Kho ảnh</span>
         </button>
@@ -53,6 +68,10 @@
       <div class="sb-brand-row">
         <span class="brand-dot" aria-hidden="true"></span>
         <span class="sb-brand" id="sb-brand"></span>
+        <button type="button" class="theme-toggle-btn theme-toggle-desktop" id="desktopThemeToggle" aria-label="Chuyển giao diện Sáng / Tối / Tự động" title="Bấm để chuyển Tự động / Sáng / Tối">
+          <span class="theme-toggle-glyph" aria-hidden="true">◐</span>
+          <span class="theme-toggle-text">Tự động</span>
+        </button>
       </div>
       <h1 class="sb-title" id="sb-title"></h1>
       <div class="sb-org" id="sb-org"></div>
@@ -132,7 +151,7 @@
   <script src="./assets/vendor/js-yaml.min.js" defer></script>
   <script src="./assets/vendor/marked.min.js" defer></script>
   <script src="./assets/components.js?v=14" defer></script>
-  <script src="./assets/editorial.js?v=16" defer></script>
-  <script src="./assets/app.js" defer></script>
+  <script src="./assets/editorial.js?v=18" defer></script>
+  <script src="./assets/app.js?v=18" defer></script>
 </body>
 </html>

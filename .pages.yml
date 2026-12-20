@@ -50,6 +50,11 @@ content:
         label: Nhãn chặng (Kicker)
         type: string
         required: true
+      - name: nav_label
+        label: Nhãn ngắn trên Sidebar (2–5 từ, tùy chọn)
+        type: string
+        required: false
+        description: "Để trống sẽ tự lấy từ Kicker. Nên điền 2–5 từ gọn để mục lục bên trái hiển thị 1–2 dòng."
       - name: title
         label: Tiêu đề ngày
         type: string

@@ -271,7 +271,7 @@
 
     existing.setAttribute("data-hero-day", dayNum);
     existing.innerHTML = [
-      '<div class="ed-hero-frame" role="button" tabindex="0" aria-label="Phóng to ảnh đại diện">',
+      '<div class="ed-hero-frame' + (/(nghi-dinh|highlight|trich-luc|bang-bieu)/i.test(cfg.src || "") ? " is-doc-hero" : "") + '" role="button" tabindex="0" aria-label="Bấm để phóng to đọc rõ ảnh">',
       '  <img src="' + cfg.src + '" alt="' + cfg.caption.replace(/"/g, "&quot;") + '" loading="eager" fetchpriority="high" decoding="async" />',
       '</div>',
       '<figcaption class="ed-hero-cap">',
@@ -798,4 +798,72 @@
   } else {
     initEditorialObserver();
   }
+
+  /* ==================== v17 AUTO / LIGHT / DARK THEME CONTROLLER ==================== */
+  (function initThemeController() {
+    var STORAGE_KEY = "vndc_theme";
+    var ORDER = ["auto", "light", "dark"];
+    var META = {
+      auto:  { glyph: "◐", text: "Tự động", label: "Giao diện: Tự động theo thiết bị (bấm để đổi)" },
+      light: { glyph: "☀", text: "Sáng",    label: "Giao diện: Sáng (bấm để đổi)" },
+      dark:  { glyph: "☾", text: "Tối",     label: "Giao diện: Tối (bấm để đổi)" }
+    };
+    var mq = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+
+    function getSavedMode() {
+      try {
+        var v = localStorage.getItem(STORAGE_KEY);
+        if (v === "light" || v === "dark") return v;
+      } catch (e) {}
+      return "auto";
+    }
+
+    function applyTheme(mode) {
+      var sysDark = mq ? mq.matches : false;
+      var resolved = mode === "auto" ? (sysDark ? "dark" : "light") : mode;
+      document.documentElement.setAttribute("data-theme", resolved);
+      document.documentElement.setAttribute("data-theme-mode", mode);
+      var metaEl = document.getElementById("meta-theme-color");
+      if (metaEl) metaEl.setAttribute("content", resolved === "dark" ? "#141414" : "#FFFFFF");
+
+      var cfg = META[mode] || META.auto;
+      ["desktopThemeToggle", "mobileThemeToggle"].forEach(function (id) {
+        var btn = document.getElementById(id);
+        if (!btn) return;
+        btn.setAttribute("aria-label", cfg.label);
+        btn.setAttribute("title", cfg.label);
+        btn.setAttribute("data-mode", mode);
+        var g = btn.querySelector(".theme-toggle-glyph");
+        if (g) g.textContent = cfg.glyph;
+        var t = btn.querySelector(".theme-toggle-text");
+        if (t) t.textContent = cfg.text;
+      });
+    }
+
+    function cycleTheme() {
+      var cur = getSavedMode();
+      var next = ORDER[(ORDER.indexOf(cur) + 1) % ORDER.length];
+      try {
+        if (next === "auto") localStorage.removeItem(STORAGE_KEY);
+        else localStorage.setItem(STORAGE_KEY, next);
+      } catch (e) {}
+      applyTheme(next);
+    }
+
+    applyTheme(getSavedMode());
+
+    ["desktopThemeToggle", "mobileThemeToggle"].forEach(function (id) {
+      var btn = document.getElementById(id);
+      if (btn) btn.addEventListener("click", cycleTheme);
+    });
+
+    if (mq) {
+      var onSysChange = function () {
+        if (getSavedMode() === "auto") applyTheme("auto");
+      };
+      if (mq.addEventListener) mq.addEventListener("change", onSysChange);
+      else if (mq.addListener) mq.addListener(onSysChange);
+    }
+  })();
+
 })();
