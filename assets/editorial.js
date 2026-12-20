@@ -56,10 +56,56 @@
     "09": {
       src: "./media/days/day-09/hanh-trinh/ht-09-flycam-ban-dao-giua-long-ho-tan-giang.webp",
       caption: "Toàn cảnh hồ Tân Giang xanh biếc ôm lấy dải bán đảo và dãy núi phía sau nhìn từ trên cao trong chuỗi hành trình điền dã."
+    },
+    "10": {
+      src: "./media/days/day-10/01-hop-team-2-hang-non.webp",
+      caption: "Các thành viên team VNDC hội quân tại số 2 Hàng Nón (Hà Nội) ngay sau chuyến công tác để bàn luận định hướng thành lập Công ty Cổ phần."
+    },
+    "11": {
+      src: "./media/days/day-11/01-highlight-nghi-dinh-440-2026-nd-cp.webp",
+      caption: "Ba nhóm quy định trọng yếu của Nghị định 440/2026/NĐ-CP khớp nối trực tiếp với định vị sản phẩm di sản sống, trụ sở công và cấu trúc Liên hiệp HTX song hành cùng Công ty Cổ phần."
     }
   };
 
-  var DAY_ORDER = ["00", "01", "02", "03", "04", "05", "06", "07", "08", "09"];
+  var DAY_ORDER = ["00", "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11"];
+
+  /* v15 Dynamic CMS Hero Hydration: auto-read hero_image/hero_caption & new days from manifest.json */
+  (function hydrateDynamicHeroesFromManifest() {
+    if (typeof fetch !== "function") return;
+    fetch("./content/days/manifest.json")
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (manifest) {
+        if (!manifest) return;
+        var list = Array.isArray(manifest) ? manifest : (manifest.days || []);
+        var changed = false;
+        list.forEach(function (d) {
+          var num = String(d.day_number || d.day || "").padStart(2, "0");
+          if (!num || d.status === "editing") return;
+          if (DAY_ORDER.indexOf(num) === -1) {
+            DAY_ORDER.push(num);
+          }
+          var hi = String(d.hero_image || "").trim();
+          if (hi) {
+            var normSrc = /^https?:\/\//i.test(hi) ? hi : ("./" + hi.replace(/^\.?\//, ""));
+            var cap = String(d.hero_caption || "").trim();
+            if (!DAY_HERO_MAP[num] || DAY_HERO_MAP[num].src !== normSrc || (cap && DAY_HERO_MAP[num].caption !== cap)) {
+              DAY_HERO_MAP[num] = {
+                src: normSrc,
+                caption: cap || (DAY_HERO_MAP[num] && DAY_HERO_MAP[num].caption) || ""
+              };
+              changed = true;
+            }
+          }
+        });
+        DAY_ORDER.sort();
+        if (changed && typeof syncHeroPhoto === "function") {
+          var oldFig = document.getElementById("ed-hero-figure");
+          if (oldFig) oldFig.remove();
+          syncHeroPhoto();
+        }
+      })
+      .catch(function () {});
+  })();
   var PREFETCHED = {};
 
   function preloadHeroImage(dayNum, highPriority) {

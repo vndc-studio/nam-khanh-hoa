@@ -2,7 +2,7 @@
 day_number: "09"
 date: 2026-12-17
 status: published
-is_latest: true
+is_latest: false
 kicker: >-
   NGÀY 09 · KHÉP LẠI CHUYẾN CÔNG TÁC NAM KHÁNH HÒA, CHUẨN HÓA HỒ SƠ GỐC & ĐỀ ÁN
   TRỤC CẢNH QUAN SÔNG DINH – PHAN RANG

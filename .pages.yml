@@ -58,6 +58,15 @@ content:
         label: Tóm tắt mở đầu (Sapo)
         type: text
         required: true
+      - name: hero_image
+        label: Ảnh bìa đầu trang (Hero — tùy chọn)
+        type: image
+        required: false
+        description: "Chọn ảnh bìa hiển thị đầu bài. Từ Ngày 10 trở đi không cần sửa code JS."
+      - name: hero_caption
+        label: Chú thích ảnh bìa (tùy chọn)
+        type: string
+        required: false
       - name: du_khao
         label: "1. Du khảo (Kể chuyện thực địa)"
         type: rich-text
@@ -88,7 +97,7 @@ content:
           - name: url
             label: Đường dẫn URL
             type: string
-            required: true
+            required: false
 
   - name: site
     label: Cấu hình chung Site

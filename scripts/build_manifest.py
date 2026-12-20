@@ -48,6 +48,8 @@ def main():
                 "kicker": meta.get("kicker", ""),
                 "title": meta.get("title", ""),
                 "sapo": meta.get("sapo", ""),
+                "hero_image": str(meta.get("hero_image", "") or "").strip(),
+                "hero_caption": str(meta.get("hero_caption", "") or "").strip(),
                 "is_latest": bool(meta.get("is_latest", False)),
                 "has_du_khao": bool(str(meta.get("du_khao", "") or "").strip()),
                 "has_goc_nhin": bool(body.strip()),
