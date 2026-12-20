@@ -67,7 +67,7 @@ du_khao: >-
   doanh nghiệp và đối tác nhìn thấy ngay phần việc và giá trị đồng hành.
 
 
-  ### Chạy nước rút bộ hồ sơ CTCP &amp; điểm khớp nối kịp thời từ Nghị định 440
+  ### Chạy nước rút bộ hồ sơ CTCP
 
 
   Mang theo nguồn năng lượng từ buổi phản biện sáng, suốt ngày 19/12 team VNDC
