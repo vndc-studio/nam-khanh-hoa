@@ -1832,3 +1832,104 @@ body.phub-scroll-lock { overflow: hidden !important; }
     color: #FFFFFF !important;
   }
 }
+
+/* ==================== v12 COMPLETE DARK MODE FIX (R00 AUDIT) ==================== */
+@media (prefers-color-scheme: dark) {
+  /* 1. Systemic remap of app.css legacy tokens so zero white/black leaks remain */
+  :root {
+    --bg: #141414;
+    --surface: #1B1B1A;
+    --surface-soft: #222220;
+    --goc-nhin-bg: #181D1A;
+    --goc-nhin-border: #2B3630;
+    --ink: #F3EFE8;
+    --ink-muted: #A9A296;
+    --accent: #5FA68C;
+    --accent-light: #76BEA3;
+    --accent-soft: #1E2C27;
+    --bronze: #C9A675;
+    --bronze-soft: #28221A;
+    --border: #2D2C29;
+  }
+
+  /* 2. Sidebar top metadata (Dia ban, Khoi diem) */
+  body.editorial-theme .sb-meta,
+  body.editorial-theme .sb-meta div {
+    color: var(--ed-ink-muted) !important;
+  }
+  body.editorial-theme .sb-meta strong {
+    color: var(--ed-ink) !important;
+    font-weight: 600 !important;
+  }
+
+  /* 3. Data Tables (Days 01, 02, 04, 05...) - eliminate white tbody background */
+  body.editorial-theme .table-scroll,
+  body.editorial-theme .table-scroll table,
+  body.editorial-theme .table-scroll tbody,
+  body.editorial-theme .table-scroll tbody tr,
+  body.editorial-theme .table-scroll tbody td {
+    background: var(--ed-bg) !important;
+    color: var(--ed-ink-body) !important;
+    border-color: var(--ed-rule) !important;
+  }
+  body.editorial-theme .table-scroll tbody tr:hover td {
+    background: var(--ed-paper) !important;
+  }
+  body.editorial-theme .table-scroll tbody td strong {
+    color: var(--ed-ink) !important;
+  }
+
+  /* 4. Horizontal Swipe Gallery & Captions (Days 03, 09...) */
+  body.editorial-theme .gallery-swipe-wrap {
+    background: var(--ed-paper) !important;
+    border: 1px solid var(--ed-rule) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+  body.editorial-theme .gallery-swipe-head {
+    border-bottom-color: var(--ed-rule) !important;
+  }
+  body.editorial-theme .gallery-swipe-title {
+    color: var(--ed-ink) !important;
+  }
+  body.editorial-theme .gallery-swipe-hint {
+    color: var(--ed-bronze) !important;
+  }
+  body.editorial-theme .gallery-swipe-track {
+    scrollbar-color: #4A4740 #161615;
+  }
+  body.editorial-theme .gallery-swipe-item img {
+    background-color: #222220 !important;
+    border-color: var(--ed-rule) !important;
+  }
+  body.editorial-theme .gallery-swipe-item figcaption,
+  body.editorial-theme .gallery-card figcaption {
+    color: var(--ed-ink-muted) !important;
+  }
+  body.editorial-theme .gallery-swipe-item figcaption strong,
+  body.editorial-theme .gallery-card figcaption strong {
+    color: var(--ed-ink) !important;
+  }
+
+  /* 5. Diamond Diagram SVG (Day 00) - harmonize bright white SVG boxes with dark editorial theme */
+  body.editorial-theme .diamond-svg-wrap svg polygon[fill="#F6F9F7"] {
+    fill: #1A1C1B !important;
+    stroke: #C9A675 !important;
+  }
+  body.editorial-theme .diamond-svg-wrap svg line[stroke="#163C30"] {
+    stroke: #5FA68C !important;
+  }
+  body.editorial-theme .diamond-svg-wrap svg line[stroke="#A27842"] {
+    stroke: #C9A675 !important;
+  }
+  body.editorial-theme .diamond-svg-wrap svg rect[fill="#FFFFFF"] {
+    fill: #20201E !important;
+    stroke: #8E6E43 !important;
+  }
+  body.editorial-theme .diamond-svg-wrap svg text[fill="#163C30"] {
+    fill: #F3EFE8 !important;
+  }
+  body.editorial-theme .diamond-svg-wrap svg text[fill="#A27842"] {
+    fill: #C9A675 !important;
+  }
+}
