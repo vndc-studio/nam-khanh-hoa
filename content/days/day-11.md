@@ -2,7 +2,7 @@
 day_number: "11"
 date: 2026-12-19
 status: published
-is_latest: true
+is_latest: false
 kicker: NGÀY 11 · PHẢN BIỆN SẢN PHẨM
 nav_label: PHẢN BIỆN SẢN PHẨM
 title: Giữ trọn "cái thật" của di sản sống và hoàn thiện hồ sơ Công ty Cổ phần
