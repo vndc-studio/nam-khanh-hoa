@@ -15,9 +15,17 @@ def parse_frontmatter(path):
     m = re.match(r"^---\s*\n(.*?)\n---\s*(?:\n|$)", text, re.S)
     if not m:
         return {}, text
-    meta = yaml.safe_load(m.group(1)) or {}
+    try:
+        meta = yaml.safe_load(m.group(1)) or {}
+    except yaml.YAMLError as e:
+        raise SystemExit(f"::error file={path}::Frontmatter YAML bi loi, khong the deploy: {e}")
     body = text[m.end():]
     return meta, body
+
+
+def text(meta, key):
+    value = meta.get(key)
+    return "" if value is None else str(value).strip()
 
 
 def load_site_config():
@@ -39,31 +47,37 @@ def main():
         status = str(meta.get("status", "draft")).strip().lower()
         day_num = str(meta.get("day_number", "")).zfill(2)
         if status == "published":
+            if not day_num.isdigit():
+                raise SystemExit(f"::error file={path}::day_number khong hop le: {day_num!r}")
             docs = meta.get("tai_lieu_chuyen_sau") or []
             items.append({
                 "file": os.path.basename(path),
                 "day_number": day_num,
-                "date": str(meta.get("date", "")),
+                "date": text(meta, "date"),
                 "status": "published",
-                "kicker": meta.get("kicker", ""),
-                "nav_label": str(meta.get("nav_label", "") or "").strip(),
-                "title": meta.get("title", ""),
-                "sapo": meta.get("sapo", ""),
-                "hero_image": str(meta.get("hero_image", "") or "").strip(),
-                "hero_caption": str(meta.get("hero_caption", "") or "").strip(),
+                "kicker": text(meta, "kicker"),
+                "nav_label": text(meta, "nav_label"),
+                "title": text(meta, "title"),
+                "sapo": text(meta, "sapo"),
+                "hero_image": text(meta, "hero_image"),
+                "hero_caption": text(meta, "hero_caption"),
                 "is_latest": bool(meta.get("is_latest", False)),
-                "has_du_khao": bool(str(meta.get("du_khao", "") or "").strip()),
+                "has_du_khao": bool(text(meta, "du_khao")),
                 "has_goc_nhin": bool(body.strip()),
                 "has_tai_lieu": bool(isinstance(docs, list) and len(docs) > 0),
             })
         elif status == "draft" and day_num.isdigit():
             drafts.append({
                 "day_number": day_num,
-                "date": str(meta.get("date", "")),
+                "date": text(meta, "date"),
             })
 
-    items.sort(key=lambda x: int(x["day_number"]) if x["day_number"].isdigit() else 999)
-    max_pub = max((int(x["day_number"]) for x in items if x["day_number"].isdigit()), default=-1)
+    items.sort(key=lambda x: int(x["day_number"]))
+    max_pub = max((int(x["day_number"]) for x in items), default=-1)
+
+    # Quen bo tick "ngay moi nhat" o bai cu: chi giu nhan Moi cho ngay lon nhat duoc tick
+    for old in [x for x in items if x["is_latest"]][:-1]:
+        old["is_latest"] = False
 
     if show_upcoming:
         next_drafts = sorted(

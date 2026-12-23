@@ -91,10 +91,10 @@ du_khao: >
   title: "Tư liệu · Hai sơ đồ cấu trúc làm việc ngày 21/12/2026 (02 ảnh)"
 
   items:
-    - src: "media/days/day-12/media/days/day-12/day12-02-ban-ve-tay-m1-m5-3-phap-nhan.webp"
+    - src: "media/days/day-12/day12-02-ban-ve-tay-m1-m5-3-phap-nhan.webp"
       title: "Bản vẽ tay chuỗi thiết chế M1–M5 và cấu trúc 3 pháp nhân"
       caption: "Phác thảo trực tiếp ngày 21/12/2026 về thế chân kiềng Liên hiệp Hợp tác xã – Công ty cổ phần – Nhóm Nhà đầu tư chiến lược tại Nam Khánh Hòa."
-    - src: "media/days/day-12/media/days/day-12/day12-03-so-do-quyen-khai-thac-5-tru.webp"
+    - src: "media/days/day-12/day12-03-so-do-quyen-khai-thac-5-tru.webp"
       title: "Sơ đồ A4 phân tách 2 mũi nhọn và hệ 5 trụ đỡ"
       caption: "Tách bạch mũi nhọn Quyền khai thác (soi chiếu case Hang Rục Mòn) và mũi nhọn Phát triển du lịch trải nghiệm trên nền 5 trụ đỡ tại Nam Khánh Hòa."
   ```
