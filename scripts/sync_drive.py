@@ -72,32 +72,46 @@ def convert_to_webp(raw_bytes, out_path):
             new_h = int(img.height * (MAX_WIDTH / img.width))
             img = img.resize((MAX_WIDTH, new_h), Image.Resampling.LANCZOS)
         os.makedirs(os.path.dirname(out_path), exist_ok=True)
-        img.save(out_path, "WEBP", quality=WEBP_QUALITY, method=6)
+        tmp_path = out_path + ".tmp"
+        try:
+            img.save(tmp_path, "WEBP", quality=WEBP_QUALITY, method=6)
+            os.replace(tmp_path, out_path)
+        finally:
+            if os.path.exists(tmp_path):
+                os.remove(tmp_path)
 
 
 def rewrite_media_paths(text, mapping):
     if not text or not mapping:
         return text
+    targets = {}
     for orig_name, rel_webp in mapping.items():
-        text = text.replace(orig_name, rel_webp)
-        webp_alias = os.path.splitext(orig_name)[0] + ".webp"
-        if webp_alias != orig_name:
-            text = text.replace(webp_alias, rel_webp)
-    return text
+        targets[orig_name] = rel_webp
+        targets.setdefault(os.path.splitext(orig_name)[0] + ".webp", rel_webp)
+        targets.setdefault(os.path.basename(rel_webp), rel_webp)
+    # Thay 1 luot duy nhat, nuot luon thu muc dung truoc ten anh: neu ban nhap da ghi san
+    # "media/days/day-12/x.webp" thi khong bi nhan doi thanh "media/days/day-12/media/days/day-12/x.webp".
+    # Ten dai xet truoc va phai dung tron ven, de "1.jpg" khong an vao "01.jpg".
+    names = "|".join(re.escape(n) for n in sorted(targets, key=len, reverse=True))
+    pattern = re.compile(rf"(?:(?:\.?/)?media/(?:[\w.-]+/)+|\./)?(?<![\w-])({names})(?!\w)")
+    return pattern.sub(lambda m: targets[m.group(1)], text)
 
 
 def process_markdown(raw_text, day_num, mapping):
     m = re.match(r"^---\s*\n(.*?)\n---\s*(?:\n|$)", raw_text, re.S)
     if m:
         meta = yaml.safe_load(m.group(1)) or {}
+        if not isinstance(meta, dict):
+            raise ValueError("frontmatter khong phai dang key: value")
         body = raw_text[m.end():]
     else:
         meta, body = {}, raw_text
 
     meta["day_number"] = day_num
     meta["status"] = "draft"
-    if isinstance(meta.get("du_khao"), str):
-        meta["du_khao"] = rewrite_media_paths(meta["du_khao"], mapping)
+    for key in ("du_khao", "hero_image"):
+        if isinstance(meta.get(key), str):
+            meta[key] = rewrite_media_paths(meta[key], mapping)
     body = rewrite_media_paths(body, mapping)
 
     fm = yaml.safe_dump(meta, allow_unicode=True, sort_keys=False, width=1000)
@@ -130,10 +144,17 @@ def main():
             if ext in IMAGE_EXTS:
                 webp_name = f"{slugify_stem(name)}.webp"
                 rel_path = f"{MEDIA_ROOT}/day-{day_num}/{webp_name}"
+                if rel_path in img_map.values():
+                    print(f"::warning::day-{day_num}: '{name}' trung ten voi anh khac sau khi doi sang {webp_name}, bo qua. Hay doi ten tren Drive.")
+                    continue
                 img_map[name] = rel_path
                 if not os.path.exists(rel_path):
-                    raw = download_bytes(svc, ch["id"])
-                    convert_to_webp(raw, rel_path)
+                    # 1 anh hong khong duoc lam dung ca luot dong bo; lan chay sau se thu lai
+                    try:
+                        convert_to_webp(download_bytes(svc, ch["id"]), rel_path)
+                    except Exception as e:
+                        print(f"::warning::day-{day_num}: khong dong bo duoc anh '{name}': {e}")
+                        continue
                     synced_imgs += 1
                     print(f"[IMG] {name} -> {rel_path}")
             elif ext == ".md" and md_file is None:
@@ -143,8 +164,12 @@ def main():
             if os.path.exists(md_target):
                 print(f"[SKIP MD] {md_target} da ton tai tren GitHub (chong ghi de).")
             else:
-                raw_md = download_bytes(svc, md_file["id"]).decode("utf-8-sig")
-                clean_md = process_markdown(raw_md, day_num, img_map)
+                try:
+                    raw_md = download_bytes(svc, md_file["id"]).decode("utf-8-sig")
+                    clean_md = process_markdown(raw_md, day_num, img_map)
+                except Exception as e:
+                    print(f"::warning::day-{day_num}: khong doc duoc ban nhap '{md_file['name']}': {e}")
+                    continue
                 os.makedirs(DAYS_DIR, exist_ok=True)
                 with open(md_target, "w", encoding="utf-8") as f:
                     f.write(clean_md)

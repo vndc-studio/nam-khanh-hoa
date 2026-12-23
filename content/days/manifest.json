@@ -6,6 +6,7 @@
       "date": "2026-12-08",
       "status": "published",
       "kicker": "NGÀY 00 · THÔNG TIN DỰ ÁN",
+      "nav_label": "",
       "title": "Nam Khánh Hòa: Đánh thức nguồn lực phân tán thành hệ sinh thái kinh tế",
       "sapo": "Tài nguyên không tự động thành tài sản, và tài sản không tự động tạo ra thị trường. Trang này phác họa cách VNDC cùng đối tác tổ chức nguồn lực, thiết kế danh mục đầu tư và định hình cấu trúc vận hành trước khi bước vào từng ngày thực địa.",
       "hero_image": "",
@@ -13,8 +14,7 @@
       "is_latest": false,
       "has_du_khao": true,
       "has_goc_nhin": true,
-      "has_tai_lieu": false,
-      "nav_label": ""
+      "has_tai_lieu": false
     },
     {
       "file": "day-01.md",
@@ -22,6 +22,7 @@
       "date": "2026-12-09",
       "status": "published",
       "kicker": "NGÀY 01 · TRỤ SỞ PHAN RANG",
+      "nav_label": "",
       "title": "Mở màn tại Phan Rang: Đi tìm ngôi nhà chung cho Liên hiệp HTX",
       "sapo": "Chuyến công tác khởi đầu bằng một ngày đi bộ, đo đạc dày đặc giữa trung tâm Phan Rang. Đối chiếu năm mặt bằng hiện hữu ngay ngoài thực địa, cả đoàn phác thảo ngay tại chỗ diện mạo đầu tiên cho trụ sở chung của Liên hiệp HTX.",
       "hero_image": "",
@@ -29,8 +30,7 @@
       "is_latest": false,
       "has_du_khao": true,
       "has_goc_nhin": true,
-      "has_tai_lieu": false,
-      "nav_label": ""
+      "has_tai_lieu": false
     },
     {
       "file": "day-02.md",
@@ -38,6 +38,7 @@
       "date": "2026-12-10",
       "status": "published",
       "kicker": "NGÀY 02 · CHUỖI ĐIỀU & HỆ SINH THÁI",
+      "nav_label": "",
       "title": "Nắng gió Phước Hà – Phước Thái và bài toán nâng tầm hạt điều bản địa",
       "sapo": "Rời trung tâm thành phố để đi sâu vào vùng nguyên liệu điều, ngày thứ hai mở ra những phiên làm việc căng sức về kinh tế nông sản — nơi sự khắc nghiệt của nắng gió được nhìn lại như nền tảng cho một thương hiệu bản địa bền sức.",
       "hero_image": "",
@@ -45,8 +46,7 @@
       "is_latest": false,
       "has_du_khao": true,
       "has_goc_nhin": true,
-      "has_tai_lieu": false,
-      "nav_label": ""
+      "has_tai_lieu": false
     },
     {
       "file": "day-03.md",
@@ -54,6 +54,7 @@
       "date": "2026-12-11",
       "status": "published",
       "kicker": "NGÀY 03 · DU KHẢO \"A LITTLE NINH THUẬN\"",
+      "nav_label": "",
       "title": "Ký ức Nha Hố, dòng chảy Sông Dinh và dáng hình \"A Little Ninh Thuận\"",
       "sapo": "Mang toàn bộ câu hỏi trên trang giấy ra đối diện trực tiếp với mặt đất, ngày thứ ba đi qua ký ức nông nghiệp Nha Hố, xuôi dòng Sông Dinh và chạm vào tri thức thủ công bản địa — để một \"A Little Ninh Thuận\" dần hiện lên sống động.",
       "hero_image": "",
@@ -61,8 +62,7 @@
       "is_latest": false,
       "has_du_khao": true,
       "has_goc_nhin": true,
-      "has_tai_lieu": true,
-      "nav_label": ""
+      "has_tai_lieu": true
     },
     {
       "file": "day-04.md",
@@ -70,6 +70,7 @@
       "date": "2026-12-12",
       "status": "published",
       "kicker": "NGÀY 04 · GÓI TRẢI NGHIỆM 5.555.555 VNĐ",
+      "nav_label": "",
       "title": "Ngược dòng Sông Dinh, chạm nhịp sống làng chài và định hình Tour 01",
       "sapo": "Đi ngược từ vịnh biển Làng Hải Chữ vào triền Sông Dinh qua Cồn \"Cười\" và trục biển khu K2, cả đoàn định hình gói trải nghiệm Tour 01 (5.555.555 VNĐ/khách), xác lập ba đơn vị tách bạch và nguyên tắc OPEX dẫn đường CAPEX.",
       "hero_image": "",
@@ -77,8 +78,7 @@
       "is_latest": false,
       "has_du_khao": true,
       "has_goc_nhin": true,
-      "has_tai_lieu": true,
-      "nav_label": ""
+      "has_tai_lieu": true
     },
     {
       "file": "day-05.md",
@@ -86,6 +86,7 @@
       "date": "2026-12-13",
       "status": "published",
       "kicker": "NGÀY 05 · LỐI ĐI THỨ BA",
+      "nav_label": "",
       "title": "Chạm mạch nguồn Panduranga, đánh thức vật liệu bản địa và mở \"lối đi thứ ba\"",
       "sapo": "Qua Thiền viện Trúc Lâm Viên Ngộ, Trùng Sơn Cổ Tự và Tháp Pô Klong Garai, hành trình nối liền mạch văn hóa Phật giáo – Chăm Pa, gợi mở hướng vật liệu đất – tre – dầu điều và đặt ra \"lối đi thứ ba\" từ dòng tiền thực.",
       "hero_image": "",
@@ -93,8 +94,7 @@
       "is_latest": false,
       "has_du_khao": true,
       "has_goc_nhin": true,
-      "has_tai_lieu": false,
-      "nav_label": ""
+      "has_tai_lieu": false
     },
     {
       "file": "day-06.md",
@@ -102,6 +102,7 @@
       "date": "2026-12-14",
       "status": "published",
       "kicker": "NGÀY 06 · CHẠY HỒ SƠ",
+      "nav_label": "",
       "title": "Một ngày không ra thực địa: Chạy nước rút hồ sơ và bài toán vốn mồi",
       "sapo": "Không có chuyến đi ngoài trời, cả ngày thứ sáu dồn trọn vào nhịp chạy nước rút chuẩn hóa bộ hồ sơ nền tảng, dựng Cổng thông tin Nhật ký Hành trình và bóc tách vai trò \"vốn mồi\" của Quỹ địa phương cho tăng trưởng hai con số.",
       "hero_image": "",
@@ -109,8 +110,7 @@
       "is_latest": false,
       "has_du_khao": true,
       "has_goc_nhin": true,
-      "has_tai_lieu": true,
-      "nav_label": ""
+      "has_tai_lieu": true
     },
     {
       "file": "day-07.md",
@@ -118,6 +118,7 @@
       "date": "2026-12-15",
       "status": "published",
       "kicker": "NGÀY 07 · CHỐT DẤU ĐỎ 3 HTX",
+      "nav_label": "CHỐT DẤU ĐỎ 3 HTX",
       "title": "Cú xoay trục sáng 15/12 và con dấu đỏ thứ ba lúc chiều tối",
       "sapo": "Bắt đúng cửa sổ chính sách vừa mở ngay buổi sáng, đoàn gặp gỡ những \"tay làm\" dịch vụ có chất giữa lòng Phan Rang, kiện toàn ba hợp tác xã sáng lập và khép lại Vòng 1 pháp lý bằng con dấu đỏ thứ ba ngay trên chiếc bàn inox.",
       "hero_image": "",
@@ -125,8 +126,7 @@
       "is_latest": false,
       "has_du_khao": true,
       "has_goc_nhin": true,
-      "has_tai_lieu": true,
-      "nav_label": "CHỐT DẤU ĐỎ 3 HTX"
+      "has_tai_lieu": true
     },
     {
       "file": "day-08.md",
@@ -134,15 +134,15 @@
       "date": "2026-12-16",
       "status": "published",
       "kicker": "NGÀY 08 · THỰC ĐỊA CÀ NÁ – SÔNG DINH",
-      "title": "Bãi Rêu, làng chài Cà Ná và bản vẽ ba tầng giá trị Nam Khánh Hòa",
+      "nav_label": "THỰC ĐỊA CÀ NÁ – SÔNG DINH",
+      "title": "Thực địa Cà Ná và bản vẽ ba tầng giá trị Nam Khánh Hòa",
       "sapo": "Rời bàn hồ sơ để đi trọn vòng thực địa qua Bãi Rêu Từ Thiện, đồng muối Phước Diêm, cảng Cà Ná đến ven Sông Dinh — nhìn thẳng cả tiềm năng hiếm có lẫn bài toán thật, trước khi đêm trò chuyện cùng anh Hai Cười mở ra bản vẽ ba tầng giá trị.",
       "hero_image": "",
       "hero_caption": "",
       "is_latest": false,
       "has_du_khao": true,
       "has_goc_nhin": true,
-      "has_tai_lieu": true,
-      "nav_label": "THỰC ĐỊA CÀ NÁ – SÔNG DINH"
+      "has_tai_lieu": true
     },
     {
       "file": "day-09.md",
@@ -150,6 +150,7 @@
       "date": "2026-12-17",
       "status": "published",
       "kicker": "NGÀY 09 · TRỤC CẢNH QUAN SÔNG DINH",
+      "nav_label": "TRỤC CẢNH QUAN SÔNG DINH",
       "title": "Ngày cuối ở Phan Rang: Nối pháp lý với dòng vốn và mở Trục Sông Dinh",
       "sapo": "Khép lại đợt thực địa trong nhịp làm việc gấp rút tới tận phòng chờ sân bay Cam Ranh, đoàn hoàn tất hồ sơ trước mốc 20/12, chuẩn hóa hồ sơ gốc hợp tác xã và mở ra Đề án Trục cảnh quan Sông Dinh – Phan Rang với tâm thế mới.",
       "hero_image": "",
@@ -157,8 +158,7 @@
       "is_latest": false,
       "has_du_khao": true,
       "has_goc_nhin": true,
-      "has_tai_lieu": true,
-      "nav_label": "TRỤC CẢNH QUAN SÔNG DINH"
+      "has_tai_lieu": true
     },
     {
       "file": "day-10.md",
@@ -166,6 +166,7 @@
       "date": "2026-12-18",
       "status": "published",
       "kicker": "NGÀY 10 · VNDC HỘI QUÂN HÀ NỘI",
+      "nav_label": "VNDC HỘI QUÂN HÀ NỘI",
       "title": "Hội quân tại 2 Hàng Nón: Mở thêm cánh tay Công ty Cổ phần",
       "sapo": "Vừa trở về Hà Nội sau chín ngày thực địa, team VNDC hội quân ngay tại số 2 Hàng Nón để mở thêm mũi chiến lược Công ty Cổ phần song hành cùng Liên hiệp HTX, dựng khung tổ chức và vận hành gửi Hội đồng Sáng lập phản biện.",
       "hero_image": "media/days/day-10/01-hop-team-2-hang-non.webp",
@@ -173,8 +174,7 @@
       "is_latest": false,
       "has_du_khao": true,
       "has_goc_nhin": true,
-      "has_tai_lieu": true,
-      "nav_label": "VNDC HỘI QUÂN HÀ NỘI"
+      "has_tai_lieu": true
     },
     {
       "file": "day-11.md",
@@ -182,29 +182,45 @@
       "date": "2026-12-19",
       "status": "published",
       "kicker": "NGÀY 11 · PHẢN BIỆN SẢN PHẨM",
-      "title": "Giữ trọn \"cái thật\" của di sản sống và hoàn thiện hồ sơ CTCP",
+      "nav_label": "PHẢN BIỆN SẢN PHẨM",
+      "title": "Giữ trọn \"cái thật\" của di sản sống và hoàn thiện hồ sơ Công ty Cổ phần",
       "sapo": "Sáng 19/12 tại Hà Nội, phiên phản biện thẳng thắn cùng chị Nguyễn Thu Trang mở ra góc nhìn sắc bén cho sản phẩm di sản sống Nam Khánh Hòa. Ngay trong ngày, team VNDC hoàn tất bộ hồ sơ Hội đồng Sáng lập CTCP, khớp nhịp cùng Nghị định 440/2026/NĐ-CP.",
-      "hero_image": "media/days/day-11/01-highlight-nghi-dinh-440-2026-nd-cp.webp",
-      "hero_caption": "Ba nhóm quy định trọng yếu của Nghị định 440/2026/NĐ-CP khớp nối trực tiếp với định vị sản phẩm di sản sống, trụ sở công và cấu trúc Liên hiệp HTX song hành cùng Công ty Cổ phần.",
+      "hero_image": "",
+      "hero_caption": "",
+      "is_latest": false,
+      "has_du_khao": true,
+      "has_goc_nhin": true,
+      "has_tai_lieu": true
+    },
+    {
+      "file": "day-12.md",
+      "day_number": "12",
+      "date": "2026-12-21",
+      "status": "published",
+      "kicker": "NGÀY 12 · THẾ CHÂN KIỀNG · NAM KHÁNH HÒA",
+      "nav_label": "Ngày 12: Chinatown & Rục Mòn",
+      "title": "Từ phương pháp Chinatown đến bài học Hang Rục Mòn cho Nam Khánh Hòa",
+      "sapo": "Không chạy đua bê tông hóa với các tập đoàn bất động sản du lịch quy mô lớn, câu chuyện ngày 21/12 rút ra hai bài học có thật: cách xoay vòng vốn – giữ chuỗi cung ứng của mô hình Chinatown – Phúc Kiến được nâng cấp thành pháp lý minh bạch, và nguyên tắc “xác lập quyền trước, tạo giá trị sau” từ case Hang Rục Mòn.",
+      "hero_image": "media/days/day-12/day12-01-hop-team-nam-khanh-hoa.webp",
+      "hero_caption": "Buổi làm việc đầu tuần ngày 21/12/2026 rà soát sơ đồ cấu trúc và hướng tiếp cận tại Nam Khánh Hòa.",
       "is_latest": true,
       "has_du_khao": true,
       "has_goc_nhin": true,
-      "has_tai_lieu": true,
-      "nav_label": "PHẢN BIỆN SẢN PHẨM"
+      "has_tai_lieu": true
     },
     {
       "file": null,
-      "day_number": "12",
+      "day_number": "13",
       "date": "",
       "status": "editing",
       "kicker": "",
+      "nav_label": "",
       "title": "Đang biên tập",
       "sapo": "",
       "is_latest": false,
       "has_du_khao": false,
       "has_goc_nhin": false,
-      "has_tai_lieu": false,
-      "nav_label": ""
+      "has_tai_lieu": false
     }
   ]
 }

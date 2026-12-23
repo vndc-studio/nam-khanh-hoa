@@ -20,17 +20,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
       - name: Build published days manifest
         run: |
-          pip install --quiet pyyaml
+          pip install --quiet pyyaml pillow
           python3 scripts/build_manifest.py
+
+      - name: Build thumbnails and site bundle
+        run: |
+          python3 scripts/build_thumbs.py --force
+          python3 scripts/build_site.py
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
@@ -38,7 +43,7 @@ jobs:
       - name: Upload static artifact
         uses: actions/upload-pages-artifact@v4
         with:
-          path: "."
+          path: "_site"
 
   deploy:
     environment:

@@ -91,7 +91,8 @@
   function formatDateVN(val) {
     if (!val) return "";
     if (val instanceof Date && !isNaN(val.getTime())) {
-      return String(val.getDate()).padStart(2, "0") + "/" + String(val.getMonth() + 1).padStart(2, "0") + "/" + val.getFullYear();
+      // js-yaml doc "2026-12-21" thanh 00:00 UTC: phai doc lai theo UTC, neu khong may o mui gio am se lui 1 ngay
+      return String(val.getUTCDate()).padStart(2, "0") + "/" + String(val.getUTCMonth() + 1).padStart(2, "0") + "/" + val.getUTCFullYear();
     }
     var s = String(val).trim();
     var m = s.match(/^(\d{4})-(\d{2})-(\d{2})/);
@@ -115,14 +116,21 @@
   var lightboxCap = document.getElementById("lightboxCap");
   var lightboxClose = document.getElementById("lightboxClose");
 
+  var lightboxReturnFocus = null;
+
   function openLightbox(src, cap) {
+    lightboxReturnFocus = document.activeElement;
     lightboxImg.src = src;
     lightboxImg.alt = cap || "";
     lightboxCap.textContent = cap || "";
     lightbox.classList.add("open");
+    lightboxClose.focus({ preventScroll: true });
   }
   function closeLightbox() {
+    if (!lightbox.classList.contains("open")) return;
     lightbox.classList.remove("open");
+    if (lightboxReturnFocus && lightboxReturnFocus.focus) lightboxReturnFocus.focus({ preventScroll: true });
+    lightboxReturnFocus = null;
   }
   lightboxClose.addEventListener("click", closeLightbox);
   lightbox.addEventListener("click", function (e) {
@@ -249,6 +257,46 @@
     });
   }
 
+  /* Tai noi dung mot ngay (dung chung cache voi Kho anh trong editorial.js) */
+  function fetchDayText(file) {
+    if (!window.__dayCache) window.__dayCache = Object.create(null);
+    if (window.__dayCache[file]) return Promise.resolve(window.__dayCache[file]);
+    return fetch("./content/days/" + file).then(function (res) {
+      if (!res.ok) throw new Error("Không tải được bài viết " + file);
+      return res.text();
+    }).then(function (text) {
+      window.__dayCache[file] = text;
+      return text;
+    });
+  }
+
+  function clearSections() {
+    [["sec-du-khao", "body-du-khao"], ["sec-goc-nhin", "body-goc-nhin"], ["sec-tai-lieu", "body-tai-lieu"]].forEach(function (p) {
+      document.getElementById(p[1]).innerHTML = "";
+      document.getElementById(p[0]).hidden = true;
+    });
+    document.getElementById("jump-bar").hidden = true;
+  }
+
+  function renderLoadError(entry) {
+    clearSections();
+    document.getElementById("day-kicker").textContent = "NGÀY " + entry.day_number;
+    document.getElementById("day-title").textContent = entry.title || "";
+    document.getElementById("day-sapo").textContent = "Chưa tải được nội dung ngày này. Vui lòng kiểm tra kết nối mạng rồi thử lại.";
+    renderPager(entry.day_number);
+    var retry = document.createElement("button");
+    retry.type = "button";
+    retry.className = "pager-btn";
+    retry.textContent = "Thử lại";
+    retry.addEventListener("click", function () { loadDay(entry.day_number, false); });
+    document.getElementById("day-pager").appendChild(retry);
+  }
+
+  function safeDocUrl(url) {
+    var u = String(url || "").trim();
+    return /^[a-z][a-z0-9+.-]*:/i.test(u) && !/^(https?|mailto|tel):/i.test(u) ? "#" : u;
+  }
+
   async function loadDay(dayNumber, updateHash) {
     var entry = state.days.find(function (d) { return d.day_number === dayNumber; }) || state.days[0];
     if (!entry) return;
@@ -289,14 +337,16 @@
       return;
     }
 
-    if (!window.__dayCache) window.__dayCache = Object.create(null);
-    var raw = window.__dayCache[entry.file];
-    if (!raw) {
-      var res = await fetch("./content/days/" + entry.file);
-      if (!res.ok) throw new Error("Không tải được bài viết " + entry.file);
-      raw = await res.text();
-      window.__dayCache[entry.file] = raw;
+    var raw;
+    try {
+      raw = await fetchDayText(entry.file);
+    } catch (err) {
+      console.error(err);
+      if (state.currentDay === entry.day_number) renderLoadError(entry);
+      return;
     }
+    // Nguoi doc da chuyen sang ngay khac trong luc cho mang: bo ket qua den muon
+    if (state.currentDay !== entry.day_number) return;
     var parsed = parseFrontmatter(raw);
     var meta = parsed.meta || {};
     var body = parsed.body || "";
@@ -314,8 +364,6 @@
     var duKhaoText = typeof meta.du_khao === "string" ? meta.du_khao.trim() : "";
     var gocNhinText = String(body || "").trim();
     var docs = Array.isArray(meta.tai_lieu_chuyen_sau) ? meta.tai_lieu_chuyen_sau.filter(function (x) { return x && x.title && x.url; }) : [];
-
-
 
     if (duKhaoText) {
       document.getElementById("body-du-khao").innerHTML = renderMarkdown(duKhaoText);
@@ -336,7 +384,7 @@
     if (docs.length > 0) {
       document.getElementById("body-tai-lieu").innerHTML = docs.map(function (doc) {
         return [
-          '<a class="doc-card" href="' + C.escapeHtml(doc.url) + '" target="_blank" rel="noopener">',
+          '<a class="doc-card" href="' + C.escapeHtml(safeDocUrl(doc.url)) + '" target="_blank" rel="noopener">',
           '  <div class="doc-main">',
           doc.tag ? '    <span class="doc-tag">' + C.escapeHtml(doc.tag) + '</span>' : "",
           '    <div class="doc-title">' + C.escapeHtml(doc.title) + '</div>',
@@ -370,19 +418,11 @@
     C.hydrateComponents(document.getElementById("day-article"), openLightbox);
     setupScrollSpy();
     renderPager(entry.day_number);
-    var activeMob = document.querySelector("#mobile-timeline .is-active");
-    if (activeMob && activeMob.scrollIntoView) {
-      try { activeMob.scrollIntoView({ inline: "center", block: "nearest", behavior: "smooth" }); } catch (e) {}
-    }
+    // Tai san 2 ngay lien ke de bam Truoc / Tiep theo mo ngay
     setTimeout(function () {
-      if (!window.__dayCache) window.__dayCache = Object.create(null);
-      var idx = manifestDays.findIndex(function (d) { return d.day_number === entry.day_number; });
-      manifestDays.forEach(function (nb) {
-        if (nb && nb.file && nb.status !== "draft" && !window.__dayCache[nb.file]) {
-          fetch("./content/days/" + nb.file).then(function (r) { return r.ok ? r.text() : null; }).then(function (t) {
-            if (t) window.__dayCache[nb.file] = t;
-          }).catch(function () {});
-        }
+      var idx = state.days.indexOf(entry);
+      [state.days[idx + 1], state.days[idx - 1]].forEach(function (nb) {
+        if (nb && nb.file) fetchDayText(nb.file).catch(function () {});
       });
     }, 250);
     window.scrollTo({ top: 0, behavior: "smooth" });

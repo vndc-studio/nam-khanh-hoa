@@ -2,7 +2,7 @@
   "use strict";
 
   function escapeHtml(str) {
-    return String(str || "")
+    return String(str === null || str === undefined ? "" : str)
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
@@ -17,8 +17,10 @@
   function normalizeMediaPath(src) {
     if (!src) return "";
     var s = String(src).trim();
-    if (/^(https?:|data:|blob:|\.\.?\/)/i.test(s)) return s;
+    if (/^(https?:|data:|blob:)/i.test(s)) return s;
+    // "media/days/day-12/media/days/day-12/x.webp" -> "media/days/day-12/x.webp"
     s = s.replace(/(media\/days\/day-\d+\/)+/gi, function (_, first) { return first; });
+    if (/^\.\.?\//.test(s)) return s;
     if (s.startsWith("/media/")) return "." + s;
     if (s.startsWith("media/")) return "./" + s;
     return "./" + s.replace(/^\/+/, "");
@@ -373,6 +375,110 @@
     ].filter(Boolean).join("\n");
   }
 
+  /* Lightbox nhieu anh (.vms-lb), dung chung cho Mosaic va Kho anh: Truoc/Sau, phim mui ten, Esc, vuot ngang.
+     list: [{ src, date, caption }] */
+  var photoLb = null;
+
+  function buildPhotoLightbox() {
+    var lb = document.createElement("div");
+    lb.id = "vms-lightbox";
+    lb.className = "vms-lb";
+    lb.setAttribute("role", "dialog");
+    lb.setAttribute("aria-modal", "true");
+    lb.setAttribute("aria-label", "Xem ảnh phóng lớn");
+    lb.innerHTML = [
+      '<div class="vms-lb-top">',
+      '  <span class="vms-lb-counter"></span>',
+      '  <button type="button" class="vms-lb-close" aria-label="Đóng">×</button>',
+      '</div>',
+      '<div class="vms-lb-stage">',
+      '  <button type="button" class="vms-lb-nav vms-lb-prev" aria-label="Ảnh trước">‹</button>',
+      '  <img class="vms-lb-img" alt="" />',
+      '  <button type="button" class="vms-lb-nav vms-lb-next" aria-label="Ảnh sau">›</button>',
+      '</div>',
+      '<div class="vms-lb-foot">',
+      '  <span class="vms-lb-date"></span>',
+      '  <p class="vms-lb-cap"></p>',
+      '</div>'
+    ].join("");
+    document.body.appendChild(lb);
+
+    var list = [];
+    var cur = 0;
+    var returnFocus = null;
+    var imgEl = lb.querySelector(".vms-lb-img");
+    var counterEl = lb.querySelector(".vms-lb-counter");
+    var dateEl = lb.querySelector(".vms-lb-date");
+    var capEl = lb.querySelector(".vms-lb-cap");
+    var closeBtn = lb.querySelector(".vms-lb-close");
+
+    function render() {
+      var it = list[cur];
+      if (!it) return;
+      imgEl.src = it.src;
+      imgEl.alt = it.caption || "";
+      counterEl.textContent = (cur + 1) + " / " + list.length;
+      dateEl.textContent = it.date || "";
+      dateEl.style.display = it.date ? "inline-block" : "none";
+      capEl.textContent = it.caption || "";
+      if (list.length > 1) {
+        [1, -1].forEach(function (d) {
+          new Image().src = list[(cur + d + list.length) % list.length].src;
+        });
+      }
+    }
+    function step(d) {
+      if (!list.length) return;
+      cur = (cur + d + list.length) % list.length;
+      render();
+    }
+    function close() {
+      lb.classList.remove("open");
+      document.removeEventListener("keydown", onKey);
+      if (returnFocus && returnFocus.focus) returnFocus.focus({ preventScroll: true });
+      returnFocus = null;
+    }
+    function onKey(e) {
+      if (e.key === "Escape") close();
+      else if (e.key === "ArrowLeft") step(-1);
+      else if (e.key === "ArrowRight") step(1);
+    }
+
+    lb.querySelector(".vms-lb-prev").addEventListener("click", function () { step(-1); });
+    lb.querySelector(".vms-lb-next").addEventListener("click", function () { step(1); });
+    closeBtn.addEventListener("click", close);
+    lb.addEventListener("click", function (e) { if (e.target === lb) close(); });
+
+    // Chi tinh vuot bang 1 ngon; chum 2 ngon de phong to khong duoc lat anh
+    var startX = null;
+    lb.addEventListener("touchstart", function (e) {
+      startX = e.touches.length === 1 ? e.touches[0].clientX : null;
+    }, { passive: true });
+    lb.addEventListener("touchend", function (e) {
+      if (startX === null) return;
+      var dx = e.changedTouches[0].clientX - startX;
+      startX = null;
+      if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1);
+    });
+
+    return {
+      open: function (photos, startIdx) {
+        list = photos || [];
+        cur = startIdx || 0;
+        returnFocus = document.activeElement;
+        render();
+        lb.classList.add("open");
+        document.addEventListener("keydown", onKey);
+        closeBtn.focus({ preventScroll: true });
+      }
+    };
+  }
+
+  function openPhotoLightbox(list, startIdx) {
+    if (!photoLb) photoLb = buildPhotoLightbox();
+    photoLb.open(list, startIdx);
+  }
+
   /* Wire interactive behaviors after DOM injection */
   function hydrateComponents(container, openLightbox) {
     // Before / After sliders
@@ -515,102 +621,13 @@
         });
       }
 
-      // Isolated Lightbox for Mosaic (supports Prev/Next, Esc, Touch Swipe)
-      function openMosaicLightbox(clickedTile) {
-        var matched = getMatched();
-        var cur = matched.indexOf(clickedTile);
-        if (cur < 0) cur = 0;
-
-        var lb = document.getElementById("vms-lightbox");
-        if (!lb) {
-          lb = document.createElement("div");
-          lb.id = "vms-lightbox";
-          lb.className = "vms-lb";
-          lb.setAttribute("role", "dialog");
-          lb.setAttribute("aria-modal", "true");
-          lb.innerHTML = [
-            '<div class="vms-lb-top">',
-            '  <span class="vms-lb-counter"></span>',
-            '  <button type="button" class="vms-lb-close" aria-label="Đóng">×</button>',
-            '</div>',
-            '<div class="vms-lb-stage">',
-            '  <button type="button" class="vms-lb-nav vms-lb-prev" aria-label="Ảnh trước">‹</button>',
-            '  <img class="vms-lb-img" alt="" />',
-            '  <button type="button" class="vms-lb-nav vms-lb-next" aria-label="Ảnh sau">›</button>',
-            '</div>',
-            '<div class="vms-lb-foot">',
-            '  <span class="vms-lb-date"></span>',
-            '  <p class="vms-lb-cap"></p>',
-            '</div>'
-          ].join("");
-          document.body.appendChild(lb);
-        }
-
-        var imgEl = lb.querySelector(".vms-lb-img");
-        var counterEl = lb.querySelector(".vms-lb-counter");
-        var dateEl = lb.querySelector(".vms-lb-date");
-        var capEl = lb.querySelector(".vms-lb-cap");
-        var prevBtn = lb.querySelector(".vms-lb-prev");
-        var nextBtn = lb.querySelector(".vms-lb-next");
-        var closeBtn = lb.querySelector(".vms-lb-close");
-
-        function renderSlide() {
-          var t = matched[cur];
-          if (!t) return;
-          imgEl.src = t.dataset.vmsSrc || "";
-          imgEl.alt = t.dataset.vmsCap || "";
-          counterEl.textContent = (cur + 1) + " / " + matched.length;
-          dateEl.textContent = t.dataset.vmsDate || "";
-          dateEl.style.display = t.dataset.vmsDate ? "inline-block" : "none";
-          capEl.textContent = t.dataset.vmsCap || "";
-          /* v14 lightbox prefetch */
-          if (matched.length > 1) {
-            [1, -1].forEach(function (d) {
-              var nxt = matched[(cur + d + matched.length) % matched.length];
-              if (nxt && nxt.dataset.vmsSrc) { var pre = new Image(); pre.src = nxt.dataset.vmsSrc; }
-            });
-          }
-        }
-
-        function step(delta) {
-          if (!matched.length) return;
-          cur = (cur + delta + matched.length) % matched.length;
-          renderSlide();
-        }
-
-        function close() {
-          lb.classList.remove("open");
-          document.removeEventListener("keydown", onKey);
-        }
-
-        function onKey(e) {
-          if (e.key === "Escape") close();
-          else if (e.key === "ArrowLeft") step(-1);
-          else if (e.key === "ArrowRight") step(1);
-        }
-
-        prevBtn.onclick = function (e) { e.stopPropagation(); step(-1); };
-        nextBtn.onclick = function (e) { e.stopPropagation(); step(1); };
-        closeBtn.onclick = function (e) { e.stopPropagation(); close(); };
-        lb.onclick = function (e) { if (e.target === lb) close(); };
-
-        var touchStartX = 0;
-        lb.ontouchstart = function (e) {
-          if (e.touches && e.touches.length === 1) touchStartX = e.touches[0].clientX;
-        };
-        lb.ontouchend = function (e) {
-          if (!e.changedTouches || !e.changedTouches.length) return;
-          var dx = e.changedTouches[0].clientX - touchStartX;
-          if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1);
-        };
-
-        document.addEventListener("keydown", onKey);
-        renderSlide();
-        lb.classList.add("open");
-      }
-
       tiles.forEach(function (t) {
-        t.addEventListener("click", function () { openMosaicLightbox(t); });
+        t.addEventListener("click", function () {
+          var matched = getMatched();
+          openPhotoLightbox(matched.map(function (m) {
+            return { src: m.dataset.vmsSrc || "", date: m.dataset.vmsDate || "", caption: m.dataset.vmsCap || "" };
+          }), Math.max(0, matched.indexOf(t)));
+        });
       });
 
       applyView();
@@ -618,8 +635,11 @@
 
     // Lightbox clicks for Gallery & Markdown figures
     container.querySelectorAll("[data-zoom-src]").forEach(function (el) {
-      el.addEventListener("click", function () {
-        openLightbox(el.dataset.zoomSrc, el.dataset.zoomCap || "");
+      var zoom = function () { openLightbox(el.dataset.zoomSrc, el.dataset.zoomCap || ""); };
+      el.tabIndex = 0;
+      el.addEventListener("click", zoom);
+      el.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); zoom(); }
       });
     });
   }
@@ -634,6 +654,8 @@
     renderTimeline: renderTimeline,
     renderMosaic: renderMosaic,
     hydrateComponents: hydrateComponents,
+    toThumbSrc: toThumbSrc,
+    openPhotoLightbox: openPhotoLightbox,
     escapeHtml: escapeHtml
   };
 })(window);

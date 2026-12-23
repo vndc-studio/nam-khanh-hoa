@@ -13,15 +13,19 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: content-write
+  cancel-in-progress: false
+
 jobs:
   sync-drive-to-github:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -35,14 +39,19 @@ jobs:
           GDRIVE_QUEUE_FOLDER_ID: ${{ secrets.GDRIVE_QUEUE_FOLDER_ID }}
         run: python3 scripts/sync_drive.py
 
+      # Push bang GITHUB_TOKEN khong kich hoat workflow build-thumbs, nen tao thumbnail ngay tai day
+      - name: Generate missing thumbnails
+        run: python3 scripts/build_thumbs.py
+
       - name: Commit new drafts and WebP images
         run: |
           git config user.name "VNDC Auto-Sync Bot"
           git config user.email "bot@vndc.local"
-          git add content/days media/days
+          git add content/days media/days media/thumbs
           if git diff --cached --quiet; then
             echo "Khong co tep moi can dong bo."
           else
             git commit -m "chore(sync): dong bo ban nhap & anh WebP tu Google Drive"
+            git pull --rebase origin main
             git push
           fi
